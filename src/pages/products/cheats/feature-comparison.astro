@@ -1,0 +1,112 @@
+---
+import '../../../styles/product-cheat-page.css';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { productHub, productPages } from '../../../data/products';
+import { game } from '../../../game';
+import { resolvePageSeo } from '../../../config/seo';
+import { ensureEnH1 } from '../../../config/target-keyword';
+import { getPageKeywords } from '../../../config/keywords';
+import { breadcrumbSchema, itemListSchema, webPageSchema } from '../../../utils/schema';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import { productPath } from '../../../utils/path';
+import { Button } from '@/components/starwind/button';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/starwind/card';
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '@/components/starwind/table';
+
+const utilities = productPages;
+const comparePath = `${productHub.path}feature-comparison/`;
+const seo = resolvePageSeo(comparePath);
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Products', path: productHub.path },
+  { name: 'Compare', path: comparePath },
+];
+
+const utilityUseCases: Record<string, string> = {
+  [game.site.defaultProductSlug]:
+    'Main ESP suite for EVRIMA with player, NPC, animal, and world visual layers plus HUD utilities.',
+  'hwid-spoofer': 'Hardware-level PC recovery utility sold separately from the main ESP suite.',
+  ugc: 'Appeals, disputes, and account recovery workflows — not an in-game ESP module.',
+  'cloud-dma': 'Mandatory infrastructure add-on required for full vendor cheat functionality.',
+};
+const pageH1 = ensureEnH1(getPageKeywords(comparePath)?.h1 ?? 'Compare available EVRIMA options');
+---
+
+<BaseLayout
+  title={seo.title}
+  description={seo.description}
+  noindex={true}
+  jsonLd={[
+    webPageSchema({
+      name: pageH1,
+      description: seo.description,
+      url: comparePath,
+    }),
+    breadcrumbSchema(breadcrumbs),
+    itemListSchema(
+      utilities.map((item) => ({
+        name: item.title,
+        url: productPath(item.slug),
+      })),
+    ),
+  ]}
+>
+  <section class="py-8 md:py-12">
+    <div class="mx-auto max-w-6xl px-5">
+      <Breadcrumbs items={breadcrumbs} />
+
+      <header class="mx-auto mt-8 max-w-3xl text-center">
+        <h1 class="text-3xl font-bold md:text-4xl">{pageH1}</h1>
+        <p class="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
+          Compare the four IsleHacks listings — main ESP package, HWID spoofer, UGC recovery, and Cloud DMA — and open
+          the detail page that matches what you need.
+        </p>
+      </header>
+
+      <div class="mt-12 overflow-x-auto rounded-xl border border-border">
+        <Table>
+          <TableHeader>
+            <TableRow>
+              <TableHead>Product</TableHead>
+              <TableHead>Best for</TableHead>
+              <TableHead>Next step</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {utilities.map((item) => (
+              <TableRow>
+                <TableCell class="font-medium">{item.title}</TableCell>
+                <TableCell>{utilityUseCases[item.slug] ?? 'EVRIMA catalog utility — see the product page for scope and requirements.'}</TableCell>
+                <TableCell>
+                  <Button as="a" href={productPath(item.slug)} variant="outline" size="sm">
+                    View details
+                  </Button>
+                </TableCell>
+              </TableRow>
+            ))}
+          </TableBody>
+        </Table>
+      </div>
+
+      <div class="mt-10 grid gap-6 md:grid-cols-2">
+        {utilities.map((item) => (
+          <Card>
+            <CardHeader>
+              <CardTitle>{item.title}</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p class="text-sm text-muted-foreground">{item.desc}</p>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

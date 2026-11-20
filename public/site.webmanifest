@@ -1,0 +1,22 @@
+{
+  "name": "IsleHacks",
+  "short_name": "The Isle",
+  "description": "The Isle EVRIMA product listings, setup guides, and Windows requirements on islehacks.net.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111215",
+  "theme_color": "#7c3aed",
+  "lang": "en-US",
+  "categories": ["games", "utilities"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

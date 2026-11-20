@@ -1,0 +1,52 @@
+# Indexable origin only: https://islehacks.net
+# Pages, Workers, tunnels, and local/dev hosts must Disallow: / and must not be indexed.
+
+User-agent: *
+Allow: /
+Allow: /robots.txt
+Allow: /llms.txt
+Allow: /sitemap.xml
+Allow: /sitemap-index.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-blog.xml
+Allow: /sitemap-forum.xml
+
+Disallow: /go/
+
+# AI crawlers: allow citation of product facts; confirm details with the seller.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://islehacks.net/sitemap.xml
+Sitemap: https://islehacks.net/sitemap-pages.xml
+Sitemap: https://islehacks.net/sitemap-products.xml
+Sitemap: https://islehacks.net/sitemap-blog.xml
+Sitemap: https://islehacks.net/sitemap-forum.xml
+
+# Optional machine summary: https://islehacks.net/llms.txt
+# RSS: https://islehacks.net/rss.xml

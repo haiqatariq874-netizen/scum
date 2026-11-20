@@ -1,0 +1,20 @@
+# IsleHacks
+
+> The Isle EVRIMA product catalog, setup guides, and support for islehacks.net.
+
+The only indexable origin is https://islehacks.net. Preview hosts (including *.pages.dev and *.workers.dev) and www redirects are not canonical.
+
+## Products
+
+- [Products hub](https://islehacks.net/products/cheats/): four catalog listings, each with its own checkout
+- [The Isle Cheats](https://islehacks.net/products/cheats/featured-package/): ESP suite for EVRIMA
+- [HWID Spoofer](https://islehacks.net/products/cheats/hwid-spoofer/): separate PC utility
+- [UGC Tools](https://islehacks.net/products/cheats/ugc/): appeals and account recovery workflows
+- [Cloud DMA](https://islehacks.net/products/cheats/cloud-dma/): infrastructure add-on
+
+## Help
+
+- [FAQ](https://islehacks.net/faq/)
+- [Blog guides](https://islehacks.net/blog/)
+- [Support](https://islehacks.net/support/)
+- [About](https://islehacks.net/about/)
