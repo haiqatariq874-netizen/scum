@@ -52,12 +52,13 @@ const navIconsByPath: Record<string, IconName> = {
 };
 
 const productsHref = withLocalePrefix(ROUTES.products, locale);
+const mainProductHref = withLocalePrefix(`${ROUTES.products}featured-package/`, locale);
 ---
 
 <header class="pointer-events-none fixed inset-x-0 top-0 z-[100] isolate">
  {/* Opaque top scrim — stops page text from peeking through the gap above the floating pill */}
  <div
- class="pointer-events-none absolute inset-x-0 top-0 h-[4.75rem] bg-gradient-to-b from-background from-40% via-background/85 to-transparent dark:from-[#100d18] dark:via-[#100d18]/90"
+ class="pointer-events-none absolute inset-x-0 top-0 h-[4.75rem] bg-gradient-to-b from-background from-40% via-background/85 to-transparent"
  aria-hidden="true"
  />
  <div class="relative flex justify-center px-3 pt-3 sm:px-4 sm:pt-4" data-floating-nav>
@@ -93,7 +94,7 @@ const productsHref = withLocalePrefix(ROUTES.products, locale);
  >
  <div class="flex shrink-0 items-center gap-1" data-header-purchase-group>
  <LanguageSwitcher idSuffix="desktop" />
- <SlideRevealButton href={productsHref} class="hidden lg:inline-flex" ariaLabel={t.ui.browseCheats}>
+ <SlideRevealButton href={mainProductHref} class="hidden lg:inline-flex" ariaLabel={t.ui.browseCheats}>
  {t.ui.browseCheats}
  </SlideRevealButton>
  </div>
@@ -132,7 +133,7 @@ const productsHref = withLocalePrefix(ROUTES.products, locale);
  );
  })}
  </nav>
- <Button as="a" href={productsHref} variant="primary" class="w-full justify-center" aria-label={t.ui.browseCheats}>
+ <Button as="a" href={mainProductHref} variant="primary" class="w-full justify-center" aria-label={t.ui.browseCheats}>
  {t.ui.browseCheatsMobile}
  </Button>
  <div class="flex justify-center pt-1">

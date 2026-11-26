@@ -87,9 +87,14 @@ for (const file of [
 lines.push('', '# Production host only — www/http variants are not indexable');
 const apex = TEMPLATE_SITE_URL;
 const www = `https://www.${TEMPLATE_CANONICAL_DOMAIN}`;
+const legacyHosts = ['islehacks.net', 'www.islehacks.net'];
 lines.push(`${www}/*  ${apex}/:splat  301`);
 lines.push(`http://www.${TEMPLATE_CANONICAL_DOMAIN}/*  ${apex}/:splat  301`);
 lines.push(`http://${TEMPLATE_CANONICAL_DOMAIN}/*  ${apex}/:splat  301`);
+for (const host of legacyHosts) {
+  lines.push(`https://${host}/*  ${apex}/:splat  301`);
+  lines.push(`http://${host}/*  ${apex}/:splat  301`);
+}
 lines.push('');
 fs.writeFileSync(outFile, lines.join('\n'), 'utf8');
 console.log(`Wrote ${seen.size} redirect rules → ${path.relative(root, outFile)}`);

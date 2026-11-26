@@ -451,7 +451,7 @@
 .forum-side-card__banner { background:var(--primary); }
 .forum-vote__up.is-upvoted svg { color:var(--primary); }
 .forum-vote__up:hover:not(:disabled) { color:var(--primary); background:color-mix(in oklch,var(--primary) 12%,transparent); }
-.forum-community-avatar--brand { width:2.6rem; height:2.6rem; border:1px solid var(--border); background:#1e1035; overflow:hidden; }
+.forum-community-avatar--brand { width:2.6rem; height:2.6rem; border:1px solid var(--border); background:var(--card); overflow:hidden; }
 .forum-community-avatar--brand img { display:block; width:100%; height:100%; border-radius:inherit; object-fit:contain; padding:.22rem; }
 .forum-hero h1 { font-size:clamp(1.55rem,3.5vw,2.75rem); }
 @media(min-width:1024px) { .forum-hero h1 { white-space:nowrap; } }

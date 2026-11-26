@@ -178,7 +178,7 @@ html:not(.dark) body:has(#main-content > #hero) > header > div.pointer-events-no
 }
 
 html:not(.dark) body {
-  color: #0a0a0a;
+  color: #18181b;
 }
 
 html:not(.dark) .text-muted-foreground {
@@ -788,12 +788,12 @@ html:not(.dark) .deployment-step-title {
 }
 
 html:not(.dark) .deployment-cta-secondary {
-  background: #e8ecf4;
-  color: #1a1a1a;
+  background: var(--secondary);
+  color: var(--foreground);
 }
 
 html:not(.dark) .deployment-cta-secondary:hover {
-  background: color-mix(in oklch, #e8ecf4 88%, #000000);
+  background: color-mix(in oklch, var(--secondary) 88%, #000000);
 }
 
 html.dark #why-us .why-compare-us-card .why-compare-card-head [data-slot='card-title'],
@@ -871,10 +871,10 @@ html:not(.dark) #why-us .why-compare-us-card .icon-app.why-compare-us-accent {
 html.dark #why-us .why-compare-us-card {
   background: linear-gradient(
     180deg,
-    color-mix(in srgb, var(--primary) 22%, #19131f) 0%,
-    color-mix(in srgb, var(--primary) 12%, #19131f) 28%,
-    color-mix(in srgb, var(--primary) 5%, #19131f) 55%,
-    #19131f 100%
+    color-mix(in srgb, var(--primary) 22%, #171717) 0%,
+    color-mix(in srgb, var(--primary) 12%, #171717) 28%,
+    color-mix(in srgb, var(--primary) 5%, #171717) 55%,
+    #171717 100%
   );
 }
 
@@ -897,12 +897,10 @@ html.dark #why-us .why-compare-us-card {
 
 /* Matches Starwind CardFooter (`bg-muted/50` + border) for card title bands */
 .card-title-band {
-  background: color-mix(in srgb, #1b1624 70%, transparent);
   border-bottom: 1px solid var(--border);
 }
 
 .card-footer-band {
-  background: color-mix(in srgb, #1b1624 70%, transparent);
   border-top: 1px solid var(--border);
 }
 
@@ -911,18 +909,9 @@ html:not(.dark) .card-footer-band {
   background: color-mix(in srgb, var(--muted) 50%, transparent);
 }
 
-/* Force cool navy surfaces — kill any warm/purple card casts */
-html.dark,
-html.dark body {
-  background-color: #100d18;
-}
-
-html.dark .bg-card,
-html.dark [data-slot='card'],
-html.dark [data-sw-card],
-html.dark .features-bento > article {
-  background-color: #191325 !important;
-  background-image: none !important;
+html.dark .card-title-band,
+html.dark .card-footer-band {
+  background: color-mix(in srgb, var(--muted) 70%, transparent);
 }
 
 

@@ -31,9 +31,13 @@
 
 .support-section__card {
   border-color: color-mix(in oklab, var(--border) 85%, var(--primary) 15%);
-  background: color-mix(in oklab, var(--card) 92%, #0f1a2e 8%);
+  background: var(--card);
   box-shadow: none;
   transition: border-color 0.15s ease;
+}
+
+html.dark .support-section__card {
+  background: var(--card);
 }
 
 .support-section__card:hover {

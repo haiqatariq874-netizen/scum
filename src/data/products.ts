@@ -155,10 +155,6 @@ const product: ProductPage = {
     'Feature scope, pricing, and requirements should be confirmed on the current partner listing before checkout.',
   fullFeatures: mainSuiteFeatures,
   systemRequirements: gameCatalog.requirements,
-  addOns: [
-    { title: gameCatalog.cloudDma.title, description: gameCatalog.cloudDma.description },
-    { title: gameCatalog.awsOption.title, description: gameCatalog.awsOption.description },
-  ],
   body: [
     { type: 'h2', text: 'Visual information' },
     {

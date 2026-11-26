@@ -16,7 +16,7 @@ const astroRedirects = Object.fromEntries(
 );
 
 /** Production canonical origin — preview hosts serve the same HTML but should not be indexed. */
-const site = 'https://islehacks.net';
+const site = 'https://islehack.org';
 
 export default defineConfig({
   site,

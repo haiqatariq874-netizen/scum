@@ -109,7 +109,7 @@ function initThemeMetaColor() {
   if (!metaTheme) return;
 
   const update = () => {
-    metaTheme.content = document.documentElement.classList.contains('dark') ? '#7c3aed' : '#f5f7fa';
+    metaTheme.content = document.documentElement.classList.contains('dark') ? '#7f3dee' : '#f5f7fa';
   };
 
   update();

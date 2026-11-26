@@ -3,7 +3,7 @@ export const PH = {
   GAME_NAME: 'The Isle',
   GAME_NAME_DISPLAY: 'The Isle EVRIMA',
   SITE_BRAND: 'IsleHacks',
-  CANONICAL_DOMAIN: 'islehacks.net',
+  CANONICAL_DOMAIN: 'islehack.org',
   RIGHTS_HOLDER: 'Afterthought LLC',
   PLATFORM_NAME: 'Windows PC',
   PRODUCT_NAME: 'The Isle EVRIMA visual tools',

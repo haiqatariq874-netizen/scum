@@ -10,7 +10,7 @@ export function applyTemplateMarketingOverlay(t: Translations): Translations {
 
   t.site.title = `The Isle EVRIMA cheats & tools | ${PH.SITE_BRAND}`;
   t.site.description =
-    'The Isle EVRIMA product listings for Windows PC — player and world ESP, HWID spoofer, UGC recovery, and Cloud DMA requirements on islehacks.net.';
+    'The Isle EVRIMA product listings for Windows PC — player and world ESP, HWID spoofer, UGC recovery, and Cloud DMA requirements on islehack.org.';
   t.site.discord = '';
 
   t.setup.titleLead = 'Set up';

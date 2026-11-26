@@ -1,20 +1,20 @@
 # IsleHacks
 
-> The Isle EVRIMA product catalog, setup guides, and support for islehacks.net.
+> The Isle EVRIMA product catalog, setup guides, and support for islehack.org.
 
-The only indexable origin is https://islehacks.net. Preview hosts (including *.pages.dev and *.workers.dev) and www redirects are not canonical.
+The only indexable origin is https://islehack.org. Preview hosts (including *.pages.dev and *.workers.dev) and www redirects are not canonical.
 
 ## Products
 
-- [Products hub](https://islehacks.net/products/cheats/): four catalog listings, each with its own checkout
-- [The Isle Cheats](https://islehacks.net/products/cheats/featured-package/): ESP suite for EVRIMA
-- [HWID Spoofer](https://islehacks.net/products/cheats/hwid-spoofer/): separate PC utility
-- [UGC Tools](https://islehacks.net/products/cheats/ugc/): appeals and account recovery workflows
-- [Cloud DMA](https://islehacks.net/products/cheats/cloud-dma/): infrastructure add-on
+- [Products hub](https://islehack.org/products/cheats/): four catalog listings, each with its own checkout
+- [The Isle Cheats](https://islehack.org/products/cheats/featured-package/): ESP suite for EVRIMA
+- [HWID Spoofer](https://islehack.org/products/cheats/hwid-spoofer/): separate PC utility
+- [UGC Tools](https://islehack.org/products/cheats/ugc/): appeals and account recovery workflows
+- [Cloud DMA](https://islehack.org/products/cheats/cloud-dma/): infrastructure add-on
 
 ## Help
 
-- [FAQ](https://islehacks.net/faq/)
-- [Blog guides](https://islehacks.net/blog/)
-- [Support](https://islehacks.net/support/)
-- [About](https://islehacks.net/about/)
+- [FAQ](https://islehack.org/faq/)
+- [Blog guides](https://islehack.org/blog/)
+- [Support](https://islehack.org/support/)
+- [About](https://islehack.org/about/)

@@ -1,6 +1,7 @@
 /** Keep in sync with scripts/template-site.mjs — TEMPLATE_CANONICAL_DOMAIN */
-const CANONICAL_HOST = "islehacks.net";
+const CANONICAL_HOST = "islehack.org";
 const WWW_HOST = `www.${CANONICAL_HOST}`;
+const LEGACY_HOSTS = new Set(["islehacks.net", "www.islehacks.net"]);
 const PREVIEW_ROBOTS = `User-agent: *
 Disallow: /
 
@@ -32,7 +33,7 @@ export async function onRequest(context) {
     const url = new URL(context.request.url);
     const host = publicHost(context.request);
 
-    if (host === WWW_HOST) {
+    if (host === WWW_HOST || LEGACY_HOSTS.has(host)) {
       url.hostname = CANONICAL_HOST;
       url.protocol = 'https:';
       return Response.redirect(url.toString(), 301);

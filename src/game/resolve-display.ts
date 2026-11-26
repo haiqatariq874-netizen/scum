@@ -11,7 +11,7 @@ export function resolveDisplayText(text: string): string {
     .replaceAll('The Isle', owner['The Isle'] || game.site.gameName)
     .replaceAll('The Isle EVRIMA', owner['The Isle EVRIMA'] || game.site.gameNameDisplay)
     .replaceAll('IsleHacks', owner['IsleHacks'] || game.site.brandName)
-    .replaceAll('islehacks.net', owner['islehacks.net'] || game.site.canonicalDomain)
+    .replaceAll('islehack.org', owner['islehack.org'] || game.site.canonicalDomain)
     .replaceAll('Windows PC', owner['Windows PC'] || 'PC')
     .replaceAll('https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fthe-isle-novaxware', owner['https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fthe-isle-novaxware'] || game.checkout.externalCheckoutUrl)
     .replaceAll('The Isle EVRIMA visual tools', owner['The Isle EVRIMA visual tools'] || game.site.defaultProductSlug);

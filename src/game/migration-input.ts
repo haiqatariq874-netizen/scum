@@ -38,7 +38,7 @@ export function buildDisplayTokenMap(): Record<string, string> {
     'The Isle': input.gameName || display,
     'The Isle EVRIMA': display,
     'IsleHacks': brand,
-    'islehacks.net': input.domain || '',
+    'islehack.org': input.domain || '',
     'Windows PC': input.platformName || 'PC',
     'https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fthe-isle-novaxware': input.checkoutUrl || '',
   };

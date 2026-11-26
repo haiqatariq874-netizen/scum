@@ -13,8 +13,9 @@ const cards = productPages.map((product) => ({
   eyebrow: product.category ?? 'Product',
   title: product.title,
   tagline: product.cardSummary ?? product.subtitle,
-  description: product.desc,
-  highlights: product.features, buyUrl: product.buyUrl, detailsUrl: `/products/cheats/${product.slug}/`,
+  highlights: product.features.slice(0, 3),
+  buyUrl: product.buyUrl,
+  detailsUrl: `/products/cheats/${product.slug}/`,
 }));
 ---
 
@@ -46,17 +47,13 @@ const cards = productPages.map((product) => ({
         <article class="relative flex min-w-0 overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-colors hover:border-primary/40">
           <div class="absolute inset-x-0 top-0 h-1 bg-primary/70" aria-hidden="true" />
           <div class="flex w-full flex-col p-5 pt-6">
-            <div class="min-h-28">
+            <div>
               <p class="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-primary" style="color: var(--primary-text)">
                 {card.eyebrow}
               </p>
               <h3 class="mt-2 text-xl font-bold leading-tight">{card.title}</h3>
               <p class="mt-2 text-sm font-medium leading-snug text-foreground/90">{card.tagline}</p>
             </div>
-
-            <p class="mt-4 border-t border-border/70 pt-4 text-sm leading-6 text-muted-foreground">
-              {card.description}
-            </p>
 
             <ul class="mt-4 space-y-2 text-sm text-muted-foreground">
               {card.highlights.map((item) => (

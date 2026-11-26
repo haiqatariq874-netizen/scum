@@ -5,8 +5,8 @@ import fs from 'fs';
 const src = 'favicon.jpg';
 
 const master = await sharp(src)
-  .resize(512, 512, { fit: 'contain', background: '#100d18' })
-  .tint('#a78bfa')
+  .resize(512, 512, { fit: 'contain', background: '#0a0a0a' })
+  .tint('#7c3aed')
   .png()
   .toBuffer();
 

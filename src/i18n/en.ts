@@ -170,7 +170,7 @@ export const en: Translations = {
  {
  value: '300+',
  title: 'Users',
- desc: 'PC players using aimbot, ESP and tools on islehacks.net.',
+ desc: 'PC players using aimbot, ESP and tools on islehack.org.',
  },
  ],
  },
@@ -562,7 +562,7 @@ export const en: Translations = {
  num: '01',
  phase: 'Before purchase',
  title: 'Check status',
- desc: 'Read the live banner on islehacks.net before you buy or launch.',
+ desc: 'Read the live banner on islehack.org before you buy or launch.',
  },
  {
  num: '02',
@@ -669,7 +669,7 @@ export const en: Translations = {
  {
  num: '01',
  q: 'Where do I check if The Isle EVRIMA tools are online?',
- a: 'Read the product pages on islehacks.net and any status notes from your order email. Re-check after a game or Windows security update.',
+ a: 'Read the product pages on islehack.org and any status notes from your order email. Re-check after a game or Windows security update.',
  },
  {
  num: '02',
@@ -694,7 +694,7 @@ export const en: Translations = {
  {
  num: '06',
  q: 'Where are products and utilities listed?',
- a: 'The Isle Cheats, HWID Spoofer, Cloud DMA, and UGC Tools live at islehacks.net/products/cheats/ with feature lists and checkout via our partner.',
+ a: 'The Isle Cheats, HWID Spoofer, Cloud DMA, and UGC Tools live at islehack.org/products/cheats/ with feature lists and checkout via our partner.',
  },
  ],
  },
@@ -721,18 +721,18 @@ export const en: Translations = {
  about: {
  title: 'Shop — About Our PC The Isle EVRIMA Shop',
  description:
- 'How IsleHacks publishes The Isle EVRIMA product listings, setup guides, and Windows requirements on islehacks.net.',
+ 'How IsleHacks publishes The Isle EVRIMA product listings, setup guides, and Windows requirements on islehack.org.',
  sections: [
  {
- heading: 'IsleHacks on islehacks.net',
+ heading: 'IsleHacks on islehack.org',
  paragraphs: [
- 'IsleHacks operates islehacks.net, a Windows PC catalog and knowledge base for The Isle EVRIMA product listings. We are not affiliated with Afterthought LLC, Valve, or Steam; game names appear only to help you match listings and guides to the title you play.',
+ 'IsleHacks operates islehack.org, a Windows PC catalog and knowledge base for The Isle EVRIMA product listings. We are not affiliated with Afterthought LLC, Valve, or Steam; game names appear only to help you match listings and guides to the title you play.',
  'The site collects product scope, loader setup steps, and requirement checklists in one place. We link to partner checkout for delivery and publish guides when configs, anti-cheat behavior, or menu layouts change.',
  'Our editorial goal is practical: explain what each listing includes, which Windows security settings apply, and when a utility such as HWID spoofer or UGC recovery is sold separately. We do not invent download counts, player totals, or ranking claims.',
  ],
  },
  {
- heading: 'What you will find on islehacks.net',
+ heading: 'What you will find on islehack.org',
  paragraphs: [
  'Product pages cover the main EVRIMA ESP package plus HWID spoofer, UGC account recovery, and Cloud DMA. Each listing includes feature categories, system requirements, acquisition steps, and links to related blog posts.',
  'Guides document ESP categories, Cloud DMA preparation, patch-day checks on Steam builds, and common loader errors. FAQ and Support answer checkout, HWID questions, and compatibility notes.',
@@ -756,8 +756,8 @@ export const en: Translations = {
  ],
  faqs: [
  {
- q: 'Is IsleHacks the same brand as islehacks.net?',
- a: 'Yes. IsleHacks is the site brand; islehacks.net hosts product pages, guides, and support information.',
+ q: 'Is IsleHacks the same brand as islehack.org?',
+ a: 'Yes. IsleHacks is the site brand; islehack.org hosts product pages, guides, and support information.',
  },
  {
  q: 'Do you guarantee undetected tools after every patch?',
@@ -772,12 +772,12 @@ export const en: Translations = {
  privacy: {
  title: 'Privacy Policy | The Isle EVRIMA Cheats Shop',
  description:
- 'How the The Isle EVRIMA cheats shop at islehacks.net handles analytics, cookies and contact data.',
+ 'How the The Isle EVRIMA cheats shop at islehack.org handles analytics, cookies and contact data.',
  sections: [
  {
  heading: 'Information we collect',
  paragraphs: [
- 'We may collect basic analytics such as page views, device type, browser and approximate region through Google Analytics when it is enabled. Checkout runs on external pages. We do not store payment card data on islehacks.net.',
+ 'We may collect basic analytics such as page views, device type, browser and approximate region through Google Analytics when it is enabled. Checkout runs on external pages. We do not store payment card data on islehack.org.',
  ],
  },
  {
@@ -803,12 +803,12 @@ export const en: Translations = {
  terms: {
  title: 'Terms for The Isle EVRIMA Cheats | License & Refunds',
  description:
- 'Terms for buying The Isle EVRIMA cheats on islehacks.net — license use, delivery, refunds and account risk.',
+ 'Terms for buying The Isle EVRIMA cheats on islehack.org — license use, delivery, refunds and account risk.',
  sections: [
  {
  heading: 'Agreement',
  paragraphs: [
- 'Last updated: September 2026. By using islehacks.net or buying a product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+ 'Last updated: September 2026. By using islehack.org or buying a product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
  ],
  },
  {
@@ -821,7 +821,7 @@ export const en: Translations = {
  {
  heading: 'Checkout and delivery',
  paragraphs: [
- 'Payment and license delivery run on external checkout pages. islehacks.net does not process or store payment card numbers.',
+ 'Payment and license delivery run on external checkout pages. islehack.org does not process or store payment card numbers.',
  'After purchase, use the operator portal linked from your order flow to download the current loader and setup guide before launching The Isle EVRIMA.',
  ],
  },
