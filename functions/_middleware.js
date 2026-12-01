@@ -1,7 +1,7 @@
 /** Keep in sync with scripts/template-site.mjs — TEMPLATE_CANONICAL_DOMAIN */
-const CANONICAL_HOST = "islehack.org";
+const CANONICAL_HOST = "scumhacks.com";
 const WWW_HOST = `www.${CANONICAL_HOST}`;
-const LEGACY_HOSTS = new Set(["islehacks.net", "www.islehacks.net"]);
+const LEGACY_HOSTS = new Set(["scumhacks.com", "www.scumhacks.com", "scumhacks.com", "www.scumhacks.com"]);
 const PREVIEW_ROBOTS = `User-agent: *
 Disallow: /
 

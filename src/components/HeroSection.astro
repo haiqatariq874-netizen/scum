@@ -38,6 +38,10 @@ const heroMarqueePills = [
           <span class="block text-foreground">{auditSeo('/')?.h1 ?? h.titleLine1}</span>
         </h1>
 
+        <h2 class="max-w-xl text-lg font-semibold leading-snug text-primary md:text-xl">
+          {auditSeo('/')?.h2 ?? h.titleLine2}
+        </h2>
+
         <p class="max-w-xl text-sm leading-relaxed text-neutral-800 dark:text-neutral-400 md:text-base">
           {auditSeo(Astro.url.pathname)?.intro ?? h.subtitle}
         </p>

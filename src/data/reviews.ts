@@ -1,4 +1,4 @@
-// AUTO-GENERATED — owner-supplied copy lives in reviews.txt (120 reviews).
+// Owner-supplied copy lives in reviews.txt (120 reviews).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,138 +10,39 @@ function loadReviewsText(): string {
   return fs.readFileSync(fromSource, 'utf8');
 }
 
-const suppliedReviews = loadReviewsText();
+export interface CustomerReview {
+  id: number;
+  username: string;
+  rating: number;
+  body: string;
+}
 
-export interface CustomerReview { id:number; username:string; rating:number; body:string }
-type T=[string,number,string];
-const placeholderReviews:T[]=[
-  ['@placeholder_user_001', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_002', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_003', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_004', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_005', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_006', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_007', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_008', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_009', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_010', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_011', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_012', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_013', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_014', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_015', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_016', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_017', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_018', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_019', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_020', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_021', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_022', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_023', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_024', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_025', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_026', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_027', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_028', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_029', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_030', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_031', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_032', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_033', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_034', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_035', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_036', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_037', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_038', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_039', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_040', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_041', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_042', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_043', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_044', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_045', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_046', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_047', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_048', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_049', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_050', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_051', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_052', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_053', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_054', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_055', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_056', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_057', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_058', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_059', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_060', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_061', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_062', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_063', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_064', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_065', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_066', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_067', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_068', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_069', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_070', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_071', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_072', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_073', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_074', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_075', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_076', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_077', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_078', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_079', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_080', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_081', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_082', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_083', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_084', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_085', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_086', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_087', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_088', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_089', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_090', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_091', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_092', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_093', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_094', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_095', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_096', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_097', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_098', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_099', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_100', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_101', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_102', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_103', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_104', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_105', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_106', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_107', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_108', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_109', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_110', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_111', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_112', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_113', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_114', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_115', 5, 'verified review text supplied during migration.'],
-  ['@placeholder_user_116', 1, 'verified review text supplied during migration.'],
-  ['@placeholder_user_117', 2, 'verified review text supplied during migration.'],
-  ['@placeholder_user_118', 3, 'verified review text supplied during migration.'],
-  ['@placeholder_user_119', 4, 'verified review text supplied during migration.'],
-  ['@placeholder_user_120', 5, 'verified review text supplied during migration.'],
-];
-const matches = [...suppliedReviews.matchAll(/^User:\s+(@\S+)\s+\u2014\s+(\u2605+)/gm)];
+type T = [string, number, string];
+
+const suppliedReviews = loadReviewsText();
+const matches = [...suppliedReviews.matchAll(/^User:\s+(@\S+)\s+[\u2014-]\s+(\u2605+)/gm)];
 const reviews: T[] = matches.map((match, index) => {
   const start = (match.index ?? 0) + match[0].length;
   const end = matches[index + 1]?.index ?? suppliedReviews.length;
-  const body = suppliedReviews.slice(start, end).match(/"([\s\S]*?)"/)?.[1]?.replace(/\s+/g, ' ').trim() ?? '';
+  const body =
+    suppliedReviews
+      .slice(start, end)
+      .match(/"([\s\S]*?)"/)?.[1]
+      ?.replace(/\\"/g, '"')
+      .replace(/\s+/g, ' ')
+      .trim() ?? '';
   return [match[1], match[2].length, body];
 });
-export const customerReviews:CustomerReview[]=reviews.map(([username,rating,body],index)=>({id:index+1,username,rating,body}));
-export const REVIEWS_VERIFIED_ON='2026-11-20';
+
+if (reviews.length !== 120) {
+  throw new Error(`reviews.ts: expected 120 parsed reviews, got ${reviews.length}`);
+}
+
+export const customerReviews: CustomerReview[] = reviews.map(([username, rating, body], index) => ({
+  id: index + 1,
+  username,
+  rating,
+  body,
+}));
+
+export const REVIEWS_VERIFIED_ON = '2026-11-29';

@@ -2,19 +2,19 @@ import type { Translations } from '../../../i18n/types';
 import { PH } from '../../placeholders';
 import { applyTemplateHomepage } from './homepage';
 
-/** IsleHacks marketing overlay on base English chrome. */
+/** SCUM Cheats marketing overlay on base English chrome. */
 export function applyTemplateMarketingOverlay(t: Translations): Translations {
   const g = PH.GAME_NAME_DISPLAY;
 
   applyTemplateHomepage(t, { productBase: '/products/cheats/' });
 
-  t.site.title = `The Isle EVRIMA cheats & tools | ${PH.SITE_BRAND}`;
+  t.site.title = `${g} cheats & tools | ${PH.SITE_BRAND}`;
   t.site.description =
-    'The Isle EVRIMA product listings for Windows PC — player and world ESP, HWID spoofer, UGC recovery, and Cloud DMA requirements on islehack.org.';
+    `${g} product listings for Windows PC — player and world ESP, loot and vehicle awareness, HWID spoofer, UGC recovery, and Cloud DMA requirements on ${PH.CANONICAL_DOMAIN}.`;
   t.site.discord = '';
 
   t.setup.titleLead = 'Set up';
-  t.setup.titleHighlight = 'The Isle EVRIMA package';
+  t.setup.titleHighlight = `${g} package`;
   t.setup.intro =
     'Confirm Windows security requirements, review the live product page, then follow checkout and loader steps from the vendor portal.';
   t.setup.steps = [
@@ -35,11 +35,11 @@ export function applyTemplateMarketingOverlay(t: Translations): Translations {
     },
   ];
 
-  t.faq.subtitle = 'Answers about the four IsleHacks listings, delivery, and Windows setup.';
+  t.faq.subtitle = `Answers about the four ${PH.SITE_BRAND} listings, delivery, and Windows setup.`;
   t.faq.pageHeroDesc =
-    'Quick answers on the main EVRIMA package, HWID spoofer, UGC recovery, Cloud DMA, and supported Windows builds.';
+    `Quick answers on the main ${g} package, HWID spoofer, UGC recovery, Cloud DMA, and supported Windows builds.`;
   t.blog.subtitle = `Setup and purchase guides for ${g}.`;
-  t.blog.heroImageAlt = 'The Isle EVRIMA gameplay scenery';
+  t.blog.heroImageAlt = 'SCUM gameplay scenery';
   t.footer.tagline = `${PH.SITE_BRAND} — ${g} product listings and setup guides for Windows PC.`;
   t.footer.exploreLinks = [
     { href: '/', label: 'Features', ariaLabel: 'Features', scrollTarget: 'features' },

@@ -1,38 +1,224 @@
+import type { IconName } from '../components/icons/types';
 import type { SiteFaqItem } from './faq';
 
 export const purchaseFaqs: SiteFaqItem[] = [
-  { "id": "plans", "topic": "plans", "icon": "navFaq", "q": "Which access options are available for The Isle EVRIMA?", "a": "Review the current product page and checkout for the access options shown at the time of purchase. Confirm the game branch and requirements before choosing an option." },
-  { "id": "requirements", "topic": "safety", "icon": "navFaq", "q": "What are the listed system requirements?", "a": "The product page lists Windows 10 or Windows 11 with HVCI, Core Isolation, TPM, and Secure Boot enabled. Check each requirement on the PC you plan to use." },
-  { "id": "cloud", "topic": "setup", "icon": "navFaq", "q": "Is Cloud DMA required?", "a": "Cloud DMA is listed as required for full functionality on supported builds. Review the current product details and confirm your setup before ordering." },
-  { "id": "utilities", "topic": "products", "icon": "navFaq", "q": "What visual information is listed?", "a": "The current listing includes player, NPC, animal, corpse, gore, fruit, and water visual categories. Feature scope should always be checked on the live product page." },
-  { "id": "activation", "topic": "esp", "icon": "navFaq", "q": "Which game branch is this product for?", "a": "The Isle product is listed for EVRIMA. Confirm that you are using the supported branch before you begin configuration." },
-  { "id": "transfer", "topic": "scripts", "icon": "navFaq", "q": "What should I do after changing my PC?", "a": "Repeat the Windows, HVCI, Core Isolation, TPM, Secure Boot, game-branch, and Cloud DMA checks. Use the official support route for account-specific questions." },
-  { "id": "updates", "topic": "blog", "icon": "navFaq", "q": "What should I check after a game or Windows update?", "a": "Revisit the current product listing, confirm the game branch and listed requirements, then start from your saved configuration profile. Avoid changing several unrelated settings at once." },
-  { "id": "risk", "topic": "plans", "icon": "navFaq", "q": "What should I consider before configuring a profile?", "a": "Start with the documented scope, your game branch, Windows requirements, display resolution, and a small profile. Do not assume unlisted behaviour or compatibility." },
-  { "id": "support", "topic": "safety", "icon": "navFaq", "q": "What information should I include in a support request?", "a": "Include the The Isle branch, Windows version, display mode, the requirement you checked, the active profile, and the exact behaviour you observed. Keep private order information out of public discussions." },
-  { "id": "terms", "topic": "setup", "icon": "navFaq", "q": "Where can I review checkout terms?", "a": "Review the terms presented on the current checkout page before completing an order. Keep a copy of the information shown for your records." },
-  { "id": "features", "topic": "products", "icon": "navFaq", "q": "Which labels can be configured?", "a": "The listing includes labels such as box, snapline, name, distance, health, stamina, growth, species, player direction, head dot, and visible check. Enable only the labels that improve clarity for your setup." },
-  { "id": "utility-scopes", "topic": "esp", "icon": "navFaq", "q": "How should I organise visual categories?", "a": "Keep player, NPC, animal, and world-resource information as separate groups. Test one group at a time at your usual resolution, then save the profile that remains readable." },
-  { "id": "order-record", "topic": "scripts", "icon": "navFaq", "q": "What records should I keep after checkout?", "a": "Keep your order confirmation and a short note of the system and configuration checks you completed. Do not share private order details publicly." },
-  { "id": "delivery-check", "topic": "blog", "icon": "navFaq", "q": "What should I do if I need help after ordering?", "a": "Use the contact route provided with your order. Describe the current issue clearly and include only the account details requested through that private channel." },
-  { "id": "windows-edition", "topic": "plans", "icon": "navFaq", "q": "Which Windows versions are listed?", "a": "The product page lists Windows 10 and Windows 11. Confirm your actual Windows version and required security settings before purchase." },
-  { "id": "separate-services", "topic": "safety", "icon": "navFaq", "q": "Are all technical requirements included in the product?", "a": "Cloud DMA is listed as a requirement for full functionality on supported builds. Review the live product and checkout pages for the current order scope." },
-  { "id": "error-details", "topic": "setup", "icon": "navFaq", "q": "How do I describe a setup issue clearly?", "a": "State the game branch, Windows version, display mode, settings you changed, what you expected, and what happened instead. One concise, repeatable example is more useful than a broad description." },
-  { "id": "follow-up", "topic": "products", "icon": "navFaq", "q": "Where can I find the current feature list?", "a": "Use the The Isle product page as the reference for the current feature list and technical requirements. Older screenshots and third-party summaries may not reflect the present listing." },
-  { "id": "home-offer", "topic": "esp", "icon": "navFaq", "q": "What is The Isle EVRIMA visual setup?", "a": "It is a configuration approach based on the listed player, NPC, animal, world, status, and HUD options. Begin with the category that answers one clear on-screen question." },
-  { "id": "home-duration", "topic": "scripts", "icon": "navFaq", "q": "When should I check the access details?", "a": "Check the live product and checkout pages immediately before purchase. That is where the current access information and order terms are presented." },
-  { "id": "home-before-buy", "topic": "blog", "icon": "navFaq", "q": "What should I confirm before purchasing?", "a": "Confirm The Isle EVRIMA, Windows 10 or 11, HVCI, Core Isolation, TPM, Secure Boot, Cloud DMA, and the current product scope before using the checkout link." },
-  { "id": "home-extra", "topic": "plans", "icon": "navFaq", "q": "Why should I review the complete order?", "a": "A complete review makes it easier to confirm that the selected access and listed technical requirements match the setup you intend to use." },
-  { "id": "home-evidence", "topic": "safety", "icon": "navFaq", "q": "How should I evaluate product screenshots and descriptions?", "a": "Use supplied images as illustrations and the current product page as the feature reference. Compare the named categories and requirements rather than making assumptions from a single image." },
-  { "id": "home-help", "topic": "setup", "icon": "navFaq", "q": "Where can I get setup help?", "a": "Use the support route shown with your order. Include the exact requirement or configuration question and avoid posting private information in public channels." },
-  { "id": "catalog", "topic": "products", "icon": "navFaq", "q": "Where can I compare The Isle product details?", "a": "Visit the product page for the current feature categories, system requirements, images, and checkout path. Use the blog guides for configuration context." },
-  { "id": "pricing", "topic": "esp", "icon": "navFaq", "q": "Where can I see current purchase information?", "a": "Current purchase information is shown on the live product and checkout pages. Review it there rather than relying on copied or outdated figures." },
-  { "id": "refunds", "topic": "scripts", "icon": "navFaq", "q": "Where can I review refund information?", "a": "Review the applicable terms before checkout and keep the order record. For an order-specific question, use the official support route." },
-  { "id": "hardware", "topic": "blog", "icon": "navFaq", "q": "Which PC details are useful for configuration?", "a": "Record Windows version, HVCI, Core Isolation, TPM, Secure Boot, display resolution, game branch, and Cloud DMA status. These details help you compare a setup accurately." },
-  { "id": "discord", "topic": "plans", "icon": "navFaq", "q": "Can I post my order details in a community channel?", "a": "No. Keep order records, account credentials, and other private information in the designated private support channel only." },
-  { "id": "documentation", "topic": "safety", "icon": "navFaq", "q": "Why should I keep a configuration note?", "a": "A short note of your profile, resolution, and requirement checks gives you a known baseline after a system or game update and makes troubleshooting more precise." },
-  { "id": "scope", "topic": "setup", "icon": "navFaq", "q": "How do I keep my configuration manageable?", "a": "Start with a small profile, make one change at a time, test it in a familiar area, and save the version that stays clear at your normal resolution." }
+  {
+    "id": "plans",
+    "topic": "plans",
+    "icon": "navFaq",
+    "q": "Which SCUM cheat product access option should I choose?",
+    "a": "Review the current product page and checkout for monthly or lifetime access. Confirm the feature scope and Windows requirements before you choose a plan."
+  },
+  {
+    "id": "requirements",
+    "topic": "safety",
+    "icon": "navFaq",
+    "q": "What Windows requirements does the SCUM cheat product have?",
+    "a": "The listing targets Windows 10 or 11 with HVCI, Core Isolation, TPM, and Secure Boot enabled. Match those settings on your PC before checkout."
+  },
+  {
+    "id": "cloud",
+    "topic": "setup",
+    "icon": "navFaq",
+    "q": "Is Cloud DMA required for this SCUM cheat product?",
+    "a": "Cloud DMA is listed as required for full functionality on supported builds. It is sold separately from the main SCUM package."
+  },
+  {
+    "id": "utilities",
+    "topic": "products",
+    "icon": "navFaq",
+    "q": "What cheat products are listed alongside the main SCUM package?",
+    "a": "HWID Spoofer and UGC recovery are separate catalog products with their own checkout links. They are not bundled into the main ESP suite by default."
+  },
+  {
+    "id": "activation",
+    "topic": "esp",
+    "icon": "navFaq",
+    "q": "Which game does this SCUM cheat product support?",
+    "a": "The main package is listed for SCUM on PC. Confirm you are on the supported client build before you configure modules."
+  },
+  {
+    "id": "transfer",
+    "topic": "scripts",
+    "icon": "navFaq",
+    "q": "Can I use SCUM cheat configs on another PC?",
+    "a": "Use create, save, and load config profiles documented on the product page. Keep a copy of working profiles before you change hardware."
+  },
+  {
+    "id": "updates",
+    "topic": "blog",
+    "icon": "navFaq",
+    "q": "When should I check for SCUM cheat product updates?",
+    "a": "Recheck compatibility notes after major SCUM or BattlEye patches. Partner updates are included for active access periods per the listing."
+  },
+  {
+    "id": "risk",
+    "topic": "plans",
+    "icon": "navFaq",
+    "q": "What product details should I review before buying SCUM cheats?",
+    "a": "Third-party tools carry inherent risk. Read the product scope, use official support channels, and avoid sharing order keys in public posts."
+  },
+  {
+    "id": "support",
+    "topic": "safety",
+    "icon": "navFaq",
+    "q": "What should I include in a SCUM cheat product support request?",
+    "a": "Include SCUM build, Windows version, display mode, active profile, and the exact behaviour you observed. Keep private order details out of public discussions."
+  },
+  {
+    "id": "terms",
+    "topic": "setup",
+    "icon": "navFaq",
+    "q": "Where are the terms for SCUM cheat products explained?",
+    "a": "Use the partner checkout page and this site’s Terms page for billing, delivery, and acceptable-use context."
+  },
+  {
+    "id": "features",
+    "topic": "products",
+    "icon": "navFaq",
+    "q": "What features are listed for the SCUM cheat product?",
+    "a": "Player, zombie, item, and vehicle ESP, aim tools, HUD utilities, and config save/load appear on the live product page. Treat that page as the source of truth."
+  },
+  {
+    "id": "utility-scopes",
+    "topic": "esp",
+    "icon": "navFaq",
+    "q": "Do SCUM cheat utilities replace the main product license?",
+    "a": "No. HWID Spoofer, UGC, and Cloud DMA are separate services with their own checkout and scope."
+  },
+  {
+    "id": "order-record",
+    "topic": "scripts",
+    "icon": "navFaq",
+    "q": "What order details should I keep for my SCUM cheat product?",
+    "a": "Save your confirmation email and checkout receipt. Support may ask for order context without posting it publicly."
+  },
+  {
+    "id": "delivery-check",
+    "topic": "blog",
+    "icon": "navFaq",
+    "q": "How is SCUM cheat product delivery handled after checkout?",
+    "a": "Checkout redirects to the partner store for payment and loader access. Follow the portal steps shown immediately after purchase."
+  },
+  {
+    "id": "windows-edition",
+    "topic": "plans",
+    "icon": "navFaq",
+    "q": "Which Windows editions support the SCUM cheat product?",
+    "a": "Windows 10 and Windows 11 are listed. Confirm firmware security features on your specific edition before install."
+  },
+  {
+    "id": "separate-services",
+    "topic": "safety",
+    "icon": "navFaq",
+    "q": "Why are some SCUM cheat services sold separately?",
+    "a": "Cloud DMA and certain utilities are infrastructure or recovery tools with separate pricing on the catalog."
+  },
+  {
+    "id": "error-details",
+    "topic": "setup",
+    "icon": "navFaq",
+    "q": "How should I report SCUM cheat loader errors?",
+    "a": "Describe steps in order, include exact messages, and note recent Windows or game updates. Attach cropped screenshots when safe."
+  },
+  {
+    "id": "follow-up",
+    "topic": "products",
+    "icon": "navFaq",
+    "q": "Where can I find the current SCUM cheat product feature list?",
+    "a": "Use the SCUM product page for the authoritative feature list and technical requirements."
+  },
+  {
+    "id": "home-offer",
+    "topic": "esp",
+    "icon": "navFaq",
+    "q": "What is included with the SCUM cheat product?",
+    "a": "The catalog summarizes ESP, aim tools, HUD utilities, and config profiles for SCUM on supported Windows builds."
+  },
+  {
+    "id": "home-duration",
+    "topic": "scripts",
+    "icon": "navFaq",
+    "q": "Should I choose monthly or lifetime SCUM cheat access?",
+    "a": "Monthly access is priced for a 31-day window; lifetime is a one-time payment on the partner listing. Both include the same feature set."
+  },
+  {
+    "id": "home-before-buy",
+    "topic": "blog",
+    "icon": "navFaq",
+    "q": "What should I confirm before purchasing a SCUM cheat product?",
+    "a": "Confirm Windows requirements, Cloud DMA needs, SCUM build support, and live product status on the partner page."
+  },
+  {
+    "id": "home-extra",
+    "topic": "plans",
+    "icon": "navFaq",
+    "q": "Which SCUM cheat product add-ons are required?",
+    "a": "Only if you need Cloud DMA for full functionality or a separate utility such as HWID recovery. Review the complete order before paying."
+  },
+  {
+    "id": "home-evidence",
+    "topic": "safety",
+    "icon": "navFaq",
+    "q": "Do SCUM cheat product screenshots match the current listing?",
+    "a": "Screenshots illustrate listed module categories. Always cross-check labels on the live product page before you buy."
+  },
+  {
+    "id": "home-help",
+    "topic": "setup",
+    "icon": "navFaq",
+    "q": "Where do I get help with my SCUM cheat product after purchase?",
+    "a": "Use the Support page and partner portal ticket flow. Discord may be listed for status updates when available."
+  },
+  {
+    "id": "catalog",
+    "topic": "products",
+    "icon": "navFaq",
+    "q": "Where can I compare SCUM cheat product details?",
+    "a": "Visit the products hub for the main suite, HWID Spoofer, UGC, and Cloud DMA, each with its own checkout."
+  },
+  {
+    "id": "pricing",
+    "topic": "esp",
+    "icon": "navFaq",
+    "q": "What are the listed prices for SCUM cheat products?",
+    "a": "Verified partner pricing at catalog sync: $35 monthly and $150 lifetime for the main SCUM package. Confirm live prices on checkout."
+  },
+  {
+    "id": "refunds",
+    "topic": "scripts",
+    "icon": "navFaq",
+    "q": "How do refunds work for SCUM cheat products?",
+    "a": "Refund policy is defined by the partner processor. Review checkout terms before payment."
+  },
+  {
+    "id": "hardware",
+    "topic": "blog",
+    "icon": "navFaq",
+    "q": "What should I do if I change hardware for my SCUM cheat product?",
+    "a": "Revisit Windows security settings and saved configs after major hardware or display changes."
+  },
+  {
+    "id": "discord",
+    "topic": "plans",
+    "icon": "navFaq",
+    "q": "Is Discord support available for SCUM cheat products?",
+    "a": "Discord may be used for community status when a link is published on the site. Order-specific help belongs in official support channels."
+  },
+  {
+    "id": "documentation",
+    "topic": "safety",
+    "icon": "navFaq",
+    "q": "Where are the setup guides for SCUM cheat products?",
+    "a": "Blog and FAQ pages explain configuration tasks; the product page lists requirements and module names."
+  },
+  {
+    "id": "scope",
+    "topic": "setup",
+    "icon": "navFaq",
+    "q": "Does this site sell SCUM cheat products directly?",
+    "a": "scumhacks.com is a catalog and guide site. Checkout redirects to the partner store for payment and delivery."
+  }
 ];
-
 export const MAIN_FAQ_IDS = ["plans","requirements","cloud","utilities","activation","transfer","updates","risk","support","terms","features","utility-scopes","order-record","delivery-check","windows-edition","separate-services","error-details","follow-up"];
 export const HOME_FAQ_IDS = ["home-offer","home-duration","home-before-buy","home-extra","home-evidence","home-help"];

@@ -1,0 +1,62 @@
+{
+  "forest-rifle-standoff-tactical-hud": {
+    "webp": "/images/scum/forest-rifle-standoff-tactical-hud.webp",
+    "avif": "/images/scum/forest-rifle-standoff-tactical-hud.avif"
+  },
+  "moonlit-jungle-survival-ruins": {
+    "webp": "/images/scum/moonlit-jungle-survival-ruins.webp",
+    "avif": "/images/scum/moonlit-jungle-survival-ruins.avif"
+  },
+  "forest-fps-hud": {
+    "webp": "/images/scum/forest-fps-hud.webp",
+    "avif": "/images/scum/forest-fps-hud.avif"
+  },
+  "tactical-meadow-power-lines": {
+    "webp": "/images/scum/tactical-meadow-power-lines.webp",
+    "avif": "/images/scum/tactical-meadow-power-lines.avif"
+  },
+  "tactical-gate-esp-overlays": {
+    "webp": "/images/scum/tactical-gate-esp-overlays.webp",
+    "avif": "/images/scum/tactical-gate-esp-overlays.avif"
+  },
+  "rainy-rural-scum-survival": {
+    "webp": "/images/scum/rainy-rural-scum-survival.webp",
+    "avif": "/images/scum/rainy-rural-scum-survival.avif"
+  },
+  "scum-esp-weathered-fortress": {
+    "webp": "/images/scum/scum-esp-weathered-fortress.webp",
+    "avif": "/images/scum/scum-esp-weathered-fortress.avif"
+  },
+  "nighttime-survival-compound-hud": {
+    "webp": "/images/scum/nighttime-survival-compound-hud.webp",
+    "avif": "/images/scum/nighttime-survival-compound-hud.avif"
+  },
+  "neon-esp-industrial-window": {
+    "webp": "/images/scum/neon-esp-industrial-window.webp",
+    "avif": "/images/scum/neon-esp-industrial-window.avif"
+  },
+  "moonlit-stone-house-hud": {
+    "webp": "/images/scum/moonlit-stone-house-hud.webp",
+    "avif": "/images/scum/moonlit-stone-house-hud.avif"
+  },
+  "misty-rain-industrial-complex": {
+    "webp": "/images/scum/misty-rain-industrial-complex.webp",
+    "avif": "/images/scum/misty-rain-industrial-complex.avif"
+  },
+  "gritty-scum-street-hud": {
+    "webp": "/images/scum/gritty-scum-street-hud.webp",
+    "avif": "/images/scum/gritty-scum-street-hud.avif"
+  },
+  "tactical-safehouse-survival": {
+    "webp": "/images/scum/tactical-safehouse-survival.webp",
+    "avif": "/images/scum/tactical-safehouse-survival.avif"
+  },
+  "scum-night-raid-esp-overlays": {
+    "webp": "/images/scum/scum-night-raid-esp-overlays.webp",
+    "avif": "/images/scum/scum-night-raid-esp-overlays.avif"
+  },
+  "crouched-soldier-rusted-wall": {
+    "webp": "/images/scum/crouched-soldier-rusted-wall.webp",
+    "avif": "/images/scum/crouched-soldier-rusted-wall.avif"
+  }
+}

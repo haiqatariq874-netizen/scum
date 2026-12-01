@@ -1,8 +1,8 @@
 import type { GameInstance } from './types';
-import { templateGame } from './instances/template';
+import { scumGame } from './instances/scum';
 
 /** Active game instance. Replace via migration/game.input.json + npm run template:generate */
-export const game: GameInstance = templateGame;
+export const game: GameInstance = scumGame;
 
 export type { GameCheckoutConfig, GameInstance, GameProductManifest, GameRoutesConfig, GameSiteConfig } from './types';
 export { PH } from './placeholders';

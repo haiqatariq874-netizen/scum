@@ -35,12 +35,13 @@ export function buildDisplayTokenMap(): Record<string, string> {
   const display = input.gameNameDisplay || input.gameName || '';
   const brand = input.siteBrand || `${display} Catalog`;
   const map: Record<string, string> = {
-    'The Isle': input.gameName || display,
-    'The Isle EVRIMA': display,
-    'IsleHacks': brand,
-    'islehack.org': input.domain || '',
+    'SCUM': input.gameName || display,
+    'SCUM': display,
+    'SCUM Cheats': brand,
+    'scumhacks.com': input.domain || '',
     'Windows PC': input.platformName || 'PC',
-    'https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fthe-isle-novaxware': input.checkoutUrl || '',
+    'https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fscum-cheats': input.checkoutUrl || '',
+    'https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fscum&sf=zadeyo': input.checkoutUrl || '',
   };
   if (input.rightsHolder && !input.rightsHolder.includes('[[')) {
     map['Afterthought LLC'] = input.rightsHolder;

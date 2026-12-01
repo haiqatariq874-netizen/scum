@@ -37,7 +37,7 @@ const {
 } = Astro.props;
 
 const displaySrc = resolvePublicImageSrc(src, 'card');
-const modern = displaySrc.startsWith('/images/gallery/') || displaySrc.startsWith('/images/brand/');
+const modern = displaySrc.startsWith('/images/scum/') || displaySrc.startsWith('/images/gallery/') || displaySrc.startsWith('/images/brand/');
 const tieredGallery = (displaySrc.startsWith('/images/game/') || displaySrc.startsWith('/images/placeholders/')) && Boolean(widths?.length);
 const stem = displaySrc.replace(/\.(png|jpe?g|webp|avif)$/i, '');
 const encodedDisplaySrc = encodeURI(displaySrc);

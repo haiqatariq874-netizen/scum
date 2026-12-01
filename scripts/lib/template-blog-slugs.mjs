@@ -18,7 +18,7 @@ export const TEMPLATE_BLOG_SLUGS = [
   'dma',
   'recoil',
   'windows',
-  'radar',
+  'map-awareness',
 ];
 
 /** Topics that must not appear in auto-generated blogs, FAQs as primary SEO targets, or landing copy. */

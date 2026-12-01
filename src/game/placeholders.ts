@@ -1,13 +1,13 @@
 /** Replace these tokens when migrating to a new game. */
 export const PH = {
-  GAME_NAME: 'The Isle',
-  GAME_NAME_DISPLAY: 'The Isle EVRIMA',
-  SITE_BRAND: 'IsleHacks',
-  CANONICAL_DOMAIN: 'islehack.org',
+  GAME_NAME: 'SCUM',
+  GAME_NAME_DISPLAY: 'SCUM',
+  SITE_BRAND: 'SCUM Cheats',
+  CANONICAL_DOMAIN: 'scumhacks.com',
   RIGHTS_HOLDER: 'Afterthought LLC',
   PLATFORM_NAME: 'Windows PC',
-  PRODUCT_NAME: 'The Isle EVRIMA visual tools',
-  CHECKOUT_URL: 'https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fthe-isle-novaxware',
+  PRODUCT_NAME: 'SCUM visual tools',
+  CHECKOUT_URL: 'https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fscum&sf=zadeyo',
   SUPPORT_EMAIL: 'SUPPORT_EMAIL',
   DISCORD_URL: 'DISCORD_URL',
 } as const;

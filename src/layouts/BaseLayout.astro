@@ -159,7 +159,7 @@ const ogLocaleAlternates = alternates
     />
     <link rel="sitemap" type="text/xml" title="Sitemap" href="/sitemap.xml" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="icon" href="/images/isle/favicon.jpg" type="image/jpeg" />
+    <link rel="icon" href="/images/scum/forest-rifle-standoff-tactical-hud.webp" type="image/webp" />
 
     <meta property="og:title" content={pageTitleOut} />
     <meta property="og:description" content={pageDescriptionOut} />
@@ -287,7 +287,7 @@ const ogLocaleAlternates = alternates
         const host = location.hostname;
         const isLocal = host === 'localhost' || host === '127.0.0.1' || host === '0.0.0.0';
         if (!('serviceWorker' in navigator)) return;
-        // Dev: never register — a stale SW can pin English HTML and break language switching.
+        // Dev: never register â€” a stale SW can pin English HTML and break language switching.
         if (isLocal) {
           navigator.serviceWorker.getRegistrations().then((regs) => {
             regs.forEach((reg) => reg.unregister());

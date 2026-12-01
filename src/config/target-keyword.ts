@@ -1,5 +1,5 @@
 /** Primary EN SERP phrase placeholder — set per game in keywords.ts during migration. */
-export const TARGET_KEYWORD = 'The Isle EVRIMA tools';
+export const TARGET_KEYWORD = 'SCUM tools';
 
 export function hasTargetKeyword(text: string): boolean {
  return text.toLowerCase().includes(TARGET_KEYWORD);

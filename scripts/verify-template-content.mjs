@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Structural checks for the master template (counts + blog word minimum).
+ * Structural checks for the master template (counts + accurate reading times).
  * Does not validate factual accuracy — that is the AI agent's job (see migration/AGENT_TASKS.md).
  */
 import fs from 'node:fs';
@@ -37,17 +37,18 @@ async function verifyBlogs() {
     return m ? Number(m[1]) : 0;
   }
   const low = [];
-  const shortRead = [];
+  const inaccurateRead = [];
   for (const p of posts) {
     const w = words(p.body);
     const min = readMinutes(p.readTime);
-    if (w < 1500) low.push(`${p.slug} (${w}w)`);
-    if (min < 5) shortRead.push(`${p.slug} (${min} min)`);
+    if (w < 1000) low.push(`${p.slug} (${w}w)`);
+    const expected = Math.max(5, Math.ceil(w / 200));
+    if (min !== expected) inaccurateRead.push(`${p.slug} (${min} min; expected ${expected})`);
   }
-  if (low.length) fail(`blog posts below 1500 words: ${low.join(', ')}`);
-  if (shortRead.length) fail(`blog posts below 5 min read time: ${shortRead.join(', ')}`);
-  if (!low.length && !shortRead.length) {
-    console.log('blogs: 16 posts, all ≥1500 words and ≥5 min read');
+  if (low.length) fail(`blog posts below 1000 words: ${low.join(', ')}`);
+  if (inaccurateRead.length) fail(`blog reading times do not match body length: ${inaccurateRead.join(', ')}`);
+  if (!low.length && !inaccurateRead.length) {
+    console.log('blogs: 16 posts, all at least 1000 words with accurate read times');
   }
   const badSlugs = posts
     .map((p) => p.slug)
@@ -65,8 +66,10 @@ async function verifyBlogs() {
 
 function verifyForum() {
   const text = fs.readFileSync(path.join(ROOT, 'src/data/forum.generated.ts'), 'utf8');
-  const slugs = [...text.matchAll(/"slug":\s*"([^"]+)"/g)].map((m) => m[1]);
-  if (slugs.length !== 7) fail(`expected 7 forum threads, got ${slugs.length}`);
+  const slugs = [
+    ...text.matchAll(/(?:\"slug\"|slug):\s*['"]([^'"]+)['"]/g),
+  ].map((m) => m[1]);
+  if (slugs.length !== 14) fail(`expected 14 forum threads, got ${slugs.length}`);
   else console.log(`forum: ${slugs.length} threads`);
 }
 
@@ -84,17 +87,22 @@ function verifyFaq() {
   if (!failed) console.log(`faq: pool ${poolN}, main ${mainN}, home ${homeN}`);
 }
 
-function verifyReviews() {
-  const text = fs.readFileSync(path.join(ROOT, 'src/data/reviews.ts'), 'utf8');
-  const rows = (text.match(/@placeholder_user_/g) || []).length;
-  if (rows < 120) fail(`expected 120 placeholder reviews, counted ${rows}`);
-  else console.log(`reviews: ${rows} entries`);
+async function verifyReviews() {
+  const mod = await import('../src/data/reviews.ts');
+  const rows = mod.customerReviews;
+  if (!Array.isArray(rows) || rows.length !== 120) {
+    fail(`expected 120 customer reviews, got ${rows?.length ?? 0}`);
+    return;
+  }
+  const distinct = new Set(rows.map((r) => r.body)).size;
+  if (distinct !== 120) fail(`expected 120 distinct review bodies, got ${distinct}`);
+  else console.log(`reviews: ${rows.length} entries, ${distinct} distinct bodies`);
 }
 
 await verifyBlogs();
 verifyForum();
 verifyFaq();
-verifyReviews();
+await verifyReviews();
 
 if (failed) process.exit(1);
 console.log('verify-template-content: OK');

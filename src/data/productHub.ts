@@ -6,14 +6,14 @@ export const hubPlans = gameCatalog.plans.map((plan) => ({
   note: plan.priceNote,
   blurb:
     plan.id === 'monthly'
-      ? '31-day access to the main EVRIMA ESP package — same feature list as lifetime.'
-      : 'Unlimited access to the main EVRIMA ESP package on supported Windows builds.',
+      ? '31-day access to the main SCUM ESP package — same feature list as lifetime.'
+      : 'Unlimited access to the main SCUM ESP package on supported Windows builds.',
   popular: plan.id === 'monthly',
 }));
 
 export const hubModules = [
   {
-    title: 'Player & dinosaur ESP',
+    title: 'Player & survivor ESP',
     desc: 'Name, distance, health, stamina, growth, species, and direction labels for players and creatures.',
     icon: 'eye',
   },
@@ -33,7 +33,7 @@ export const hubBuyUrl = gameCatalog.buyUrl;
 
 export const hubSeoBlocks = [
   {
-    title: 'The Isle EVRIMA catalog on IsleHacks',
+    title: 'SCUM catalog on SCUM Cheats',
     paragraphs: [gameCatalog.description, gameCatalog.overview],
   },
 ];

@@ -29,7 +29,7 @@ const forumH1 = locale === 'en' ? ensureEnH1(getPageKeywords('/forum/')?.h1 ?? f
 const [forumTitle, ...forumSubtitle] = forumH1.split(' — ');
 ---
 
-<BaseLayout title={seo.title} description={seo.description} logoAlt="IsleHacks forum" jsonLd={[
+<BaseLayout title={seo.title} description={seo.description} logoAlt="SCUM Cheats forum" jsonLd={[
  collectionPageSchema({ name: `${game.site.communityName} Forum`, description: seo.description, url: '/forum/' }),
  breadcrumbSchema(breadcrumbs),
 ]}>
@@ -132,7 +132,7 @@ const [forumTitle, ...forumSubtitle] = forumH1.split(' — ');
  <div class="forum-post-meta">
  <span class={`forum-community-avatar tone-${post.categoryTone}`}><Icon name="users" size={15} /></span>
  <a href="#communities" class="forum-community-name">d/{post.category.toLowerCase().replaceAll(' ', '')}</a>
- <span>·</span><span><Icon name="userRound" size={13} /> IsleHacks Editorial</span><span>Guide-based Q&amp;A</span>
+ <span>·</span><span><Icon name="userRound" size={13} /> SCUM Cheats Editorial</span><span>Guide-based Q&amp;A</span>
  </div>
  <a class="forum-post-title" href={`/forum/${post.slug}/`}>{post.title}</a>
  <p class="forum-post-excerpt">{post.excerpt}</p>
@@ -165,7 +165,7 @@ const [forumTitle, ...forumSubtitle] = forumH1.split(' — ');
  <div class="forum-side-card__banner"></div>
  <div class="forum-about__content">
 <div class="forum-about__title"><span class="forum-community-avatar forum-community-avatar--brand"><img class="forum-brand-icon" src={brandLogo} alt={game.site.brandName} width="34" height="34" /></span><h2>Forum: {game.site.communityName}</h2></div>
- <p>Practical discussions about The Isle EVRIMA setup and requirements.</p>
+ <p>Practical discussions about SCUM setup and requirements.</p>
  <div class="forum-stats"><span><strong class="font-bold">{forumPosts.length}</strong> guide discussions</span><span><strong class="font-bold">{forumCategories.length}</strong> topics</span></div>
  <a class="forum-join" href="/blog/">Explore all guides</a>
  </div>

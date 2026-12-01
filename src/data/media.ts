@@ -1,51 +1,51 @@
 import { game } from '../game';
 
-export const brandLogo = '/images/isle/favicon.jpg';
+export const brandLogo = '/images/scum/forest-rifle-standoff-tactical-hud.webp';
 
 /** Primary hero / LCP image path for above-the-fold rendering. */
-export const heroLcpImage = '/images/placeholders/hero.svg';
+export const heroLcpImage = '/images/scum/forest-rifle-standoff-tactical-hud.webp';
 
 export const heroGallery = [
   {
-    src: '/images/isle/dinosaur-valley-with-tactical-esp-hud.webp',
-    alt: 'The Isle EVRIMA dinosaur valley gameplay view',
-    caption: 'Dinosaur valley',
-    captionDesc: 'The Isle EVRIMA gameplay image supplied by IsleHacks.',
+    src: '/images/scum/forest-rifle-standoff-tactical-hud.webp',
+    alt: 'SCUM gameplay with ESP overlay',
+    caption: 'SCUM gameplay',
+    captionDesc: 'Partner listing screenshot for SCUM Cheats.',
   },
   {
-    src: '/images/isle/hidden-raptor-in-dense-jungle-grass.webp',
-    alt: 'Raptor in dense jungle grass in The Isle',
-    caption: 'Jungle encounter',
-    captionDesc: 'The Isle EVRIMA gameplay image supplied by IsleHacks.',
+    src: '/images/scum/moonlit-jungle-survival-ruins.webp',
+    alt: 'SCUM item ESP overlay',
+    caption: 'Item ESP',
+    captionDesc: 'Loot and item categories on supported builds.',
   },
   {
-    src: '/images/isle/tropical-dinosaur-shoreline-adventure.webp',
-    alt: 'Tropical shoreline gameplay in The Isle',
-    caption: 'Tropical shoreline',
-    captionDesc: 'The Isle EVRIMA gameplay image supplied by IsleHacks.',
+    src: '/images/scum/forest-fps-hud.webp',
+    alt: 'SCUM in-game overlay view',
+    caption: 'Overlay view',
+    captionDesc: 'In-game menu and visual layers.',
   },
   {
-    src: '/images/isle/jungle-root-hunter-hud.webp',
-    alt: 'The Isle jungle gameplay HUD view',
-    caption: 'Jungle HUD view',
-    captionDesc: 'The Isle EVRIMA gameplay image supplied by IsleHacks.',
+    src: '/images/scum/tactical-meadow-power-lines.webp',
+    alt: 'SCUM cheat showcase screenshot',
+    caption: 'Feature showcase',
+    captionDesc: 'Documented visual modules for SCUM.',
   },
   {
-    src: '/images/isle/tropical-dinosaur-survival-beach-gameplay.webp',
-    alt: 'Dinosaur survival gameplay on a tropical beach in The Isle',
-    caption: 'Beach survival',
-    captionDesc: 'The Isle EVRIMA gameplay image supplied by IsleHacks.',
+    src: '/images/scum/tactical-gate-esp-overlays.webp',
+    alt: 'SCUM survival gameplay scene',
+    caption: 'Survival scene',
+    captionDesc: 'SCUM gameplay reference image.',
   },
 ] as const;
 
 export const productGalleryImage = {
-  primary: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-0-14-screenshot.webp',
+  primary: '/images/scum/forest-rifle-standoff-tactical-hud.webp',
 } as const;
 
 export const blogGalleryImage = {
-  'best-cheats': '/images/isle/isle-ss.webp',
-  aimbot: '/images/isle/isle2.webp',
-  esp: '/images/isle/isle3.webp',
+  'best-cheats': '/images/scum/forest-rifle-standoff-tactical-hud.webp',
+  aimbot: '/images/scum/moonlit-jungle-survival-ruins.webp',
+  esp: '/images/scum/forest-fps-hud.webp',
 } as const;
 
 export const allGameplayImages = [

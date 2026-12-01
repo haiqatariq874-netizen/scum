@@ -31,12 +31,12 @@ const breadcrumbs = [
 
 const utilityUseCases: Record<string, string> = {
   [game.site.defaultProductSlug]:
-    'Main ESP suite for EVRIMA with player, NPC, animal, and world visual layers plus HUD utilities.',
+    'Main ESP suite for SCUM with player, NPC, animal, and world visual layers plus HUD utilities.',
   'hwid-spoofer': 'Hardware-level PC recovery utility sold separately from the main ESP suite.',
   ugc: 'Appeals, disputes, and account recovery workflows — not an in-game ESP module.',
   'cloud-dma': 'Mandatory infrastructure add-on required for full vendor cheat functionality.',
 };
-const pageH1 = ensureEnH1(getPageKeywords(comparePath)?.h1 ?? 'Compare available EVRIMA options');
+const pageH1 = ensureEnH1(getPageKeywords(comparePath)?.h1 ?? 'Compare available SCUM options');
 ---
 
 <BaseLayout
@@ -65,7 +65,7 @@ const pageH1 = ensureEnH1(getPageKeywords(comparePath)?.h1 ?? 'Compare available
       <header class="mx-auto mt-8 max-w-3xl text-center">
         <h1 class="text-3xl font-bold md:text-4xl">{pageH1}</h1>
         <p class="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
-          Compare the four IsleHacks listings — main ESP package, HWID spoofer, UGC recovery, and Cloud DMA — and open
+          Compare the four SCUM Cheats listings — main ESP package, HWID spoofer, UGC recovery, and Cloud DMA — and open
           the detail page that matches what you need.
         </p>
       </header>
@@ -83,7 +83,7 @@ const pageH1 = ensureEnH1(getPageKeywords(comparePath)?.h1 ?? 'Compare available
             {utilities.map((item) => (
               <TableRow>
                 <TableCell class="font-medium">{item.title}</TableCell>
-                <TableCell>{utilityUseCases[item.slug] ?? 'EVRIMA catalog utility — see the product page for scope and requirements.'}</TableCell>
+                <TableCell>{utilityUseCases[item.slug] ?? 'SCUM catalog utility — see the product page for scope and requirements.'}</TableCell>
                 <TableCell>
                   <Button as="a" href={productPath(item.slug)} variant="outline" size="sm">
                     View details

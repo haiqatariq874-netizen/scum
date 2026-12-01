@@ -1,6 +1,6 @@
 /**
  * Page H1 placeholders — set per route in `src/config/keywords.ts` and `src/config/auditSeo.ts`.
- * During migration, write a unique, natural H1 per page. Do not append The Isle to every H1.
+ * During migration, write a unique, natural H1 per page. Do not append the game name to every H1.
  */
 export const TEMPLATE_PAGE_H1_TOKENS = {
   home: 'KW_HOME_H1',

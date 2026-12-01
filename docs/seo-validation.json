@@ -1,9 +1,16 @@
 {
-  "checkedAt": "2026-11-26T17:22:43.622Z",
+  "checkedAt": "2026-11-29T18:46:13.503Z",
   "pages": 40,
   "indexablePages": 37,
   "sitemapUrls": 37,
   "locales": 1,
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "/forum/aimbot-delay/: title exceeds 75 characters",
+    "/forum/hardware-change/: title exceeds 75 characters",
+    "/forum/launch-errors/: title exceeds 75 characters",
+    "/forum/overlay-questions/: title exceeds 75 characters",
+    "/forum/requirements-check/: title exceeds 75 characters",
+    "/forum/stream-proof/: title exceeds 75 characters"
+  ]
 }

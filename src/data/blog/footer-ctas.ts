@@ -1,94 +1,37 @@
-export interface BlogFooterCtas { checkout: string; products: string; moreGuides: string; }
+export interface BlogFooterCtas {
+  checkout: string;
+  products: string;
+  moreGuides: string;
+}
 
-const BY_SLUG: Record<string, BlogFooterCtas> = {
-  "best-cheats": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "aimbot": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "esp": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "config": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "performance": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "buying": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "safety": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "features": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "access": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "skins": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "external": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "automation": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "dma": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "recoil": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "windows": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  },
-  "radar": {
-    "checkout": "Review checkout",
-    "products": "View product details",
-    "moreGuides": "Read more guides"
-  }
-};
+const checkout =
+  'Compare the live SCUM Cheats listing, Windows requirements, and checkout path before you order.';
+const products = 'Open the products hub to review ESP, aim tools, Cloud DMA, and add-on utilities.';
+const moreGuides = 'Browse the blog index for setup guides that match your next configuration task.';
 
-const DEFAULT_CTAS: BlogFooterCtas = {
-  "checkout": "Review checkout",
-  "products": "View product details",
-  "moreGuides": "Read more guides"
-};
+const cta: BlogFooterCtas = { checkout, products, moreGuides };
+
+const BY_SLUG: Record<string, BlogFooterCtas> = Object.fromEntries(
+  [
+    'best-cheats',
+    'aimbot',
+    'esp',
+    'config',
+    'performance',
+    'buying',
+    'safety',
+    'features',
+    'access',
+    'skins',
+    'external',
+    'automation',
+    'dma',
+    'recoil',
+    'windows',
+    'map-awareness',
+  ].map((slug) => [slug, cta]),
+);
 
 export function getBlogFooterCtas(slug: string): BlogFooterCtas {
-  return BY_SLUG[slug] ?? DEFAULT_CTAS;
+  return BY_SLUG[slug] ?? cta;
 }

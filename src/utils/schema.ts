@@ -29,7 +29,7 @@ export function websiteSchema() {
  url: `${SITE_ORIGIN}/`,
  inLanguage: 'en-US',
  description:
- 'Compare The Isle catalog tools, access plans, listed features, and setup support before purchase.',
+ 'Compare SCUM catalog tools, access plans, listed features, and setup support before purchase.',
  };
 }
 
@@ -205,7 +205,7 @@ export function articleSchema(input: {
  inLanguage: 'en-US',
  author: {
  '@type': 'Organization',
- name: `IsleHacks Editorial`,
+ name: `SCUM Cheats Editorial`,
  url: canonicalUrl('/about/'),
  },
  publisher: {

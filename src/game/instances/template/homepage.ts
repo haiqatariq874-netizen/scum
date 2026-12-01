@@ -28,7 +28,7 @@ export const templateHomepageConfig = {
     {
       value: '300+',
       title: 'Active users',
-      desc: 'Players reviewing The Isle EVRIMA ESP listings and utilities with product support.',
+      desc: 'Players reviewing SCUM ESP listings and utilities with product support.',
     },
     {
       value: '24/7',
@@ -48,22 +48,22 @@ export function applyTemplateHomepage(t: Translations, ctx: TemplateHomepageCont
   const { productBase } = ctx;
   const cfg = templateHomepageConfig;
 
-  t.hero.status = 'product listing';
-  t.hero.eyebrow = 'The Isle EVRIMA on supported platforms';
-  t.hero.titleLine1 = 'The Isle EVRIMA cheats for Windows PC';
-  t.hero.titleLine2 = 'feature and purchase information';
+  t.hero.status = 'Live listing';
+  t.hero.eyebrow = 'SCUM · Windows 10 & 11';
+  t.hero.titleLine1 = 'SCUM Cheats for Windows PC';
+  t.hero.titleLine2 = 'Understand SCUM Cheats Products';
   t.hero.modesLabel = 'feature groups';
   t.hero.modes = [...cfg.heroModes];
   t.hero.subtitle =
-    'compare the current The Isle EVRIMA package, access terms, and documented requirements before ordering.';
+    'Buy SCUM cheats for Windows 10 and 11 with player, zombie, item, and vehicle ESP, aim assistance, and config profiles. Choose the SCUM cheat package that fits your setup and buy with confidence today.';
   t.hero.metrics = cfg.heroMetrics.map((m) => ({ ...m }));
   t.hero.ctaSecondary = 'View products';
   t.hero.ctaSecondaryHref = productBase;
 
   t.features.eyebrow = 'Cheat features';
-  t.features.title = 'Understand the offer';
+  t.features.title = 'Understand SCUM Cheats Products';
   t.features.subtitle =
-    'Keep the package, its access duration, and its setup requirements separate when comparing an order.';
+    'Compare SCUM cheat products, access options, and PC requirements before you buy.';
   t.features.items = [
     {
       title: 'Package scope',
@@ -74,9 +74,9 @@ export function applyTemplateHomepage(t: Translations, ctx: TemplateHomepageCont
       bento: 'sm:col-span-2 lg:col-span-12 lg:col-start-1 lg:row-start-1',
     },
     {
-      title: 'Access duration',
-      subtitle: 'Monthly or Lifetime',
-      desc: 'Choose a duration after reviewing activation and service terms. A longer duration does not establish extra features.',
+      title: 'Buy the right SCUM Cheats plan',
+      subtitle: 'Pick the access option for you',
+      desc: 'Review the current SCUM Cheats plans, pricing, and included product details, then buy the option that suits how you play.',
       bullets: [],
       tags: ['monthly', 'lifetime', 'access duration'],
       bento: 'sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-2',
@@ -152,8 +152,8 @@ export function applyTemplateHomepage(t: Translations, ctx: TemplateHomepageCont
     },
     {
       title: 'Guides that connect',
-      desc: 'Move from a feature overview to a focused The Isle EVRIMA guide.',
-      descMobile: 'Move from a feature overview to a focused The Isle EVRIMA guide.',
+      desc: 'Move from a feature overview to a focused SCUM guide.',
+      descMobile: 'Move from a feature overview to a focused SCUM guide.',
     },
     {
       title: 'Access details up front',

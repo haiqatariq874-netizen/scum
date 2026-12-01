@@ -1,18 +1,125 @@
+/** Route-specific search intent; default-language metadata is server rendered. */
 export const AUDIT_SEO: Record<string, { keyword: string; title?: string; description?: string; h1?: string; intro?: string; h2?: string }> = {
-  '/': { keyword: 'The Isle EVRIMA tools', title: 'The Isle EVRIMA Tools and Setup Guides | IsleHacks', description: 'Explore The Isle cheats, including current product features, system requirements, and setup guides. Find everything you need to understand available options and configure your PC for The Isle EVRIMA.', h1: 'THE ISLE CHEATS — PC survival tools player & dinosaur ESP for EVRIMA', intro: 'Explore The Isle cheats, including current product features, system requirements, and setup guides. Find everything you need to understand available options and configure your PC for The Isle EVRIMA.' },
-  '/blog/': { keyword: 'The Isle EVRIMA guides', title: 'The Isle EVRIMA Guides and Setup Notes | IsleHacks', description: 'Read practical The Isle EVRIMA guides covering visual options, configuration, Windows preparation, and product research.', h1: 'The Isle EVRIMA guides and setup notes' },
-  '/products/cheats/': { keyword: 'The Isle EVRIMA tools', title: 'The Isle Products — ESP, HWID, DMA, UGC | IsleHacks', description: 'Four THE ISLE CHEATS products on one page. Each card has its own checkout link and the price listed on the partner page.', h1: 'THE ISLE CHEATS — Products — each card, own checkout' },
-  '/products/cheats/featured-package/': { keyword: 'The Isle cheats', title: 'THE ISLE CHEATS | EVRIMA ESP for PC | IsleHacks', description: 'THE ISLE CHEATS for PC survival: player labels, dinosaur ESP, and overlay profiles for EVRIMA.', h1: 'The Isle Cheats' },
-  '/products/cheats/hwid-spoofer/': { keyword: 'The Isle HWID spoofer', title: 'THE ISLE HWID SPOOFER | PC Utility | IsleHacks', description: 'THE ISLE HWID SPOOFER — separate PC utility on the Isle catalog with partner checkout.', h1: 'THE ISLE HWID SPOOFER' },
-  '/products/cheats/ugc/': { keyword: 'The Isle UGC tools', title: 'UGC Account recovery | Appeal Notes | IsleHacks', description: 'UGC Account recovery — appeal notes and workflows for THE ISLE CHEATS customers.', h1: 'UGC Account recovery' },
-  '/products/cheats/cloud-dma/': { keyword: 'The Isle Cloud DMA', title: 'CLOUD DMA | Add-on for THE ISLE CHEATS | IsleHacks', description: 'CLOUD DMA is the add-on listed with THE ISLE CHEATS. Confirm it is required for your license before you buy.', h1: 'CLOUD DMA' },
-  '/products/cheats/feature-comparison/': { keyword: 'The Isle EVRIMA feature comparison', title: 'Compare The Isle EVRIMA Options | IsleHacks', description: 'Compare documented The Isle EVRIMA options, visual categories, and technical requirements before making a decision.', h1: 'Compare available EVRIMA options' },
-  '/forum/': { keyword: 'The Isle EVRIMA community help', title: 'The Isle EVRIMA Setup Discussions | IsleHacks', description: 'Browse community-style The Isle EVRIMA discussions on configuration, display clarity, Windows requirements, and setup.', h1: 'Configuration discussions and setup help' },
-  '/faq/': { keyword: 'The Isle EVRIMA FAQ', title: 'The Isle EVRIMA FAQ: Setup and Requirements | IsleHacks', description: 'Find answers about The Isle EVRIMA requirements, Cloud DMA, Windows preparation, product access, and support.', h1: 'Answers about requirements, access, and setup' },
-  '/support/': { keyword: 'The Isle EVRIMA support', title: 'The Isle EVRIMA Setup Support | IsleHacks', description: 'Get help with The Isle EVRIMA setup, Windows requirements, configuration questions, and order-related support.', h1: 'Get help with setup and order questions' },
-  '/about/': { keyword: 'IsleHacks', title: 'About IsleHacks | The Isle EVRIMA Guides', description: 'Learn about IsleHacks, a resource for The Isle EVRIMA product information, setup guides, and Windows preparation.', h1: 'About IsleHacks' },
-  '/reviews/': { keyword: 'The Isle EVRIMA reviews', title: 'The Isle EVRIMA Customer Reviews | IsleHacks', description: 'Read customer feedback and ratings for The Isle EVRIMA tools on IsleHacks.', h1: 'Customer feedback and ratings' },
-  '/privacy/': { keyword: 'privacy policy', title: 'Privacy Policy | IsleHacks', description: 'Read the IsleHacks privacy policy and learn how website and contact information is handled.', h1: 'Privacy Policy' },
-  '/terms/': { keyword: 'terms and conditions', title: 'Terms and Conditions | IsleHacks', description: 'Read the IsleHacks terms and conditions for product information, checkout, and support.', h1: 'Terms and Conditions' },
+  "/": {
+    "keyword": "SCUM cheats",
+    "title": "SCUM Cheats for Windows PC | SCUM Cheats",
+    "description":
+      "Buy SCUM cheats for Windows 10 and 11 with player, zombie, item, and vehicle ESP, aim assistance, and config profiles. Review the live product details, PC requirements, and checkout options before you order.",
+    "h1": "SCUM Cheats for Windows PC",
+    "h2": "Understand SCUM Cheats Products",
+    "intro":
+      "Buy SCUM cheats for Windows 10 and 11 with player, zombie, item, and vehicle ESP, aim assistance, and config profiles. Review the live product details, PC requirements, and checkout options before you order.",
+  },
+  "/blog/": {
+    "keyword": "SCUM guides",
+    "title": "SCUM Guides | SCUM Cheats",
+    "description": "Configuration and buying guides for SCUM on scumhacks.com.",
+    "h1": "SCUM guides and blog"
+  },
+  "/products/cheats/": {
+    "keyword": "SCUM products",
+    "title": "SCUM Products | SCUM Cheats",
+    "description": "SCUM cheat catalog and utilities on scumhacks.com.",
+    "h1": "SCUM product catalog"
+  },
+  "/products/cheats/featured-package/": {
+    "keyword": "SCUM Cheats",
+    "title": "SCUM Cheats | SCUM Cheats",
+    "description": "Player, zombie, loot, and vehicle ESP plus aim tools. Monthly $35 or lifetime $150.",
+    "h1": "SCUM Cheats"
+  },
+  "/forum/": {
+    "keyword": "SCUM forum",
+    "h1": "SCUM forum"
+  },
+  "/faq/": {
+    "keyword": "SCUM FAQ",
+    "title": "SCUM FAQ | SCUM Cheats",
+    "description": "Frequently asked questions about SCUM Cheats and checkout.",
+    "h1": "SCUM frequently asked questions"
+  },
+  "/support/": {
+    "keyword": "SCUM support",
+    "h1": "SCUM support"
+  },
+  "/about/": {
+    "keyword": "About SCUM Cheats",
+    "title": "About SCUM Cheats",
+    "description": "Editorial catalog and guides for SCUM on scumhacks.com.",
+    "h1": "About SCUM Cheats"
+  },
+  "/reviews/": {
+    "keyword": "SCUM reviews",
+    "title": "SCUM Reviews | SCUM Cheats",
+    "description": "Customer feedback for SCUM Cheats.",
+    "h1": "SCUM customer reviews"
+  },
+  "/blog/best-cheats/": {
+    "keyword": "SCUM best-cheats",
+    "h1": "SCUM best cheats"
+  },
+  "/blog/aimbot/": {
+    "keyword": "SCUM aimbot",
+    "h1": "SCUM aimbot"
+  },
+  "/blog/esp/": {
+    "keyword": "SCUM esp",
+    "h1": "SCUM esp"
+  },
+  "/blog/config/": {
+    "keyword": "SCUM config",
+    "h1": "SCUM config"
+  },
+  "/blog/performance/": {
+    "keyword": "SCUM performance",
+    "h1": "SCUM performance"
+  },
+  "/blog/buying/": {
+    "keyword": "SCUM buying",
+    "h1": "SCUM buying"
+  },
+  "/blog/safety/": {
+    "keyword": "SCUM safety",
+    "h1": "SCUM safety"
+  },
+  "/blog/features/": {
+    "keyword": "SCUM features",
+    "h1": "SCUM features"
+  },
+  "/blog/access/": {
+    "keyword": "SCUM access",
+    "h1": "SCUM access"
+  },
+  "/blog/skins/": {
+    "keyword": "SCUM skins",
+    "h1": "SCUM skins"
+  },
+  "/blog/external/": {
+    "keyword": "SCUM external",
+    "h1": "SCUM external"
+  },
+  "/blog/automation/": {
+    "keyword": "SCUM automation",
+    "h1": "SCUM automation"
+  },
+  "/blog/dma/": {
+    "keyword": "SCUM dma",
+    "h1": "SCUM dma"
+  },
+  "/blog/recoil/": {
+    "keyword": "SCUM recoil",
+    "h1": "SCUM recoil"
+  },
+  "/blog/windows/": {
+    "keyword": "SCUM windows",
+    "h1": "SCUM windows"
+  },
+  "/blog/map-awareness/": {
+    "keyword": "buy SCUM cheats",
+    "h1": "Buy SCUM Cheats with map awareness options"
+  }
 };
-export function auditSeo(path: string) { return AUDIT_SEO[path]; }
+
+export function auditSeo(path: string) {
+  return AUDIT_SEO[path];
+}

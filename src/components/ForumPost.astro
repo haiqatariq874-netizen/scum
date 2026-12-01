@@ -7,6 +7,7 @@ import { DEFAULT_LOCALE, getLocaleFromPathname, useTranslations, withLocalePrefi
 import { translateText } from '../i18n/content';
 import { forumPosts, getForumPost } from '../data/forum';
 import { cheatMetaDescription, pageTitle, resolvePageSeo } from '../config/seo';
+import { getPageSeoEntry } from '../config/pageSeo';
 import { ensureEnH1 } from '../config/target-keyword';
 import { getPageKeywords } from '../config/keywords';
 import { breadcrumbSchema, webPageSchema } from '../utils/schema';
@@ -28,7 +29,12 @@ const relatedPosts = [
 ].slice(0, 3);
 const pageH1 =
   locale === 'en' ? ensureEnH1(getPageKeywords(path)?.h1 ?? post.title) : post.title;
-const seo = resolvePageSeo(path);
+const seo = getPageSeoEntry(path)
+  ? resolvePageSeo(path)
+  : {
+      title: pageTitle(post.title),
+      description: cheatMetaDescription(post.excerpt),
+    };
 ---
 
 <BaseLayout title={seo.title} description={seo.description} jsonLd={[
@@ -45,19 +51,19 @@ const seo = resolvePageSeo(path);
  <button class="forum-vote__up" type="button" data-vote-up aria-label="Upvote this discussion"><Icon name="chevronDown" size={17} /></button><strong data-vote-count>{post.upvotes}</strong><button type="button" disabled aria-label="Downvoting is unavailable"><Icon name="chevronDown" size={17} /></button>
  </div>
  <div class="forum-detail-content">
- <div class="forum-post-meta"><span class="forum-community-avatar forum-community-avatar--brand"><img class="forum-brand-icon" src={brandLogo} alt="" width="24" height="24" /></span><a href="/forum/" class="forum-community-name">{post.category}</a><span>·</span><span><Icon name="userRound" size={13} /> {f.guideTeam}</span><span>{f.guideQa}</span></div>
+ <div class="forum-post-meta"><span class="forum-community-avatar forum-community-avatar--brand"><img class="forum-brand-icon" src={brandLogo} alt="" width="24" height="24" /></span><a href="/forum/" class="forum-community-name">{post.category}</a><span>·</span><span><Icon name="userRound" size={13} /> u/{post.author}</span><span>{post.age}</span></div>
  <h1>{pageH1}</h1>
  {post.flair && <span class={`forum-flair tone-${post.categoryTone}`}>{post.flair}</span>}
  <div class="forum-detail-copy">{post.body.map((paragraph) => <p set:html={inlineLinks(translateText(paragraph, locale), locale)} />)}</div>
  {post.sourceTitle && <p class="forum-source forum-source--detail">Based on: <a href={post.sourcePath}>{post.sourceTitle}</a></p>}
- <div class="forum-post-actions forum-post-actions--detail">{post.comments.length > 0 && <a href="#comments"><Icon name="messageCircle" size={16} /> {post.commentsCount} guide replies</a>}<a href={post.sourcePath}><Icon name="navBlog" size={15} /> Read: {post.sourceTitle}</a></div>
+ <div class="forum-post-actions forum-post-actions--detail">{post.comments.length > 0 && <a href="#comments"><Icon name="messageCircle" size={16} /> {post.commentsCount} guide replies</a>}{post.sourceTitle && post.sourcePath && <a href={post.sourcePath}><Icon name="navBlog" size={15} /> Read: {post.sourceTitle}</a>}</div>
  <div class="forum-login-prompt"><span class="forum-user-dot">i</span><span>Editorial answer</span><span>Posting is unavailable; votes are stored on this browser.</span></div>
  {post.comments.length > 0 && <section class="forum-comments" id="comments" aria-labelledby="comments-title">
- <div class="forum-comments__heading"><h2 id="comments-title">Team comments <span>{post.commentsCount}</span></h2><span>{f.guideTeam}</span></div>
+ <div class="forum-comments__heading"><h2 id="comments-title">Community comments <span>{post.commentsCount}</span></h2></div>
  {post.comments.map((comment) => (
  <article class="forum-comment">
  <div class="forum-comment__rail"><span class="forum-comment__avatar"><Icon name="userRound" size={14} /></span><span class="forum-comment__line"></span></div>
- <div class="forum-comment__body"><div class="forum-comment__meta"><span class="font-semibold">{f.guideTeam}</span></div><p>{translateText(comment.body, locale)}</p>
+ <div class="forum-comment__body"><div class="forum-comment__meta"><span class="font-semibold">u/{comment.author}</span><span>·</span><span>{comment.age}</span></div><p>{translateText(comment.body, locale)}</p>
  {comment.replies?.map((reply) => <div class="forum-comment forum-comment--reply"><div class="forum-comment__rail"><span class="forum-comment__avatar">{reply.author.slice(0, 1).toUpperCase()}</span></div><div class="forum-comment__body"><div class="forum-comment__meta"><span class="font-semibold">u/{reply.author}</span><span>·</span><span>{reply.age}</span></div><p>{reply.body}</p></div></div>)}
  </div>
  </article>

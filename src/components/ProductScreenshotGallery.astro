@@ -1,6 +1,7 @@
 ---
 import type { ProductSlide } from '../data/products';
 import ResponsiveImage from './ResponsiveImage.astro';
+import { DEFAULT_IMAGE_WIDTHS, THUMB_IMAGE_WIDTHS } from '../utils/responsiveImage';
 
 interface Props {
   images: ProductSlide[];
@@ -32,6 +33,7 @@ const mainSizes = '(min-width: 1024px) 640px, 100vw';
             loading="eager"
             fetchPriority="high"
             sizes={mainSizes}
+            widths={DEFAULT_IMAGE_WIDTHS}
             pictureClass="absolute inset-0 block h-full w-full"
             class="product-gallery__image h-full w-full object-cover"
           />
@@ -64,6 +66,7 @@ const mainSizes = '(min-width: 1024px) 640px, 100vw';
               height={180}
               loading="lazy"
               sizes="148px"
+              widths={THUMB_IMAGE_WIDTHS}
               pictureClass="block h-full w-full"
               class="size-full object-cover"
             />

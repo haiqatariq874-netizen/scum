@@ -2,22 +2,22 @@ import type { BlogPostFull } from './types';
 import { templateBlogPosts } from './template-posts';
 
 const suppliedBlogImages: Record<string, string> = {
-  'best-cheats': '/images/isle/damn.webp',
-  aimbot: '/images/isle/dinosaur-valley-with-tactical-esp-hud.webp',
-  esp: '/images/isle/hidden-raptor-in-dense-jungle-grass.webp',
-  config: '/images/isle/isle-ss.webp',
-  performance: '/images/isle/isle2.webp',
-  buying: '/images/isle/isle3.webp',
-  safety: '/images/isle/jungle-root-hunter-hud.webp',
-  features: '/images/isle/screenshot-4.webp',
-  access: '/images/isle/the-isle-screenshot-1-320.webp',
-  skins: '/images/isle/the-isle-screenshot-3.webp',
-  external: '/images/isle/the-isle-screenshot-5.webp',
-  automation: '/images/isle/tropical-dinosaur-shoreline-adventure.webp',
-  dma: '/images/isle/tropical-dinosaur-survival-beach-gameplay.webp',
-  recoil: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-0-14-screenshot.webp',
-  windows: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-1-57-screenshot.webp',
-  radar: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-2-27-screenshot.webp',
+  'best-cheats': '/images/scum/forest-rifle-standoff-tactical-hud.webp',
+  aimbot: '/images/scum/moonlit-jungle-survival-ruins.webp',
+  esp: '/images/scum/forest-fps-hud.webp',
+  config: '/images/scum/tactical-meadow-power-lines.webp',
+  performance: '/images/scum/tactical-gate-esp-overlays.webp',
+  buying: '/images/scum/rainy-rural-scum-survival.webp',
+  safety: '/images/scum/scum-esp-weathered-fortress.webp',
+  features: '/images/scum/nighttime-survival-compound-hud.webp',
+  access: '/images/scum/neon-esp-industrial-window.webp',
+  skins: '/images/scum/moonlit-stone-house-hud.webp',
+  external: '/images/scum/misty-rain-industrial-complex.webp',
+  automation: '/images/scum/gritty-scum-street-hud.webp',
+  dma: '/images/scum/tactical-safehouse-survival.webp',
+  recoil: '/images/scum/scum-night-raid-esp-overlays.webp',
+  windows: '/images/scum/crouched-soldier-rusted-wall.webp',
+  'map-awareness': '/images/scum/forest-rifle-standoff-tactical-hud.webp',
 };
 
 export const blogPosts: BlogPostFull[] = templateBlogPosts.map((post) => ({

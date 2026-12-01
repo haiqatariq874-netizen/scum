@@ -1,43 +1,78 @@
 import type { SystemRequirement } from './products';
 
-const AFFILIATE = 'https://zadeyo.com/go/ZOBIA';
-const partnerTo = (path: string) => `${AFFILIATE}?to=${encodeURIComponent(path)}`;
-
-const BUY_URL = partnerTo('/products/the-isle-novaxware');
+const BUY_URL = 'https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fscum&sf=zadeyo';
 
 export const gameCatalog = {
-  source: BUY_URL,
-  verifiedOn: '2026-11-20',
+  source: 'https://zadeyo.com/products/scum',
+  verifiedOn: '2026-11-29',
   buyUrl: BUY_URL,
-  hwidBuyUrl: partnerTo('/products/hwid-spoofer'),
-  ugcBuyUrl: partnerTo('/products/ugc'),
-  cloudBuyUrl: partnerTo('/products/cloud-dma'),
+  hwidBuyUrl: BUY_URL,
+  ugcBuyUrl: BUY_URL,
+  cloudBuyUrl: BUY_URL,
   detailsUrl: '/products/cheats/featured-package/',
-  headline: 'The Isle Cheats',
-  tagline: 'Player labels, dinosaur ESP, and overlay profiles for EVRIMA on Windows 10 and 11.',
-  summary: 'Verified partner checkout · live status on this site · ESP and utilities built for The Isle on PC.',
+  headline: 'SCUM Cheats',
+  tagline:
+    'Undetected SCUM ESP and aimbot: player, zombie, loot, and vehicle awareness with config save/load on Windows 10 and 11.',
+  summary:
+    'Verified partner checkout · live status on this site · ESP, aim tools, and utilities built for SCUM on PC.',
   description:
-    'Buy The Isle cheats with player ESP, NPC and animal ESP, visual options, and combat utilities per vendor documentation. Cloud DMA required for full functionality.',
+    'Buy SCUM cheats with player ESP, zombie and sentry labels, item and vehicle ESP, aim assistance, and overlay profiles per the partner listing. Cloud DMA is required for full functionality on supported builds.',
   overview:
-    'Enhancement suite for The Isle dinosaur survival: player and world ESP, radar-style awareness, visual customization, and saveable configs. Always check live status before launch, especially after game or Easy Anti-Cheat updates.',
+    'Enhancement suite for SCUM survival on PC: player and world ESP, loot filtering, vehicle tracking, combat utilities, and saveable configs. Check live status before launch, especially after game or BattlEye updates.',
   cardHighlights: [
-    'Player and dinosaur labels',
-    'Distance and growth readouts',
-    'Nest and carcass markers',
-    'Saveable overlay profiles',
+    'Player and zombie ESP',
+    'Loot and vehicle labels',
+    'Aim tools with bone selection',
+    'Saveable overlay configs',
     'Windows 10 and 11',
   ],
   featureGroups: {
-    playerInformation: ['Player ESP', 'Box', 'Snapline', 'Name', 'Distance', 'Health', 'Stamina', 'Growth', 'Species', 'Player Direction', 'Head Dot', 'Visible Check'],
-    worldInformation: ['NPC ESP', 'Animal ESP', 'Corpse', 'Gore', 'Fruit', 'Water', 'Max Distance'],
-    hudUtilities: ['Crosshair', 'Fullbright', 'Show FPS', 'Show Resolution', 'Show Time'],
-    displayControls: ['Custom Menu Key', 'Custom Panic Key', 'Custom ESP Colors'],
+    playerInformation: [
+      'Player Aimbot',
+      'Box 2D (Box, Corner)',
+      'Skeleton',
+      'Nickname',
+      'Item in Hands',
+      'Rendering Distance',
+      'Visible Check',
+      'Show Drone',
+    ],
+    worldInformation: [
+      'Zombie ESP',
+      'Sentry ESP',
+      'Animals ESP',
+      'Item ESP categories',
+      'Vehicle ESP',
+      'Show Distance',
+      'Battle Mode',
+    ],
+    hudUtilities: [
+      'Draw FOV Border',
+      'Bone Selection (Head, Neck, Body, Pelvis)',
+      'Smooth',
+      'FOV Radius',
+      'Crosshair',
+      'FPS Limit',
+      'Menu Language',
+    ],
+    displayControls: [
+      'Menu Keybind',
+      'Unload Keybind',
+      'Create Config',
+      'Save Config',
+      'Load Config',
+      'Delete Config',
+    ],
   },
-  get features() { return Object.values(this.featureGroups).flat(); },
-  get allFeatures() { return Object.values(this.featureGroups).flat(); },
+  get features() {
+    return Object.values(this.featureGroups).flat();
+  },
+  get allFeatures() {
+    return Object.values(this.featureGroups).flat();
+  },
   plans: [
-    { id: 'monthly' as const, label: 'Monthly', priceUsd: 35, priceNote: '31 days of access' },
-    { id: 'lifetime' as const, label: 'Lifetime', priceUsd: 150, priceNote: 'Unlimited access' },
+    { id: 'monthly' as const, label: 'Monthly', priceUsd: 35, priceNote: '30 days of access' },
+    { id: 'lifetime' as const, label: 'Lifetime', priceUsd: 150, priceNote: 'One-time payment' },
   ],
   utilityPlans: {
     'hwid-spoofer': [{ id: 'lifetime' as const, label: 'Lifetime', priceUsd: 150, priceNote: 'Unlimited access' }],
@@ -55,7 +90,11 @@ export const gameCatalog = {
   cloudDma: {
     title: 'Cloud DMA requirement',
     description: 'Cloud DMA is required for full functionality on supported builds.',
-    buyUrl: partnerTo('/products/cloud-dma'),
+    buyUrl: BUY_URL,
   },
-  awsOption: { title: 'System preparation', description: 'Confirm the listed Windows security requirements before checkout.', buyUrl: BUY_URL },
+  awsOption: {
+    title: 'System preparation',
+    description: 'Confirm the listed Windows security requirements before checkout.',
+    buyUrl: BUY_URL,
+  },
 };

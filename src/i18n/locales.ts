@@ -71,7 +71,7 @@ export const TOP_BLOG_SLUGS_FOR_MEDIUM = [
   'dma',
   'recoil',
   'windows',
-  'radar',
+  'map-awareness',
 ] as const;
 
 export function isLocaleCode(value: string): value is LocaleCode {

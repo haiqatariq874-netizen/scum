@@ -17,10 +17,10 @@ export interface ProductShowcaseFeature {
 }
 
 const showcaseImages = {
-  player: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-0-14-screenshot.webp',
-  world: '/images/isle/the-isle-screenshot-3.webp',
-  hud: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-1-57-screenshot.webp',
-  util: '/images/isle/screenshot-4.webp',
+  player: '/images/scum/gritty-scum-street-hud.webp',
+  world: '/images/scum/tactical-safehouse-survival.webp',
+  hud: '/images/scum/scum-night-raid-esp-overlays.webp',
+  util: '/images/scum/crouched-soldier-rusted-wall.webp',
 } as const;
 
 export function getProductShowcase(locale: LocaleCode = 'en') {
@@ -34,7 +34,7 @@ export function getProductShowcase(locale: LocaleCode = 'en') {
       items: groups.playerInformation.slice(0, 6),
       icon: 'eye',
       image: showcaseImages.player,
-      imageAlt: 'The Isle EVRIMA player ESP labels and distance readouts',
+      imageAlt: 'SCUM player ESP labels and distance readouts',
     },
     {
       id: 'world',
@@ -42,7 +42,7 @@ export function getProductShowcase(locale: LocaleCode = 'en') {
       items: groups.worldInformation.slice(0, 6),
       icon: 'lootEsp',
       image: showcaseImages.world,
-      imageAlt: 'NPC, animal, and resource markers on The Isle EVRIMA',
+      imageAlt: 'NPC, animal, and resource markers on SCUM',
     },
     {
       id: 'hud',
@@ -50,7 +50,7 @@ export function getProductShowcase(locale: LocaleCode = 'en') {
       items: groups.hudUtilities,
       icon: 'radar',
       image: showcaseImages.hud,
-      imageAlt: 'Crosshair, FPS, and HUD utilities for The Isle EVRIMA',
+      imageAlt: 'Crosshair, FPS, and HUD utilities for SCUM',
     },
     {
       id: 'display',
@@ -70,7 +70,7 @@ export function getProductShowcase(locale: LocaleCode = 'en') {
     statusMeta: gameCatalog.summary,
     buyUrl: checkoutPath(),
     detailsUrl: withLocalePrefix(productPath(game.site.defaultProductSlug), locale),
-    includedLabel: ps?.includedLabel ?? 'Included in the main EVRIMA package',
+    includedLabel: ps?.includedLabel ?? 'Included in the main SCUM package',
     seoParagraphs: [gameCatalog.description, gameCatalog.overview],
     features: featureDefs.map((f, i) => ({
       id: f.id,

@@ -1,4 +1,4 @@
-# Indexable origin only: https://islehack.org
+# Indexable origin only: https://scumhacks.com
 # Pages, Workers, tunnels, and local/dev hosts must Disallow: / and must not be indexed.
 
 User-agent: *
@@ -42,11 +42,11 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://islehack.org/sitemap.xml
-Sitemap: https://islehack.org/sitemap-pages.xml
-Sitemap: https://islehack.org/sitemap-products.xml
-Sitemap: https://islehack.org/sitemap-blog.xml
-Sitemap: https://islehack.org/sitemap-forum.xml
+Sitemap: https://scumhacks.com/sitemap.xml
+Sitemap: https://scumhacks.com/sitemap-pages.xml
+Sitemap: https://scumhacks.com/sitemap-products.xml
+Sitemap: https://scumhacks.com/sitemap-blog.xml
+Sitemap: https://scumhacks.com/sitemap-forum.xml
 
-# Optional machine summary: https://islehack.org/llms.txt
-# RSS: https://islehack.org/rss.xml
+# Optional machine summary: https://scumhacks.com/llms.txt
+# RSS: https://scumhacks.com/rss.xml

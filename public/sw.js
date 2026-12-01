@@ -1,5 +1,5 @@
 /* PWA service worker — cache shell + static assets */
-const CACHE = 'islehacks-v1';
+const CACHE = 'scumhacks-v1';
 const PRECACHE = [
  '/site.webmanifest',
  '/favicon.svg',

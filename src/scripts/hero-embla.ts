@@ -1,4 +1,4 @@
-export const HERO_AUTOPLAY_MS = 4800;
+export const HERO_AUTOPLAY_MS = 2000;
 
 type EmblaApi = {
   selectedScrollSnap: () => number;

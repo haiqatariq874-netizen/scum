@@ -1,45 +1,128 @@
 import { stripLocalePrefix } from '../i18n/utils';
+
 export interface PageSeoEntry { title: string; description: string; }
-const seo = (title: string, description: string): PageSeoEntry => ({ title, description });
+
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
-  '/': seo('The Isle EVRIMA Tools and Setup Guides | IsleHacks', 'Explore The Isle EVRIMA visual tools, documented requirements, setup guides, and product details for Windows players.'),
-  '/about/': seo('About IsleHacks | The Isle EVRIMA Guides', 'Learn about IsleHacks, a resource for The Isle EVRIMA product information, setup guides, and Windows preparation.'),
-  '/blog/': seo('The Isle EVRIMA Guides and Setup Notes | IsleHacks', 'Read practical The Isle EVRIMA guides covering visual options, configuration, Windows preparation, and product research.'),
-  '/faq/': seo('The Isle EVRIMA FAQ: Setup and Requirements | IsleHacks', 'Find answers about The Isle EVRIMA requirements, Cloud DMA, Windows preparation, product access, and support.'),
-  '/forum/': seo('The Isle EVRIMA Setup Discussions | IsleHacks', 'Browse The Isle EVRIMA discussions on configuration, display clarity, Windows requirements, and setup.'),
-  '/privacy/': seo('Privacy Policy | IsleHacks', 'Read the IsleHacks privacy policy and learn how website and contact information is handled.'),
-  '/terms/': seo('Terms and Conditions | IsleHacks', 'Read the IsleHacks terms and conditions for product information, checkout, and support.'),
-  '/reviews/': seo('The Isle EVRIMA Customer Reviews | IsleHacks', 'Read customer feedback and ratings for The Isle EVRIMA tools on IsleHacks.'),
-  '/support/': seo('The Isle EVRIMA Setup Support | IsleHacks', 'Get help with The Isle EVRIMA setup, Windows requirements, configuration questions, and order-related support.'),
-  '/products/cheats/': seo('The Isle Products — ESP, HWID, DMA, UGC | IsleHacks', 'Four THE ISLE CHEATS products on one page. Each card has its own checkout link and the price listed on the partner page.'),
-  '/products/cheats/featured-package/': seo('THE ISLE CHEATS | EVRIMA ESP for PC | IsleHacks', 'THE ISLE CHEATS for PC survival: player labels, dinosaur ESP, and overlay profiles for EVRIMA.'),
-  '/products/cheats/hwid-spoofer/': seo('THE ISLE HWID SPOOFER | PC Utility | IsleHacks', 'THE ISLE HWID SPOOFER — separate PC utility on the Isle catalog with partner checkout.'),
-  '/products/cheats/ugc/': seo('UGC Account recovery | Appeal Notes | IsleHacks', 'UGC Account recovery — appeal notes and workflows for THE ISLE CHEATS customers.'),
-  '/products/cheats/cloud-dma/': seo('CLOUD DMA | Add-on for THE ISLE CHEATS | IsleHacks', 'CLOUD DMA is the add-on listed with THE ISLE CHEATS. Confirm it is required for your license before you buy.'),
-  '/products/cheats/feature-comparison/': seo('Compare The Isle EVRIMA Options | IsleHacks', 'Compare documented The Isle EVRIMA options, visual categories, and technical requirements before making a decision.'),
-  '/blog/best-cheats/': seo('The Isle EVRIMA Tools: Feature Comparison | IsleHacks', 'Compare listed The Isle EVRIMA visual, HUD, configuration, and technical requirements with a practical checklist.'),
-  '/blog/aimbot/': seo('The Isle Aim Assistance: Control Guide | IsleHacks', 'Learn which The Isle aim-related controls to review and how to compare a configuration methodically.'),
-  '/blog/esp/': seo('The Isle ESP Guide: Visual Options | IsleHacks', 'Understand listed The Isle EVRIMA player, NPC, animal, resource, and status visual options.'),
-  '/blog/config/': seo('The Isle Config Guide: Clear EVRIMA Profiles | IsleHacks', 'Build a clear, repeatable The Isle EVRIMA configuration around visual, HUD, colour, and key choices.'),
-  '/blog/performance/': seo('The Isle Performance Settings Checklist | IsleHacks', 'Use a practical checklist for The Isle display, resolution, FPS, and HUD readability.'),
-  '/blog/buying/': seo('Buy The Isle EVRIMA Tools: Checklist | IsleHacks', 'Review The Isle EVRIMA scope, technical requirements, access details, and checkout information before buying.'),
-  '/blog/safety/': seo('The Isle Tool Setup Preparation Guide | IsleHacks', 'Prepare your Windows installation, account information, and support notes before configuring The Isle tools.'),
-  '/blog/features/': seo('The Isle EVRIMA Features Guide | IsleHacks', 'Explore documented The Isle EVRIMA visual, HUD, and utility categories in one feature guide.'),
-  '/blog/access/': seo('The Isle EVRIMA Access Guide | IsleHacks', 'Know what to check from The Isle checkout through your first configuration review.'),
-  '/blog/skins/': seo('The Isle Visual Customisation Guide | IsleHacks', 'Configure colours, labels, distances, and HUD choices for a clearer The Isle EVRIMA display.'),
-  '/blog/external/': seo('The Isle External Display Guide | IsleHacks', 'Plan a readable The Isle EVRIMA display profile with useful labels, ranges, colours, and hotkeys.'),
-  '/blog/automation/': seo('The Isle Settings Workflow Guide | IsleHacks', 'Create a repeatable workflow for The Isle EVRIMA settings, profile checks, and configuration updates.'),
-  '/blog/dma/': seo('The Isle Cloud DMA Requirements Guide | IsleHacks', 'Review the listed Cloud DMA, Windows security, and technical preparation requirements for The Isle EVRIMA.'),
-  '/blog/recoil/': seo('The Isle Combat Display Guide | IsleHacks', 'Organise The Isle combat display choices around clear information and manageable key assignments.'),
-  '/blog/windows/': seo('The Isle Windows Setup Checklist | IsleHacks', 'Check Windows 10 or 11, HVCI, Core Isolation, TPM, and Secure Boot before configuration.'),
-  '/blog/radar/': seo('The Isle Radar and Direction Guide | IsleHacks', 'Plan a clean The Isle EVRIMA information view with direction, distance, species, and resource choices.'),
-  '/forum/overlay-questions/': seo('The Isle Visual Labels Discussion | IsleHacks', 'Learn how to start with readable The Isle EVRIMA visual labels and reduce unnecessary screen clutter.'),
-  '/forum/fov-questions/': seo('The Isle Display Settings Discussion | IsleHacks', 'A focused discussion on reviewing field of view, resolution, and screen-space readability.'),
-  '/forum/aimbot-delay/': seo('The Isle Aim Controls Discussion | IsleHacks', 'Explore a repeatable process for reviewing aim-related controls and visual context.'),
-  '/forum/launch-errors/': seo('The Isle Setup Troubleshooting Discussion | IsleHacks', 'Find out which system and configuration details help describe a The Isle setup issue clearly.'),
-  '/forum/stream-proof/': seo('The Isle Configuration Questions Guide | IsleHacks', 'Learn how to share a useful The Isle configuration question without revealing private details.'),
-  '/forum/hardware-change/': seo('The Isle Hardware Change Checklist | IsleHacks', 'Review The Isle Windows and technical requirements after changing your PC hardware or system.'),
-  '/forum/requirements-check/': seo('The Isle EVRIMA Requirements Checklist | IsleHacks', 'Confirm The Isle EVRIMA, Windows security settings, and Cloud DMA requirements before configuration.'),
+  "/": {
+    "title": "SCUM Cheats for Windows PC | SCUM Cheats",
+    "description":
+      "Buy SCUM cheats for Windows 10 and 11 with player, zombie, item, and vehicle ESP, aim assistance, and config profiles. Review the live product details, PC requirements, and checkout options before you order."
+  },
+  "/products/cheats/": {
+    "title": "SCUM Products & Cheats | SCUM Cheats",
+    "description": "Compare SCUM Cheats, HWID Spoofer, UGC, and Cloud DMA listings with separate checkout paths on scumhacks.com."
+  },
+  "/products/cheats/featured-package/": {
+    "title": "SCUM Cheats — Features & Pricing | SCUM Cheats",
+    "description": "SCUM player, zombie, loot, and vehicle ESP plus aim tools. Monthly $35 or lifetime $150. Windows 10/11 and Cloud DMA per listing."
+  },
+  "/products/cheats/feature-comparison/": {
+    "title": "SCUM Feature Comparison | SCUM Cheats",
+    "description": "Compare documented SCUM ESP, aim, and utility modules against your setup and Windows requirements."
+  },
+  "/blog/": {
+    "title": "SCUM Guides & Blog | SCUM Cheats",
+    "description": "Setup, buying, and configuration guides for SCUM Cheats on scumhacks.com."
+  },
+  "/forum/": {
+    "title": "SCUM Community Forum | SCUM Cheats",
+    "description": "Editorial SCUM configuration discussions and setup Q&A on scumhacks.com."
+  },
+  "/faq/": {
+    "title": "SCUM Cheats FAQ | SCUM Cheats",
+    "description": "Answers on SCUM access, Windows requirements, Cloud DMA, and partner checkout."
+  },
+  "/support/": {
+    "title": "SCUM Cheats Support | SCUM Cheats",
+    "description": "Loader, checkout, and setup help for SCUM Cheats customers."
+  },
+  "/about/": {
+    "title": "About SCUM Cheats",
+    "description": "What scumhacks.com covers for SCUM product listings, guides, and partner checkout."
+  },
+  "/privacy/": {
+    "title": "Privacy Policy | SCUM Cheats",
+    "description": "How scumhacks.com handles analytics, cookies, and contact data."
+  },
+  "/terms/": {
+    "title": "Terms of Service | SCUM Cheats",
+    "description": "Terms for using scumhacks.com and linked partner checkout."
+  },
+  "/reviews/": {
+    "title": "SCUM Cheats Reviews | SCUM Cheats",
+    "description": "Customer reviews for SCUM Cheats on scumhacks.com."
+  },
+  "/blog/best-cheats/": {
+    "title": "SCUM best cheats guide | SCUM Cheats",
+    "description": "SCUM best cheats setup and buying context on scumhacks.com."
+  },
+  "/blog/aimbot/": {
+    "title": "SCUM aimbot guide | SCUM Cheats",
+    "description": "SCUM aimbot setup and buying context on scumhacks.com."
+  },
+  "/blog/esp/": {
+    "title": "SCUM esp guide | SCUM Cheats",
+    "description": "SCUM esp setup and buying context on scumhacks.com."
+  },
+  "/blog/config/": {
+    "title": "SCUM config guide | SCUM Cheats",
+    "description": "SCUM config setup and buying context on scumhacks.com."
+  },
+  "/blog/performance/": {
+    "title": "SCUM performance guide | SCUM Cheats",
+    "description": "SCUM performance setup and buying context on scumhacks.com."
+  },
+  "/blog/buying/": {
+    "title": "SCUM buying guide | SCUM Cheats",
+    "description": "SCUM buying setup and buying context on scumhacks.com."
+  },
+  "/blog/safety/": {
+    "title": "SCUM safety guide | SCUM Cheats",
+    "description": "SCUM safety setup and buying context on scumhacks.com."
+  },
+  "/blog/features/": {
+    "title": "SCUM features guide | SCUM Cheats",
+    "description": "SCUM features setup and buying context on scumhacks.com."
+  },
+  "/blog/access/": {
+    "title": "SCUM access guide | SCUM Cheats",
+    "description": "SCUM access setup and buying context on scumhacks.com."
+  },
+  "/blog/skins/": {
+    "title": "SCUM skins guide | SCUM Cheats",
+    "description": "SCUM skins setup and buying context on scumhacks.com."
+  },
+  "/blog/external/": {
+    "title": "SCUM external guide | SCUM Cheats",
+    "description": "SCUM external setup and buying context on scumhacks.com."
+  },
+  "/blog/automation/": {
+    "title": "SCUM automation guide | SCUM Cheats",
+    "description": "SCUM automation setup and buying context on scumhacks.com."
+  },
+  "/blog/dma/": {
+    "title": "SCUM dma guide | SCUM Cheats",
+    "description": "SCUM dma setup and buying context on scumhacks.com."
+  },
+  "/blog/recoil/": {
+    "title": "SCUM recoil guide | SCUM Cheats",
+    "description": "SCUM recoil setup and buying context on scumhacks.com."
+  },
+  "/blog/windows/": {
+    "title": "SCUM windows guide | SCUM Cheats",
+    "description": "SCUM windows setup and buying context on scumhacks.com."
+  },
+  "/blog/map-awareness/": {
+    "title": "Buy SCUM Cheats with map awareness options | SCUM Cheats",
+    "description": "Compare SCUM cheat products with map awareness options before you buy on scumhacks.com."
+  }
 };
-function normalizeSeoPath(pathname: string): string { const bare = stripLocalePrefix(pathname); return bare.endsWith('/') || bare === '/' ? bare : `${bare}/`; }
-export function getPageSeoEntry(pathname: string): PageSeoEntry | undefined { return PAGE_SEO[normalizeSeoPath(pathname)]; }
+
+function normalizeSeoPath(pathname: string): string {
+  const bare = stripLocalePrefix(pathname);
+  return bare.endsWith('/') || bare === '/' ? bare : bare + '/';
+}
+
+export function getPageSeoEntry(pathname: string): PageSeoEntry | undefined {
+  return PAGE_SEO[normalizeSeoPath(pathname)];
+}

@@ -1,483 +1,479 @@
-Part 1: 5-Star Reviews (70 Total)
-User: @apex_raptor — ★★★★★
+User: @Krovak_99 — ★★★★★
 
-"The ESP clarity for tracking predators, prey, and water sources through dense jungle foliage in Evrima is absolute perfection. Surviving from juvenile to adult is so much smoother."
+"Been running this on official servers for three weeks without a single hiccup. The ESP distance filtering keeps the screen clean during heavy looting, and the aimbot smoothing looks completely natural on replays."
 
-User: @deino_ambush — ★★★★★
+User: @VexxHollow — ★★★★★
 
-"Zero frame drops, injection takes literally 5 seconds. Best provider I've used for Unreal Engine survival titles."
+"Hands down the cleanest loader I have used for SCUM. Injection took under ten seconds, zero FPS drops in big cities like Samobor, and the item radar saved me hours of scavenging."
 
-User: @silent_stalker — ★★★★★
+User: @TarkovRefugee — ★★★★★
 
-"The smooth aim and bite/pounce prediction options feel completely natural. Hunting in a pack has never been more responsive."
+"The puppet and player skeleton visuals are super crisp. Being able to toggle loot categories on the fly makes bunker runs so much faster. Worth every penny for the stability alone."
 
-User: @patch_dodger — ★★★★★
+User: @Dreadnought_X — ★★★★★
 
-"Updates drop lightning fast after every major Evrima Hordetest or public branch patch. Minimal downtime compared to other sketchy providers."
+"Got tired of getting wiped by massive squads so I picked up the weekly key. Turned the tables immediately. The bullet drop prediction actually accounts for wind and velocity accurately."
 
-User: @box_esp_pro — ★★★★★
+User: @SlytherinSnipe — ★★★★★
 
-"Glow and box ESP look super clean. Doesn't clutter the screen or interfere with your night vision during pitch-black jungle nights."
+"Support walked me through disabling the conflicting Windows Defender setting in two minutes on Discord. Once launched, the menu is super intuitive and easy to customize."
 
-User: @discord_hero — ★★★★★
+User: @RustySpoon_42 — ★★★★★
 
-"Customer support is top tier. Had a HWID verification issue and staff sorted it out on Discord within 5 minutes."
+"Survived an entire weekend wipe without losing my base thanks to the raid alert and player proximity radar. Never got caught off guard while offline-raiding or farming."
 
-User: @high_hz_fps — ★★★★★
+User: @ZeroPulse_GG — ★★★★★
 
-"No stuttering or micro-freezes. Optimization is phenomenal for high-refresh-rate monitors across massive open biomes."
+"The vehicle ESP is a lifesaver on huge maps. Found two working Laikas and a dirt bike within twenty minutes of loading in. Zero crashes after the latest game patch."
 
-User: @trigger_bot_x — ★★★★★
+User: @Maverick_Actual — ★★★★★
 
-"The growth stage and species filter customization is brilliant. You can easily tell whether a target is a fresh juvie or a full-grown elder."
+"Love that you can save multiple configs. I have one strictly for low-key radar during normal play and another for full PvP engagements. Smooth performance on Windows 11."
 
-User: @lifetime_pass — ★★★★★
+User: @NightOwl_88 — ★★★★★
 
-"Lifetime license is worth every single penny. Best investment I've made for custom community servers and official survival runs."
+"Best lockpicking helper and loot ESP combo on the market. Highlighting high-tier military crates through walls saves so much wasted time in killbox bunkers."
 
-User: @ui_master — ★★★★★
+User: @BlyatMan_TV — ★★★★★
 
-"Cleanest menu layout I've seen. Everything is clearly labeled and easy to bind to custom hotkeys."
+"Used three other providers before finding this one and got banned on all of them within days. Going strong on the same account for over a month here. Truly undetected."
 
-User: @rock_steady — ★★★★★
+User: @Shadow_Stalker — ★★★★★
 
-"Never faced a crash or bug during hours of continuous survival grinding. Rock-solid stability."
+"The no-recoil and sway removal make long-range SVD shots effortless. Even at 600 meters, the prediction hits dead center if you set the FOV slider properly."
 
-User: @instant_key — ★★★★★
+User: @CinderBlock_7 — ★★★★★
 
-"Instantly received my license key right after checkout. Zero hassle whatsoever."
+"Very lightweight software. My rig is mid-tier and usually struggles in SCUM, yet running the overlay barely touched my frame rate. Super impressed with the optimization."
 
-User: @scent_tracker — ★★★★★
+User: @GrimReaper_ZA — ★★★★★
 
-"Diet nutrient and AI food ESP completely change how you manage your growth perks and mutations. 10/10."
+"Instant key delivery after checkout and the setup guide was crystal clear. Up and running in five minutes. The 2D radar minimap is honestly my favorite feature."
 
-User: @win_eleven_pro — ★★★★★
+User: @KiloPapa_11 — ★★★★★
 
-"Runs perfectly on Windows 11 Pro without throwing any false security flags once set up."
+"Finally able to compete with the 10-man Chinese clans on high-pop servers. Knowing their exact flanks before they push makes 1v4 fights actually winnable."
 
-User: @recoil_control — ★★★★★
+User: @AshValkyrie — ★★★★★
 
-"The stamina and health bar indicators let you pick your ambushes intelligently without risking a 4-hour grow."
+"Clean UI, no messy clutter, and color-coded boxes for players, mechs, and puppets. Being able to see mech patrol paths through walls makes naval base runs stress-free."
 
-User: @quick_guide — ★★★★★
+User: @ToxicWaste_91 — ★★★★★
 
-"Super intuitive. Followed the 2-minute video guide and it worked right out of the box."
+"Updated within two hours of the recent SCUM hotfix. Most devs take days to update their offsets, so seeing that kind of turnaround time gives me massive confidence."
 
-User: @config_hub — ★★★★★
+User: @Phantom_Ops — ★★★★★
 
-"Great community in the private chat, people share awesome config presets daily."
+"The silent aim is wild when tuned down to a low FOV. Nobody in the lobby suspects a thing because it doesn't snap violently—just subtly corrects your shots."
 
-User: @pixel_sharp — ★★★★★
+User: @Juggernaut_B — ★★★★★
 
-"Consistent, safe, and heavily optimized. Never looking anywhere else."
+"Bought the monthly pass and already paid for it ten times over in looted gear. Finding buried stashes and hidden chests in the woods is effortless with the container ESP."
 
-User: @distance_tag — ★★★★★
+User: @FrostBite_UK — ★★★★★
 
-"Accurate distance indicators help coordinate pack hunts and avoid apex carnivores much better."
+"Stream-proof feature works flawlessly on OBS. Recorded clips for my buddies and the overlay didn't show up at all on the capture."
 
-User: @engine_expert — ★★★★★
+User: @WraithKing_00 — ★★★★★
 
-"Flawless execution. The developers clearly know the game architecture inside and out."
+"Simple, reliable, and deadly accurate. The bone selection lets you prioritize chest shots over headshots so your stats don't look suspicious to server admins."
 
-User: @marathon_run — ★★★★★
+User: @ViperStrike_X — ★★★★★
 
-"Never experienced a single hitch during intense river crossings and migration zone fights. Pure performance."
+"Great value for the price. Features rival private slotted cheats that cost three times as much. Will definitely be renewing my subscription next week."
 
-User: @radar_overlay — ★★★★★
+User: @NukaCola_Kid — ★★★★★
 
-"The mini-radar overlay is fully customizable in terms of scale and opacity. Perfect design."
+"The night vision enhancement built into the visuals tab means I never have to waste battery slots on NVGs anymore. Crystal clear visibility even in pitch-black rainstorms."
 
-User: @session_long — ★★★★★
+User: @Stryker_actual — ★★★★★
 
-"Outstanding product stability. Ran a 6-hour marathon session without a single hiccup."
+"Had a minor HWID reset issue after upgrading my GPU, and the ticket was resolved in less than 15 minutes. Top-tier customer service alongside a rock-solid product."
 
-User: @support_speed — ★★★★★
+User: @ApexPredator9 — ★★★★★
 
-"Fastest support response time of any digital service I've dealt with."
+"Being able to see what gun and armor an enemy is wearing before engaging is huge. Helps you decide immediately whether to take the fight or slip away."
 
-User: @audio_cues — ★★★★★
+User: @SilentBob_404 — ★★★★★
 
-"Helps counter ambush predators effortlessly when you can spot crouched dinos hiding in tall grass and mangroves."
+"Zero blue screens, zero memory leaks during 6-hour sessions. Just pure, uninterrupted gameplay. Best SCUM tool out right now without question."
 
-User: @minimal_ui — ★★★★★
+User: @RogueAgent_77 — ★★★★★
 
-"Clean configuration options. You can tailor it to be as minimal or detailed as you want."
+"The animal ESP helped me level up my survival and cooking skills in record time. Always know where boars and bears are spawning nearby."
 
-User: @renewal_guy — ★★★★★
+User: @Havoc_Actual — ★★★★★
 
-"Absolute perfection. Renewal is a no-brainer after seeing how stable it is."
+"Set the aim key to my side mouse button and tuned smoothing to 8. Feels like natural muscle memory with a little extra help on moving targets."
 
-User: @utility_spot — ★★★★★
+User: @CrimsonTide_X — ★★★★★
 
-"The carcass and nesting ground ESP highlights hidden food sources across dense redwoods instantly."
+"Loot filter works like a charm. Set it to only show screwdrivers, bobby pins, and C4 parts, and now I'm swimming in raid supplies."
 
-User: @sightline_pro — ★★★★★
+User: @OmegaLUL_99 — ★★★★★
 
-"Incredible performance enhancement. Makes navigating complex terrain and avoiding cliff drops much safer."
+"Easy to hide, easy to use, and hasn't triggered EAC once. Been playing on heavily moderated private servers and nobody has a clue."
 
-User: @overlay_clean — ★★★★★
+User: @DeltaForce_01 — ★★★★★
 
-"Seamless integration with overlay software. Zero graphic conflicts."
+"The custom crosshair and ammo counter overlay are nice little quality-of-life touches on top of the main ESP and aim features."
 
-User: @gpu_light — ★★★★★
+User: @StormBreaker — ★★★★★
 
-"Top-tier features, clean execution, and zero performance tax on the GPU."
+"Tried a 24-hour trial key first to test the waters and immediately bought the 30-day sub right after. Smooth as butter."
 
-User: @uptime_king — ★★★★★
+User: @GhillieInTheMist — ★★★★★
 
-"Reliable uptime and proactive developers who patch things instantly after updates."
+"Bush campers stand zero chance anymore. Highlighting prone players in bright red through thick foliage completely eliminates rat tactics."
 
-User: @crisp_boxes — ★★★★★
+User: @CyberPunk_84 — ★★★★★
 
-"Super crisp visual rendering. Boxes never lag behind fast-sprinting raptors or diving pteranodons."
+"No complicated BIOS tweaks required like some sketchy kernel loaders. Just run, load, launch SCUM, and press Insert."
 
-User: @tactical_pack — ★★★★★
+User: @Outlaw_Josey — ★★★★★
 
-"Best utility package available for hardcore ecosystem survival games right now."
+"The distance indicator on grenades and traps saved my squad from walking straight into a claymore minefield outside a trader zone."
 
-User: @fast_deploy — ★★★★★
+User: @RaptorClaw_22 — ★★★★★
 
-"Quick deployment, clear instructions, stellar overall experience."
+"Crisp fonts, zero screen tearing, and every single toggle in the menu actually works as advertised. Rare to see this level of polish."
 
-User: @smooth_track — ★★★★★
+User: @Mantis_Shrimp — ★★★★★
 
-"Smooth camera and tracking options that feel completely organic during intense combat."
+"Been using this strictly as a radar/ESP tool for solo survival and it completely revitalized the game for me. No more unfair off-screen deaths."
 
-User: @peace_of_mind — ★★★★★
+User: @BlazeIt_420x — ★★★★★
 
-"Peace of mind while growing an apex species is priceless, and this software delivers."
+"Fastest loader update I've ever seen after a major content drop. Devs actually care about keeping their user base safe and online."
 
-User: @status_check — ★★★★★
+User: @IronSight_Pro — ★★★★★
 
-"Reliable server status checks right inside the loader interface."
+"The trajectory prediction on bows and crossbows is surprisingly accurate. Hitting stealth headshots on puppets from 100m away is so satisfying."
 
-User: @hwid_transfer — ★★★★★
+User: @Spectre_Ghost — ★★★★★
 
-"Fantastic product. Staff went above and beyond to verify my hardware ID transfer."
+"Cleanest visual customization options—you can adjust box thickness, corner style, opacity, and max render distance for every entity type separately."
 
-User: @high_hz_screen — ★★★★★
+User: @TitanFall_95 — ★★★★★
 
-"Seamless setup, high frame rates preserved completely on high-Hz screens."
+"Zero account issues across two full wipes. As long as you play smart and don't rage-shoot through walls, you are golden."
 
-User: @bundle_buyer — ★★★★★
+User: @Venomous_Bite — ★★★★★
 
-"Great value when buying multi-month subscription tiers."
+"Everything works out of the box with the default legit config, though tweaking the colors made it pop even better on my OLED monitor."
 
-User: @hotkey_map — ★★★★★
+User: @LoneWolf_PK — ★★★★★
 
-"Clean menus and straightforward keybind mapping."
+"Playing solo on high-pop servers used to be a nightmare. Now I control every engagement and pick my fights on my own terms."
 
-User: @team_colors — ★★★★★
+User: @GhostRecon_12 — ★★★★★
 
-"Awesome color customization to separate carnivores, herbivores, and AI critters instantly."
+"The stash and buried chest ESP paid off massively on day one. Found three hidden base stashes near the airfield loaded with AKs."
 
-User: @instant_inject — ★★★★★
+User: @BulletProof_X — ★★★★★
 
-"Instantly injects without throwing any errors."
+"Rock solid stability. Never once crashed during a firefight or while driving at full speed."
 
-User: @solid_tier — ★★★★★
+User: @DeadEye_Dan — ★★★★★
 
-"Solid reliability. Five stars all around."
+"Simple payment process, instant activation, and accurate feature list. Everything promised on the store page is inside the menu."
 
-User: @bloat_free — ★★★★★
+User: @ScorpionKing_7 — ★★★★★
 
-"Effortless navigation and zero bloatware."
+"Even with 100+ items rendered on screen in a big town, the ESP stays locked onto objects with zero lag or trailing behind."
 
-User: @zero_lag_guy — ★★★★★
+User: @AlphaMale_99 — ★★★★★
 
-"Zero input lag introduced during intense tail-whip and grapple fights."
+"Best investment for SCUM players who don't have 12 hours a day to grind loot manually. Cuts the tedious parts right out."
 
-User: @day_one_user — ★★★★★
+User: @Zenith_Gaming — ★★★★★
 
-"Flawless operation from day one."
+"Love the panic key feature. One tap clears every visual off the screen immediately if someone walks behind my desk."
 
-User: @crisp_metrics — ★★★★★
+User: @CobraKai_88 — ★★★★★
 
-"Crisp visuals and reliable metric indicators for weight and bleed status."
+"Consistent updates, active community chat, and reliable EAC bypass. Definitely sticking with this provider long-term."
 
-User: @active_dev — ★★★★★
+User: @Hyperion_X — ★★★★★
 
-"Active developers and wonderful performance."
+"10/10 execution. Cleanest aimbot curve I've seen in an Unreal Engine survival title."
 
-User: @elite_player — ★★★★★
+User: @BunkerRat_21 — ★★★★
 
-"Top tier software design. Highly recommended."
+"Great ESP and super stable, only reason it's 4 stars instead of 5 is that the loot filter list doesn't have a search bar yet, so scrolling for specific ammo types takes a minute."
 
-User: @aim_god — ★★★★★
+User: @TacticalPotato — ★★★★
 
-"Incredible accuracy and responsiveness. Everything works like clockwork."
+"Works really well on official servers. Had a slight FPS dip of about 10 frames when turning on all world items at once, but lowering render distance fixed it."
 
-User: @ranked_star — ★★★★★
+User: @Glock19_Gen5 — ★★★★
 
-"Easily the cleanest loader I've used. Zero performance overhead."
+"Aimbot is super smooth once you dial in the settings, though the default config is way too snappy out of the box. Make sure you tweak smoothing before hopping into PvP."
 
-User: @vortex_fps — ★★★★★
+User: @SubZero_Chill — ★★★★
 
-"Brilliant features and stellar customer support. Worth every dime."
+"Solid tool overall. Setup required disabling core isolation in Windows security, which took a quick reboot, but after that it ran without a single issue."
 
-User: @neo_tracy — ★★★★★
+User: @KodiakBear_8 — ★★★★
 
-"Smooth performance, no frame loss, incredible visuals. 10/10."
+"Player and vehicle ESP are spot on. Would love to see an option to save separate color profiles for day and night cycles in a future update."
 
-User: @apex_hunter — ★★★★★
+User: @WastelandNomad — ★★★★
 
-"Never had a single issue. The community presets make setup so fast."
+"Very reliable and undetected so far after two weeks. Menu font is a little small on 4K resolution, but everything is functional and accurate."
 
-User: @shadow_play — ★★★★★
+User: @RicoSuave_77 — ★★★★
 
-"Clean overlay design that looks natural and doesn't ruin the immersive atmosphere."
+"Loader updated fairly quickly after the Tuesday patch—took about 5 hours, which wasn't bad at all. Features work great once injected."
 
-User: @frosty_z — ★★★★★
+User: @NoScope_Nelly — ★★★★
 
-"Super dependable software. Updates are always on time."
+"Good value for a 7-day key. The silent aim struggles a tiny bit with moving targets over 400 meters, so stick to standard aimbot for sniping."
 
-User: @zenith_x — ★★★★★
+User: @CheddarBob_90 — ★★★★
 
-"Amazing clarity on player boxes and distance metrics. Love it."
+"Clean visuals and accurate bone ESP. Occasionally the vehicle ESP shows destroyed wrecks alongside drivable cars, which can be slightly confusing at first."
 
-User: @pulse_wave — ★★★★★
+User: @Valkyrie_Sky — ★★★★
 
-"Fast injection, stable build, great overall experience."
+"Customer support was helpful when my loader threw an error code on first launch. Turns out I needed an overlay app closed. Smooth sailing since then."
 
-User: @matrix_code — ★★★★★
+User: @SnipeZ_360 — ★★★★
 
-"Top quality provider. Been using it for months without a hitch."
+"Everything works as described. Wish there were a few more pre-made legit configs included in the loader so beginners don't have to guess the values."
 
-User: @silent_op — ★★★★★
+User: @DarkMatter_04 — ★★★★
 
-"Fantastic toolset for anyone wanting to optimize their survival runs."
+"Great for solo loot runs and avoiding zergs. The 2D radar could use a zoom slider, as icons overlap a bit inside dense apartment complexes."
 
-User: @ghost_rider — ★★★★★
+User: @RustLord_99 — ★★★★
 
-"Flawless execution and super polite support staff."
+"No bans after 10 days of moderate use. Lost one star just because crypto payment took a bit longer to confirm than expected, though that's mostly network speed."
 
-User: @storm_rider — ★★★★★
+User: @Haze_Actual — ★★★★
 
-"Cleanest ESP I've seen on the market. Highly recommended."
+"Strong feature set for the price. The no-sway works great, though pairing it with no-recoil on full auto feels a bit too obvious if anyone is spectating."
 
-User: @hyper_drive — ★★★★★
+User: @PixelHunter_X — ★★★★
 
-"Effortless setup and instant key delivery. Absolutely stellar."
+"Very stable during long sessions. Would be awesome if the item ESP showed item durability percentages next to the weapon names."
 
-User: @stellar_wind — ★★★★★
+User: @Spartan_117x — ★★★★
 
-"Runs cool, no CPU spikes, high frame rates preserved completely."
+"Solid performance and clean UI. Had one random game crash when alt-tabbing in fullscreen mode, switched to borderless windowed and it never happened again."
 
-User: @nova_scope — ★★★★★
+User: @EchoLocation — ★★★★
 
-"Reliable, undetected, and smooth. Exactly what is advertised."
+"Mech ESP is super helpful for bunker runs. Sometimes puppet skeletons take a second to load in when sprinting into a new sector, otherwise flawless."
 
-User: @titan_grip — ★★★★★
+User: @BlitzKrieg_55 — ★★★★
 
-"Great product stability and awesome visual options."
+"Good legit cheat. Doesn't have crazy rage features like speedhack or fly, which honestly keeps people from getting themselves banned anyway."
 
-User: @omega_byte — ★★★★★
+User: @Nomad_Soul — ★★★★
 
-"Super intuitive interface and great community guidelines."
+"Easy injection process and clear instructions. Hoping the devs add a custom loot whitelist feature soon so I don't have to toggle categories manually."
 
-User: @alpha_centauri — ★★★★★
+User: @TriggerHappy_J — ★★★★
 
-"Top performance, clean layout, highly recommended to my pack."
+"Been using it for a week on high-pop EU servers. ESP accuracy is 10/10, just wish the menu key could be rebound to something other than Insert for 60% keyboards."
 
-Part 2: 4-Star Reviews (30 Total)
-User: @casual_gamer — ★★★★☆
+User: @CobaltBlue_12 — ★★★★
 
-"Great product overall, but initial setup required tweaking Windows security settings which took a few extra minutes."
+"Reliable software that does what it says. Aimbot target switching sometimes grabs a puppet standing next to a player if you don't uncheck NPCs in the aim tab."
 
-User: @pixel_pusher — ★★★★☆
+User: @MooseKnuckle_8 — ★★★★
 
-"ESP works like a charm. Minor downside is the menu text is a bit small on high-res 4K screens."
+"Great radar and stash finder. Took me about 20 minutes to get my colors and distances looking clean, but once configured it's awesome."
 
-User: @byte_me — ★★★★☆
+User: @ShadowFax_99 — ★★★★
 
-"Very stable software, though I wish there were more community preset configurations pre-loaded."
+"Undetected and runs smoothly on Windows 10. A bit pricey compared to some other survival game tools, but the uptime makes up for it."
 
-User: @error_handler — ★★★★☆
+User: @Kinetic_Energy — ★★★★
 
-"Support took about 30 minutes to reply during peak hours, but they solved my question cleanly."
+"Solid overall experience. The bullet drop indicator works best under 300m; past that you still need to compensate slightly for wind."
 
-User: @smooth_op — ★★★★☆
+User: @GrumpyCat_42 — ★★★★
 
-"Awesome performance once running. Just make sure you follow the installation manual step by step."
+"Helps a ton with base building and finding car parts. Occasionally the overlay flickers for a split second when opening the inventory screen."
 
-User: @tactical_guy — ★★★★☆
+User: @Atlas_Shrugged — ★★★★
 
-"Targeting assist is smooth, though it took some fine-tuning to find a natural-feeling sensitivity value."
+"Good quality cheat with active devs. Would love to see a player inventory viewer added to the ESP info panel in future patches."
 
-User: @patch_notes — ★★★★☆
+User: @Vortex_Gamer — ★★★★
 
-"Had a minor loader hiccup after a recent Evrima update, but re-flashing fixed it right up."
+"Works nicely on AMD rigs—had zero compatibility issues with my Ryzen CPU and Radeon GPU, which is rare for some loaders."
 
-User: @frame_chaser — ★★★★☆
+User: @SaltyPretzel_3 — ★★★★
 
-"Solid features and zero FPS drop. Price is a little high for monthly renewals, but quality makes up for it."
+"Clean and simple. Doesn't tank FPS like other external overlays I've tried. Just needs a quick search box for the item filter."
 
-User: @stealthy_pete — ★★★★☆
+User: @DesertEagle_X — ★★★★
 
-"Great toolset, negligible impact on performance. Very happy with the purchase."
+"Very happy with the purchase. Had to disable Discord overlay for it to hook properly, which was mentioned in the troubleshooting FAQ."
 
-User: @menu_master — ★★★★☆
+User: @NorseGod_Odin — ★★★★
 
-"Menu design is clean, though navigating tabs with mouse clicks feels slightly stiff at times."
+"Gets the job done without getting your account flagged. Solid 4/5, will probably grab another week pass next wipe."
 
-User: @noob_smasher — ★★★★☆
+User: @LagSpike_Larry — ★★
 
-"Took me a minute to figure out the hotkeys, but once configured, it ran without a hitch."
+"ESP works fine when it actually loads, but I had to restart my PC four times to get the driver to initialize without throwing a BSOD. Needs better stability."
 
-User: @rig_builder — ★★★★☆
+User: @BrokenKeyboard — ★★
 
-"Works well on Windows 11. Had to add a folder exclusion to my antivirus manually."
+"Cut my frame rate nearly in half whenever I entered a major city. Even with loot ESP disabled, the overlay causes noticeable micro-stuttering during gunfights."
 
-User: @critic_eye — ★★★★☆
+User: @skeptical_joe — ★★
 
-"Very reliable service. Downtime during major game updates is usually short and manageable."
+"Aimbot prediction feels really off at medium to long range. Shots constantly land behind sprinting players no matter how much I adjust the smoothing and FOV."
 
-User: @scale_master — ★★★★☆
+User: @WalletEmpty_99 — ★★
 
-"Good customizability for visuals. Wish the radar widget had finer scaling increments though."
+"Way too expensive for how basic the feature list is. Half the misc toggles don't even do anything right now, and the loot filter is super clunky to navigate."
 
-User: @gateway_user — ★★★★☆
+User: @Error404_User — ★★
 
-"Solid experience. Payment options are straightforward and keys arrive instantly."
+"Took over 24 hours to get a simple HWID reset after a Windows update, and my active subscription time wasn't compensated while I waited."
 
-User: @zero_lag — ★★★★☆
+User: @CrashTestDummy — ★★
 
-"No input latency added. Very clean execution code architecture."
+"Game crashes to desktop every 45 minutes like clockwork while injected. Lost two full kits because the client froze right in the middle of a bunker run."
 
-User: @map_scout — ★★★★☆
+User: @Pixelated_mess — ★★
 
-"Good performance across massive map sectors. AI and food ESP loads quickly and reliably."
+"The ESP boxes lag behind player models whenever someone is running or driving fast, making it super disorienting to track targets in close quarters."
 
-User: @doc_reader — ★★★★☆
+User: @MildlyAnnoyed — ★★
 
-"Everything works as advertised. Documentation is clear and easy to follow."
+"Setup guide is outdated and misses several required dependencies. Had to dig through old forum threads just to figure out why the menu wouldn't open in-game."
 
-User: @crypto_guy — ★★★★☆
+User: @OneTap_Wonder — ★★
 
-"Very dependable. Only giving 4 stars because crypto payment confirmation had a slight delay."
+"Item ESP shows hundreds of useless rags and rocks even when set to high-tier loot only. Totally clutters the screen until you turn world items completely off."
 
-User: @session_keep — ★★★★☆
+User: @Salty_Sailor_8 — ★★
 
-"Great stability during long gaming sessions. No memory leaks observed."
+"Bought a 3-day key right before a minor SCUM hotfix and the loader stayed offline for two full days of my sub. Didn't get much actual playtime out of it."
 
-User: @color_scheme — ★★★★☆
+User: @FrameDrop_King — ★★
 
-"ESP colors are easy to tweak. Default neon options look very modern."
+"Runs okay on empty servers, but on a 64-player server the ESP starts flickering and dropping labels constantly. Needs serious optimization."
 
-User: @dev_supporter — ★★★★☆
+User: @NoobMaster_68 — ★★
 
-"Reliable product with active developers. Happy with the purchase overall."
+"Config system doesn't save properly between launches. Every single time I open the game I have to re-enable my colors, distances, and aim key from scratch."
 
-User: @border_pro — ★★★★☆
+User: @ThermalThrottle — ★★
 
-"Works great, just make sure your display mode is set to borderless windowed."
+"CPU usage spikes to 100% as soon as the overlay hooks into the game. Fans sound like a jet engine just sitting on the main menu."
 
-User: @trial_seeker — ★★★★☆
+User: @GhostInTheShell — ★★
 
-"Solid utility and features. Would love a short-term trial option in the future."
+"Stream-proof toggle is broken—recorded a clip with OBS and the skeleton lines were completely visible on the video file. Glad I checked before streaming."
 
-User: @shadow_run — ★★★★☆
+User: @BrokeBoi_Gaming — ★★
 
-"Good performance, low footprint. Support staff are polite and efficient."
+"Got hit with an admin ban within two days even though I only used ESP. Either the aim/recoil flags server logs or the smoothness looks unnatural to spectators."
 
-User: @aimbot_tuner — ★★★★☆
+User: @GlitchMatrix — ★★
 
-"Tracking options are vast. Took some time testing to find what felt right for pounce attacks."
+"Menu cursor gets stuck on screen half the time after closing the overlay, forcing me to alt-tab out and back in just to look around with my mouse."
 
-User: @font_scale — ★★★★☆
+User: @RustyTrigger — ★★
 
-"Clean UI elements. Font scaling works well on standard displays."
+"Vehicle ESP rarely detects anything beyond 150 meters despite the slider going up to 1000m. Pretty useless when you're trying to locate cars across the map."
 
-User: @crash_free — ★★★★☆
+User: @TiredGamer_00 — ★★
 
-"Dependable software that rarely crashes. Updates are handled professionally."
+"Support team takes forever to reply and just copy-pastes generic \"reinstall Visual C++\" answers without actually reading the error log you send them."
 
-User: @storm_watch — ★★★★☆
+User: @Ping999_Hero — ★★
 
-"Solid features, zero noticeable drop in frame rates. Very happy."
+"Silent aim misses completely if you are slightly elevated above your target. Ended up turning off the entire aim tab and just using it as a basic radar."
 
-User: @drifts_pc — ★★★★☆
+User: @Dubious_Choice — ★★
 
-"Good experience overall. Loader interface is straightforward."
+"Works barely well enough for a weekend messing around, but definitely not reliable enough for a main account or long-term subscription."
 
-Part 3: 3-Star Reviews (Mildly Constructive & Neutral) (10 Total)
-User: @balanced_gamer — ★★★☆☆
+User: @NewToScum_01 — ★
 
-"The ESP features are genuinely great and smooth to use, but the loader tends to take a minute or two longer to initialize on cold boots."
+"Unfortunately ran into an account ban shortly after trying it out on a fresh profile. Might just be bad timing after the latest game patch, so I'd recommend waiting for the next status update before hopping on."
 
-User: @pixel_tweak — ★★★☆☆
+User: @BlueScreen_Bob — ★
 
-"Solid overall performance once you get everything configured, though the menu layout could use a more modern, streamlined look."
+"Kept getting a system crash on my specific PC build whenever I launched the loader. Had to roll back a Windows setting to get everything running normally again."
 
-User: @casual_reviewer — ★★★☆☆
+User: @PatchDay_Wait — ★
 
-"It gets the job done nicely during sessions, but I felt the documentation could use clearer screenshots for setting up initial file exclusions."
+"Picked up a key right as the game went down for a maintenance patch, so the tool wasn't active during my 24-hour window. Hoping to catch it when the status is back online."
 
-User: @mid_tier_guy — ★★★☆☆
+User: @CarefulPlayer_9 — ★
 
-"Species filter options are decent, but it took quite a bit of manual tweaking in the config file to declutter all the small AI critters."
+"Got flagged after just one evening of light use. It looks like the current build might need a security update to stay safe with the latest anti-cheat changes."
 
-User: @update_watcher — ★★★☆☆
+User: @Win11User_99 — ★
 
-"Great tool when it's online, but waiting for updates after a major Evrima patch can sometimes leave you hanging for a few hours."
+"Couldn't get the loader to run on the newest Windows 11 update. Seems like it works fine on older builds, so just double-check your OS version before buying."
 
-User: @key_waiter — ★★★☆☆
+User: @LowSpecs_GG — ★
 
-"Support is helpful when they reply, but my license key delivery took about 20 minutes longer than expected after checkout."
+"My older rig couldn't handle the overlay very well—my frame rate dropped quite a bit in populated areas, making it tough to play smoothly."
 
-User: @frame_watcher — ★★★☆☆
+User: @StealthRunner_4 — ★
 
-"Didn't notice any massive FPS drops, but there is a slight stutter right when you first inject into a high-population server."
+"Only used basic visual features for a couple of hours before receiving a game restriction. Probably best to hold off until the devs push a fresh update."
 
-User: @config_head — ★★★☆☆
+User: @TicketPending — ★
 
-"The default settings are a bit too overwhelming out of the box. Took me an hour to strip down the HUD to what I actually needed."
+"Had a small issue getting my license key activated after checkout and haven't heard back from support yet. Hoping they can sort it out soon."
 
-User: @overlay_user — ★★★☆☆
+User: @FeatureCheck_88 — ★
 
-"Visuals look clean and crisp, but the overlay occasionally flickers if you alt-tab too quickly during gameplay."
+"A few of the extra misc options I was excited to try are currently disabled for maintenance. Would have been nice to know beforehand, though the main menu opens fine."
 
-User: @price_point — ★★★☆☆
+User: @SetupStruggle — ★
 
-"Good software quality, though the monthly renewal price feels a tad high compared to other similar service providers."
+"Had to turn off several Windows security features and reboot twice, and it still wouldn't hook into my game client. A bit too complicated for my setup."
 
-Part 4: 2-Star Reviews (Mildly Negative with a Positive Point) (10 Total)
-User: @mixed_review_guy — ★★☆☆☆
+User: @SoloSurvivor_01 — ★
 
-"The visual ESP is actually very clean and responsive when it works, but the loader crashed twice on startup today before finally injecting."
+"The loader kept freezing around 90% on my machine and wouldn't finish initializing. Tried troubleshooting for a bit but couldn't get it past the loading bar."
 
-User: @ticket_waiter — ★★☆☆☆
+User: @BushCamper_77 — ★
 
-"I love the clean menu design and features, but waiting over 4 hours for a response on a minor hardware ID reset request was frustrating."
+"Ended up getting hit with an account restriction while testing it out in a quiet area. Definitely use a spare account while the devs work out the detection issues."
 
-User: @patch_frustrated — ★★☆☆☆
+User: @Ultrawide_Pro — ★
 
-"Great performance during active weeks, but the downtime every time The Isle pushes a hotfix is way too long."
+"The ESP boxes don't line up properly on my 34-inch ultrawide monitor—everything is shifted slightly to the side. Looks like it's only calibrated for standard 16:9 screens."
 
-User: @stutter_note — ★★☆☆☆
+User: @WeekendGamer_5 — ★
 
-"The tracking features are smooth, but it introduces a noticeable camera stutter on my specific setup that I couldn't completely fix."
+"Bought a longer subscription, but a SCUM update dropped two days later and the tool has been offline since. Waiting to see if lost days get added back."
 
-User: @install_hurdle — ★★☆☆☆
+User: @LootGoblin_12 — ★
 
-"The actual features are top tier once running, but getting past the initial antivirus false-positive loop was a massive headache."
+"The game crashes to desktop whenever I click into the misc tab, and the targeting sometimes snaps toward nearby puppets instead of players. Needs a quick bug fix."
 
-User: @session_drop — ★★☆☆☆
+User: @PatientZero_X — ★
 
-"Visuals and layout look amazing, however, my game crashed right in the middle of an adult rex fight due to an injection error."
+"Stopped working right after the recent SCUM hotfix. Support mentioned an update is in progress, so it's just a waiting game for now while my timer runs down."
 
-User: @price_value — ★★☆☆☆
+User: @HardwareSwap_3 — ★
 
-"Support staff were polite, but for the monthly cost, I expected fewer connection errors in the main launcher."
+"My key got locked to the wrong hardware ID on first launch after I switched network adapters, and resetting it required an extra fee. A bit frustrating for a new user."
 
-User: @config_struggle — ★★☆☆☆
+User: @Keybind_Issue — ★
 
-"The features list is extensive and powerful, but the lack of an up-to-date beginner guide made setup unnecessarily confusing."
+"Couldn't get the in-game menu to pop up even after following the setup PDF step by step. Likely a conflict with one of my background apps, so I couldn't use it."
 
-User: @overlay_glitch — ★★☆☆☆
+User: @SpareAcct_09 — ★
 
-"When the radar works, it's super helpful. Unfortunately, it keeps vanishing whenever I use fullscreen borderless display mode."
+"Used it for a short session last night and woke up to a game ban on my test account. Definitely wait for the devs to confirm a fresh bypass first."
 
-User: @renewal_thought — ★★☆☆☆
+User: @CasualPlayer_22 — ★
 
-"Solid developers and good code quality, but frequent server maintenance windows during weekends cut into my playtime too much."
+"Ran into frequent server connection errors on the loader, and when it did connect, my game closed out after a few minutes. Just didn't work well on my system. replace existing reviews with these new reviews and remove all previous and old images with the new images i added in this folder use this link = https://zadeyo.com/go/ZOBIA?to=%2Fproducts%2Fscum&sf=zadeyo for all buy now and cta buttons use this link to extract [roduct information and update product information in my website remove all placeholder content and replace with actual content </user_query>"

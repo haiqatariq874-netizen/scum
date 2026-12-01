@@ -1,20 +1,20 @@
-# IsleHacks
+# SCUM Cheats
 
-> The Isle EVRIMA product catalog, setup guides, and support for islehack.org.
+> SCUM product catalog, setup guides, and support for scumhacks.com.
 
-The only indexable origin is https://islehack.org. Preview hosts (including *.pages.dev and *.workers.dev) and www redirects are not canonical.
+The only indexable origin is https://scumhacks.com. Preview hosts (including *.pages.dev and *.workers.dev) and www redirects are not canonical.
 
 ## Products
 
-- [Products hub](https://islehack.org/products/cheats/): four catalog listings, each with its own checkout
-- [The Isle Cheats](https://islehack.org/products/cheats/featured-package/): ESP suite for EVRIMA
-- [HWID Spoofer](https://islehack.org/products/cheats/hwid-spoofer/): separate PC utility
-- [UGC Tools](https://islehack.org/products/cheats/ugc/): appeals and account recovery workflows
-- [Cloud DMA](https://islehack.org/products/cheats/cloud-dma/): infrastructure add-on
+- [Products hub](https://scumhacks.com/products/cheats/): four catalog listings, each with its own checkout
+- [SCUM Cheats](https://scumhacks.com/products/cheats/featured-package/): ESP suite for SCUM
+- [HWID Spoofer](https://scumhacks.com/products/cheats/hwid-spoofer/): separate PC utility
+- [UGC Tools](https://scumhacks.com/products/cheats/ugc/): appeals and account recovery workflows
+- [Cloud DMA](https://scumhacks.com/products/cheats/cloud-dma/): infrastructure add-on
 
 ## Help
 
-- [FAQ](https://islehack.org/faq/)
-- [Blog guides](https://islehack.org/blog/)
-- [Support](https://islehack.org/support/)
-- [About](https://islehack.org/about/)
+- [FAQ](https://scumhacks.com/faq/)
+- [Blog guides](https://scumhacks.com/blog/)
+- [Support](https://scumhacks.com/support/)
+- [About](https://scumhacks.com/about/)

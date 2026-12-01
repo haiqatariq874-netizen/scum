@@ -1,7 +1,7 @@
 {
-  "name": "IsleHacks",
-  "short_name": "The Isle",
-  "description": "The Isle EVRIMA product listings, setup guides, and Windows requirements on islehack.org.",
+  "name": "SCUM Cheats",
+  "short_name": "SCUM",
+  "description": "SCUM product listings, setup guides, and Windows requirements on scumhacks.com.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "id": "/",

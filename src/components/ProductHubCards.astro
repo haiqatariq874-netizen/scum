@@ -23,7 +23,7 @@ const cards = productPages.map((product) => ({
   id={id}
   class="mt-10 space-y-6"
   aria-labelledby={showHeading ? `${id}-title` : undefined}
-  aria-label={showHeading ? undefined : 'The Isle product catalog'}
+  aria-label={showHeading ? undefined : 'SCUM product catalog'}
 >
   {
     showHeading && (
@@ -41,10 +41,33 @@ const cards = productPages.map((product) => ({
     )
   }
 
-  <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
-    {
-      cards.map((card) => (
-        <article class="relative flex min-w-0 overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-colors hover:border-primary/40">
+  <div class="relative" data-product-card-slider>
+    <div class="mb-3 flex justify-end gap-2" aria-label="Product card navigation">
+      <button
+        type="button"
+        class="inline-flex size-9 items-center justify-center rounded-lg border border-border bg-card text-lg leading-none text-foreground transition-colors hover:border-primary/50 hover:text-primary disabled:cursor-not-allowed disabled:opacity-40"
+        aria-label="Previous products"
+        data-product-card-previous
+      >
+        <span aria-hidden="true">‹</span>
+      </button>
+      <button
+        type="button"
+        class="inline-flex size-9 items-center justify-center rounded-lg border border-border bg-card text-lg leading-none text-foreground transition-colors hover:border-primary/50 hover:text-primary disabled:cursor-not-allowed disabled:opacity-40"
+        aria-label="Next products"
+        data-product-card-next
+      >
+        <span aria-hidden="true">›</span>
+      </button>
+    </div>
+
+    <div
+      class="flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      data-product-card-track
+    >
+      {
+        cards.map((card) => (
+          <article class="relative flex min-w-[85%] snap-start overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-colors hover:border-primary/40 sm:min-w-[calc((100%-1.25rem)/2)] xl:min-w-[calc((100%-3.75rem)/4)]">
           <div class="absolute inset-x-0 top-0 h-1 bg-primary/70" aria-hidden="true" />
           <div class="flex w-full flex-col p-5 pt-6">
             <div>
@@ -73,8 +96,43 @@ const cards = productPages.map((product) => ({
               </Button>
             </div>
           </div>
-        </article>
-      ))
-    }
+          </article>
+        ))
+      }
+    </div>
   </div>
 </section>
+
+<script>
+  function setupProductCardSliders(root: ParentNode = document) {
+    root.querySelectorAll<HTMLElement>('[data-product-card-slider]').forEach((slider) => {
+      if (slider.dataset.productCardSliderReady === 'true') return;
+
+      const track = slider.querySelector<HTMLElement>('[data-product-card-track]');
+      const previous = slider.querySelector<HTMLButtonElement>('[data-product-card-previous]');
+      const next = slider.querySelector<HTMLButtonElement>('[data-product-card-next]');
+      if (!track || !previous || !next) return;
+
+      slider.dataset.productCardSliderReady = 'true';
+
+      const syncControls = () => {
+        const maxScroll = track.scrollWidth - track.clientWidth;
+        previous.disabled = track.scrollLeft <= 1;
+        next.disabled = track.scrollLeft >= maxScroll - 1;
+      };
+
+      const move = (direction: 1 | -1) => {
+        track.scrollBy({ left: direction * track.clientWidth * 0.9, behavior: 'smooth' });
+      };
+
+      previous.addEventListener('click', () => move(-1));
+      next.addEventListener('click', () => move(1));
+      track.addEventListener('scroll', syncControls, { passive: true });
+      new ResizeObserver(syncControls).observe(track);
+      syncControls();
+    });
+  }
+
+  setupProductCardSliders();
+  document.addEventListener('astro:page-load', () => setupProductCardSliders());
+</script>

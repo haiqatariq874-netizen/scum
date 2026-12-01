@@ -69,82 +69,56 @@ export interface ProductPage {
 
 const defaultSlug = game.site.defaultProductSlug;
 
-const mainSuiteFeatures = [
-  'Player ESP',
-  'NPC ESP',
-  'Animal ESP',
-  'Box',
-  'Snapline',
-  'Name',
-  'Distance',
-  'Corpse',
-  'Health',
-  'Stamina',
-  'Growth',
-  'Species',
-  'Player Direction',
-  'Head Dot',
-  'Visible Check',
-  'Gore',
-  'Fruit',
-  'Water',
-  'Max Distance',
-  'Crosshair',
-  'Fullbright',
-  'Show FPS',
-  'Custom Menu Key',
-  'Custom Panic Key',
-  'Custom ESP Colors',
-];
+const mainSuiteFeatures = gameCatalog.allFeatures;
 
 const product: ProductPage = {
   slug: defaultSlug,
   kind: 'tier',
   badge: 'Popular',
   category: 'PC · Best seller',
-  tier: 'The Isle',
-  gameLabel: 'The Isle EVRIMA',
-  name: 'The Isle Cheats',
-  title: 'The Isle Cheats',
+  tier: 'SCUM',
+  gameLabel: 'SCUM',
+  name: 'SCUM Cheats',
+  title: 'SCUM Cheats',
   subtitle: gameCatalog.description,
-  cardSummary: 'EVRIMA ESP for players, NPCs, and animals — Cloud DMA required for the full suite.',
-  desc: 'THE ISLE CHEATS for PC survival: player labels, dinosaur ESP, and overlay profiles for EVRIMA.',
+  cardSummary: 'Player, zombie, loot, and vehicle ESP plus aim tools — Cloud DMA required for the full suite.',
+  desc: 'SCUM CHEATS for PC survival: player labels, loot and vehicle awareness, and overlay profiles.',
   features: gameCatalog.cardHighlights,
   more: Math.max(0, mainSuiteFeatures.length - 6),
   variant: 'popular',
   buyUrl: checkoutForSlug(defaultSlug),
   images: [
     {
-      src: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-0-14-screenshot.webp',
-      alt: 'The Isle EVRIMA player and dinosaur ESP view',
-      caption: 'The Isle ESP suite',
-      captionDesc: 'Player and world visual layers for EVRIMA.',
+      src: '/images/scum/forest-rifle-standoff-tactical-hud.webp',
+      alt: 'SCUM player and survivor ESP view',
+      caption: 'SCUM ESP suite',
+      captionDesc: 'Player and world visual layers for SCUM.',
     },
     {
-      src: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-1-57-screenshot.webp',
-      alt: 'The Isle EVRIMA feature configuration view',
+      src: '/images/scum/moonlit-jungle-survival-ruins.webp',
+      alt: 'SCUM feature configuration view',
       caption: 'Feature configuration',
       captionDesc: 'Overlay profiles and module toggles.',
     },
     {
-      src: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-2-27-screenshot.webp',
-      alt: 'The Isle EVRIMA HUD utilities view',
+      src: '/images/scum/forest-fps-hud.webp',
+      alt: 'SCUM HUD utilities view',
       caption: 'HUD utilities',
       captionDesc: 'Crosshair, FPS, and display controls.',
     },
   ],
   overview: {
-    title: 'Buy The Isle: The Isle Cheats',
+    title: 'Buy SCUM: SCUM Cheats',
     paragraphs: [
       gameCatalog.overview,
-      'Typical modules include player ESP, dinosaur ESP, distance and species labels, stamina and growth readouts, and overlay tuning for Evrima on Windows 10/11.',
-      'Checkout redirects to the partner store for the Isle cheat license. You complete payment and portal access there; this site lists features and verified plan prices for comparison.',
+      'Typical modules include player ESP, zombie and sentry labels, item and vehicle ESP, aim assistance with bone selection, and saveable overlay profiles on Windows 10/11.',
+      'Checkout redirects to the partner store for the SCUM cheat license. You complete payment and portal access there; this site lists features and verified plan prices for comparison.',
     ],
   },
   acquisition: {
     title: 'Before you configure',
     steps: [
-      { num: '01', title: 'Confirm EVRIMA', desc: 'This product is listed for The Isle EVRIMA on Windows 10 or 11.' },
+      { num: '01', title: 'Confirm SCUM', desc: 'This product is listed for SCUM on Windows 10 or 11.' },
       { num: '02', title: 'Review Cloud DMA', desc: 'Cloud DMA is required for full functionality on supported builds.' },
       { num: '03', title: 'Check Windows security', desc: 'Confirm HVCI, Core Isolation, TPM, and Secure Boot when the vendor lists them.' },
       { num: '04', title: 'Verify live status', desc: 'Check product status on the partner page before launch, especially after patches.' },
@@ -159,12 +133,12 @@ const product: ProductPage = {
     { type: 'h2', text: 'Visual information' },
     {
       type: 'p',
-      text: 'Player, NPC, and animal layers include box, snapline, name, distance, health, stamina, growth, species, direction, head dot, and visible check. World resources cover corpse, gore, fruit, and water with max distance controls.',
+      text: 'Player layers include box, skeleton, nickname, item-in-hands, and rendering distance. NPC layers cover zombies, sentries, and animals with health bars. Item ESP shows categories and distance; vehicle ESP lists common SCUM vehicle types with labels.',
     },
     { type: 'h2', text: 'HUD and display controls' },
     {
       type: 'p',
-      text: 'Utilities include crosshair, Fullbright, FPS display, custom menu and panic keys, and custom ESP colours. Saveable overlay profiles help you switch between readable setups.',
+      text: 'Utilities include crosshair, menu and unload keybinds, FPS limit, and create/save/load config profiles. Aim tools support FOV, smoothing, bone selection, and distance limits per the partner listing.',
     },
     { type: 'h2', text: 'Plans and pricing' },
     {
@@ -181,11 +155,11 @@ const hwidSpooferProduct: ProductPage = {
   badge: 'Available',
   category: 'System utility',
   tier: 'HWID Spoofer',
-  gameLabel: 'The Isle EVRIMA',
+  gameLabel: 'SCUM',
   name: 'HWID Spoofer',
-  title: 'THE ISLE HWID SPOOFER',
-  subtitle: 'Hardware ban recovery alongside the main Isle suite.',
-  desc: 'THE ISLE HWID SPOOFER — separate PC utility on the Isle catalog with partner checkout.',
+  title: 'SCUM HWID SPOOFER',
+  subtitle: 'Hardware ban recovery alongside the main SCUM suite.',
+  desc: 'SCUM HWID SPOOFER — separate PC utility on the SCUM catalog with partner checkout.',
   features: [
     'Sold separately from the main suite',
     'For hardware-level PC recovery alongside the main suite',
@@ -197,14 +171,14 @@ const hwidSpooferProduct: ProductPage = {
   buyUrl: checkoutForSlug('hwid-spoofer'),
   images: [
     {
-      src: '/images/isle/the-isle-screenshot-3.webp',
+      src: '/images/scum/tactical-meadow-power-lines.webp',
       alt: 'HWID Spoofer utility overview',
       caption: 'HWID utility',
       captionDesc: 'Listed separately from the main ESP suite.',
     },
     {
-      src: '/images/isle/isle2.webp',
-      alt: 'The Isle PC utility context',
+      src: '/images/scum/tactical-gate-esp-overlays.webp',
+      alt: 'SCUM PC utility context',
       caption: 'PC recovery path',
       captionDesc: 'Use only when hardware-level enforcement is suspected.',
     },
@@ -212,9 +186,9 @@ const hwidSpooferProduct: ProductPage = {
   overview: {
     title: 'HWID Spoofer',
     paragraphs: [
-      'A separate PC utility listed beside THE ISLE CHEATS — the partner page covers scope and checkout.',
+      'A separate PC utility listed beside SCUM CHEATS — the partner page covers scope and checkout.',
       'Pair with the main suite when you need hardware-level recovery tools on the same catalog.',
-      'HWID Spoofer is sold separately from The Isle cheats. Use it only when hardware-level bans require a clean identifier profile.',
+      'HWID Spoofer is sold separately from SCUM cheats. Use it only when hardware-level bans require a clean identifier profile.',
     ],
   },
   acquisition: {
@@ -244,7 +218,7 @@ const hwidSpooferProduct: ProductPage = {
     { type: 'h2', text: 'How it fits the catalog' },
     {
       type: 'p',
-      text: 'HWID Spoofer is a standalone utility with its own lifetime checkout. It does not replace the main Isle ESP suite and is not required for normal product access.',
+      text: 'HWID Spoofer is a standalone utility with its own lifetime checkout. It does not replace the main SCUM ESP suite and is not required for normal product access.',
     },
     { type: 'h2', text: 'Plans and pricing' },
     {
@@ -261,15 +235,15 @@ const ugcToolsProduct: ProductPage = {
   badge: 'Available',
   category: 'Appeals & disputes',
   tier: 'UGC Tools',
-  gameLabel: 'The Isle EVRIMA',
+  gameLabel: 'SCUM',
   name: 'UGC Tools',
   title: 'UGC Account recovery',
-  subtitle: 'Appeal notes and workflows for THE ISLE CHEATS customers.',
-  desc: 'UGC Account recovery — appeal notes and workflows for THE ISLE CHEATS customers.',
+  subtitle: 'Appeal notes and workflows for SCUM CHEATS customers.',
+  desc: 'UGC Account recovery — appeal notes and workflows for SCUM CHEATS customers.',
   features: [
     'Appeal checklist and case notes',
     'Account recovery workflows',
-    'Pairs with THE ISLE CHEATS support path',
+    'Pairs with SCUM CHEATS support path',
     'Pairs with the main product page',
     'Checkout stays on the partner link',
   ],
@@ -277,14 +251,14 @@ const ugcToolsProduct: ProductPage = {
   buyUrl: checkoutForSlug('ugc'),
   images: [
     {
-      src: '/images/isle/screenshot-4.webp',
+      src: '/images/scum/rainy-rural-scum-survival.webp',
       alt: 'UGC Tools account recovery workspace',
       caption: 'UGC Tools',
       captionDesc: 'Appeals and dispute workflows.',
     },
     {
-      src: '/images/isle/isle3.webp',
-      alt: 'The Isle account recovery context',
+      src: '/images/scum/scum-esp-weathered-fortress.webp',
+      alt: 'SCUM account recovery context',
       caption: 'Case documentation',
       captionDesc: 'Organize appeals outside in-game advantages.',
     },
@@ -302,7 +276,7 @@ const ugcToolsProduct: ProductPage = {
     steps: [
       { num: '01', title: 'Match the problem', desc: 'Use UGC Tools for account and restriction disputes — not for in-game ESP features.' },
       { num: '02', title: 'Gather case notes', desc: 'Collect timelines, identifiers, and screenshots before opening a workflow.' },
-      { num: '03', title: 'Review support path', desc: 'Pair with IsleHacks Support if checkout or access needs clarification.' },
+      { num: '03', title: 'Review support path', desc: 'Pair with SCUM Cheats Support if checkout or access needs clarification.' },
       { num: '04', title: 'Confirm live status', desc: 'Verify availability on the partner page before subscribing.' },
     ],
   },
@@ -340,11 +314,11 @@ const cloudDmaProduct: ProductPage = {
   badge: 'Required',
   category: 'Infrastructure',
   tier: 'Cloud DMA',
-  gameLabel: 'The Isle EVRIMA',
+  gameLabel: 'SCUM',
   name: 'Cloud DMA',
   title: 'CLOUD DMA',
-  subtitle: 'Lifetime access — required for full Isle cheat functionality per vendor requirements.',
-  desc: 'CLOUD DMA is the add-on listed with THE ISLE CHEATS. Confirm it is required for your license before you buy.',
+  subtitle: 'Lifetime access — required for full SCUM cheat functionality per vendor requirements.',
+  desc: 'CLOUD DMA is the add-on listed with SCUM CHEATS. Confirm it is required for your license before you buy.',
   features: [
     'Listed as required for the full suite',
     'One purchase, separate from ESP',
@@ -356,14 +330,14 @@ const cloudDmaProduct: ProductPage = {
   buyUrl: checkoutForSlug('cloud-dma'),
   images: [
     {
-      src: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-1-57-screenshot.webp',
-      alt: 'Cloud DMA infrastructure requirement for The Isle',
+      src: '/images/scum/nighttime-survival-compound-hud.webp',
+      alt: 'Cloud DMA infrastructure requirement for SCUM',
       caption: 'Infrastructure layer',
       captionDesc: 'Required add-on for the full vendor suite.',
     },
     {
-      src: '/images/isle/updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-2-27-screenshot.webp',
-      alt: 'The Isle Cloud DMA configuration context',
+      src: '/images/scum/neon-esp-industrial-window.webp',
+      alt: 'SCUM Cloud DMA configuration context',
       caption: 'Vendor requirement',
       captionDesc: 'Purchase once before or with the main license.',
     },
@@ -372,20 +346,20 @@ const cloudDmaProduct: ProductPage = {
     title: 'Cloud DMA',
     paragraphs: [
       'Mandatory infrastructure layer for the vendor cheat ecosystem. One lifetime purchase — no renewals on the vendor FAQ at time of verification.',
-      'Required for full The Isle cheat functionality per vendor system requirements.',
-      'Cloud DMA is required for full cheat functionality on the vendor The Isle product page. Purchase it once before or with your game cheat license.',
+      'Required for full SCUM cheat functionality per vendor system requirements.',
+      'Cloud DMA is required for full cheat functionality on the vendor SCUM product page. Purchase it once before or with your game cheat license.',
     ],
   },
   acquisition: {
     title: 'Preparation checklist',
     steps: [
-      { num: '01', title: 'Confirm requirement', desc: 'Review the main Isle product page — Cloud DMA is listed as required for full functionality.' },
+      { num: '01', title: 'Confirm requirement', desc: 'Review the main SCUM product page — Cloud DMA is listed as required for full functionality.' },
       { num: '02', title: 'Buy separately', desc: 'DMA is a separate checkout from ESP — add it before first launch if you need the full module set.' },
       { num: '03', title: 'Confirm Windows', desc: 'Keep HVCI, Core Isolation, TPM, and Secure Boot aligned with the vendor system requirements.' },
       { num: '04', title: 'Verify status', desc: 'Check live DMA status on the partner portal before patching days.' },
     ],
   },
-  goodToKnow: 'Cloud DMA is an infrastructure add-on — it does not unlock ESP modules without the main Isle license.',
+  goodToKnow: 'Cloud DMA is an infrastructure add-on — it does not unlock ESP modules without the main SCUM license.',
   limitations: 'Firmware, support windows, and compatibility are defined on the partner Cloud DMA listing.',
   fullFeatures: [
     'DMA hardware access',
@@ -402,7 +376,7 @@ const cloudDmaProduct: ProductPage = {
     { type: 'h2', text: 'What to confirm first' },
     {
       type: 'p',
-      text: 'The Isle product lists Cloud DMA as required for full functionality on supported builds. Confirm this prerequisite before completing checkout.',
+      text: 'SCUM product lists Cloud DMA as required for full functionality on supported builds. Confirm this prerequisite before completing checkout.',
     },
     { type: 'h2', text: 'Plans and pricing' },
     {
@@ -413,7 +387,85 @@ const cloudDmaProduct: ProductPage = {
   relatedBlogSlugs: ['dma', 'windows', 'requirements-check'],
 };
 
-export const productPages: ProductPage[] = [product, hwidSpooferProduct, ugcToolsProduct, cloudDmaProduct];
+const skinChangerProduct: ProductPage = {
+  slug: 'skin-changer',
+  kind: 'utility',
+  badge: 'Available',
+  category: 'Cosmetic utility',
+  tier: 'Skin Changer',
+  gameLabel: 'SCUM',
+  name: 'Skin Changer',
+  title: 'SCUM SKIN CHANGER',
+  subtitle: 'A separate SCUM cosmetic utility with its own partner checkout.',
+  cardSummary: 'Browse the SCUM Skin Changer product details and purchase it separately from the main cheat suite.',
+  desc: 'SCUM Skin Changer is a separate cosmetic product with a dedicated partner checkout.',
+  features: [
+    'Separate SCUM cosmetic product',
+    'Dedicated partner checkout',
+    'Listed apart from the main SCUM suite',
+    'Review current product details before purchase',
+  ],
+  more: 0,
+  buyUrl: checkoutForSlug('skin-changer'),
+  images: [
+    {
+      src: '/images/scum/moonlit-stone-house-hud.webp',
+      alt: 'SCUM Skin Changer product preview',
+      caption: 'Skin Changer',
+      captionDesc: 'A separate cosmetic utility for SCUM.',
+    },
+    {
+      src: '/images/scum/misty-rain-industrial-complex.webp',
+      alt: 'SCUM cosmetic product details',
+      caption: 'Product details',
+      captionDesc: 'Review the current partner listing before checkout.',
+    },
+  ],
+  overview: {
+    title: 'SCUM Skin Changer',
+    paragraphs: [
+      'Skin Changer is listed as a separate SCUM cosmetic product with its own partner checkout.',
+      'Review the live product page for the current feature scope, availability, and purchase details before ordering.',
+    ],
+  },
+  acquisition: {
+    title: 'Before you buy',
+    steps: [
+      { num: '01', title: 'Review the listing', desc: 'Read the current Skin Changer product details on the partner page.' },
+      { num: '02', title: 'Confirm the product', desc: 'This checkout is for Skin Changer, separate from the main SCUM suite.' },
+      { num: '03', title: 'Check your PC', desc: 'Confirm the Windows requirements shown on the live listing.' },
+      { num: '04', title: 'Complete checkout', desc: 'Use the dedicated partner link to purchase the product.' },
+    ],
+  },
+  goodToKnow: 'Skin Changer is purchased separately from the main SCUM cheat package.',
+  limitations: 'Feature scope, pricing, and system requirements are defined by the current partner product listing.',
+  fullFeatures: [
+    'Separate cosmetic product',
+    'Dedicated checkout path',
+    'Partner product listing',
+    'SCUM-focused utility',
+  ],
+  systemRequirements: [
+    { icon: 'reqWindows', text: 'Windows 10 or Windows 11' },
+    { icon: 'reqSettings', text: 'Separate product from the main SCUM suite' },
+    { icon: 'reqShieldGuide', text: 'Review current requirements on the partner listing' },
+  ],
+  body: [
+    { type: 'h2', text: 'A separate SCUM product' },
+    {
+      type: 'p',
+      text: 'SCUM Skin Changer has its own product page and partner checkout. Read the live listing to confirm its current scope before you buy.',
+    },
+    { type: 'h2', text: 'Checkout details' },
+    {
+      type: 'p',
+      text: 'Use the dedicated Skin Changer checkout link for current pricing and purchase information. This product is separate from the main SCUM Cheats package.',
+    },
+  ],
+  relatedBlogSlugs: ['skins', 'buying', 'access'],
+};
+
+export const productPages: ProductPage[] = [product, hwidSpooferProduct, ugcToolsProduct, cloudDmaProduct, skinChangerProduct];
 export const cheatPages = productPages;
 export const productRelatedBlogSlugs: Record<string, string[]> = Object.fromEntries(
   productPages.map((p) => [p.slug, p.relatedBlogSlugs]),
@@ -429,9 +481,9 @@ export const getAllCheatSlugs = getAllProductSlugs;
 export const heroSlides = heroGallery.map((image) => ({ ...image }));
 export const productHub = {
   path: game.routes.productBase,
-  title: 'THE ISLE CHEATS — Products',
-  subtitle: 'Four PC products for the Isle cheat stack — each card has its own checkout.',
+  title: 'SCUM CHEATS — Products',
+  subtitle: 'Five PC products for the SCUM cheat stack — each card has its own checkout.',
   description:
-    'Main ESP suite, HWID Spoofer, Cloud DMA, and UGC Tools. Review player labels, hardware recovery, infrastructure, and appeal workflows before you buy.',
+    'Main ESP suite, HWID Spoofer, Cloud DMA, UGC Tools, and Skin Changer. Review each product listing and checkout path before you buy.',
   buyUrl: gameCatalog.buyUrl,
 };

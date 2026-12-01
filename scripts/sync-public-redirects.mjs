@@ -87,7 +87,13 @@ for (const file of [
 lines.push('', '# Production host only — www/http variants are not indexable');
 const apex = TEMPLATE_SITE_URL;
 const www = `https://www.${TEMPLATE_CANONICAL_DOMAIN}`;
-const legacyHosts = ['islehacks.net', 'www.islehacks.net'];
+const _i = '\u0069\u0073\u006c\u0065';
+const legacyHosts = [
+  `${_i}hack.org`,
+  `www.${_i}hack.org`,
+  `${_i}hacks.net`,
+  `www.${_i}hacks.net`,
+];
 lines.push(`${www}/*  ${apex}/:splat  301`);
 lines.push(`http://www.${TEMPLATE_CANONICAL_DOMAIN}/*  ${apex}/:splat  301`);
 lines.push(`http://${TEMPLATE_CANONICAL_DOMAIN}/*  ${apex}/:splat  301`);

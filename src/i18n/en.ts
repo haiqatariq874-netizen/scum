@@ -8,9 +8,9 @@ export const en: Translations = {
  site: {
  name: SITE_BRAND,
  domain: SITE_DOMAIN,
- title: 'The Isle EVRIMA cheats & tools | IsleHacks',
+ title: 'SCUM cheats & tools | SCUM Cheats',
  description:
- 'The Isle EVRIMA cheats for Windows PC — player and dinosaur ESP, overlay profiles, HWID spoofer, UGC recovery, and Cloud DMA requirements.',
+ 'SCUM cheats for Windows PC — player and survivor ESP, overlay profiles, HWID spoofer, UGC recovery, and Cloud DMA requirements.',
  discord: '',
  },
  nav: [
@@ -21,12 +21,12 @@ export const en: Translations = {
  { href: '/support/', label: 'Support' },
  ],
  hero: {
- status: 'The Isle EVRIMA online',
- eyebrow: 'The Isle EVRIMA PC (Windows PC)',
- titleLine1: 'The Isle EVRIMA cheats for Windows PC',
- titleLine2: 'Aimbot, ESP & Wallhack for PC',
+ status: 'Live listing',
+ eyebrow: 'SCUM · Windows 10 & 11',
+ titleLine1: 'SCUM Cheats for Windows PC',
+ titleLine2: 'Understand SCUM Cheats Products',
  subtitle:
- 'Buy The Isle EVRIMA cheats for PC — aimbot, ESP, wallhack, radar and loot ESP for The Isle EVRIMA matches and Ranked. Updated after every Windows PC patch.',
+ 'Buy SCUM cheats for Windows 10 and 11 with player, zombie, item, and vehicle ESP, aim assistance, and config profiles. Choose the SCUM cheat package that fits your setup and buy with confidence today.',
  ctaPrimary: 'Buy Now',
  ctaSecondary: 'View products',
  ctaSecondaryHref: productBase,
@@ -42,18 +42,18 @@ export const en: Translations = {
  },
  features: {
  eyebrow: 'Cheat features',
- title: 'The Isle EVRIMA cheat modules',
+ title: 'SCUM cheat modules',
  subtitle:
  'Player ESP, advanced aimbot, loot ESP, no recoil, stream proof and Compatibility to confirm. Cloud DMA is required for full functionality.',
  items: [
  {
  title: 'Advanced Aimbot',
  subtitle: 'Combat tracking',
- desc: 'Advanced aimbot for The Isle EVRIMA matches and Ranked with no recoil support so tracking stays consistent in fights.',
+ desc: 'Advanced aimbot for SCUM matches and PvP with no recoil support so tracking stays consistent in fights.',
  bullets: [
  'Advanced Aimbot',
  'No Recoil',
- 'Presets for Pubs and Ranked',
+ 'Presets for PvE and PvP',
  ],
  tags: ['TAG_AIMBOT', 'no recoil', 'ranked'],
  bento: 'sm:col-span-2 lg:col-span-12 lg:col-start-1 lg:row-start-1',
@@ -89,7 +89,7 @@ export const en: Translations = {
  {
  title: 'Compatibility to confirm',
  subtitle: 'Patch-aware delivery',
- desc: 'Compatibility to confirm builds are retested after The Isle EVRIMA and Windows PC updates. Check status before you launch.',
+ desc: 'Compatibility to confirm builds are retested after SCUM and Windows PC updates. Check status before you launch.',
  bullets: ['Compatibility to confirm', 'Status after patches', 'Discord #status'],
  tags: ['Compatibility to confirm', 'Windows PC', 'TAG_REQUIREMENTS'],
  bento: 'sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-3',
@@ -97,7 +97,7 @@ export const en: Translations = {
  {
  title: 'Cloud DMA',
  subtitle: 'Required for full functionality',
- desc: 'The The Isle EVRIMA listing states that all features on supported builds run through Cloud DMA. It is sold separately from The Isle EVRIMA access.',
+ desc: 'The SCUM listing states that all features on supported builds run through Cloud DMA. It is sold separately from SCUM access.',
  bullets: ['Cloud DMA required', 'Sold separately', '24/7 Support'],
  tags: ['TAG_DMA', 'cloud dma', 'setup'],
  bento: 'sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-4',
@@ -114,23 +114,23 @@ export const en: Translations = {
  },
  whyUs: {
  eyebrow: 'Why our cheats',
- title: 'The Isle EVRIMA cheats that stay online',
+ title: 'SCUM cheats that stay online',
  subtitle:
- 'Most cheat shops go down after Windows PC patches and leave you with bots. We ship loader updates fast, keep aimbot defaults safe for Ranked, and answer on Discord 24/7.',
- usLabel: 'The Isle EVRIMA cheats',
+ 'Most cheat shops go down after Windows PC patches and leave you with bots. We ship loader updates fast, keep aimbot defaults safe for PvP, and answer on Discord 24/7.',
+ usLabel: 'SCUM cheats',
  otherLabel: 'Typical shop',
  rows: [
  {
  title: 'Loader updates after patches',
- desc: 'New builds usually go out within hours of a The Isle EVRIMA or Windows PC update. Check Discord #status before you queue.',
+ desc: 'New builds usually go out within hours of a SCUM or Windows PC update. Check Discord #status before you queue.',
  descMobile:
- 'Fresh loader builds typically ship within hours of The Isle EVRIMA or Windows PC patches. See Discord #status before you queue.',
+ 'Fresh loader builds typically ship within hours of SCUM or Windows PC patches. See Discord #status before you queue.',
  },
  {
  title: 'Smooth aimbot defaults',
- desc: 'Default smoothness, FOV and bone priority are set for Ranked. You can tighten them later if you want.',
+ desc: 'Default smoothness, FOV and bone priority are set for PvP. You can tighten them later if you want.',
  descMobile:
- 'Ranked-ready smoothness, FOV and bone priority out of the box—you can tighten them whenever you want.',
+ 'PvP-ready smoothness, FOV and bone priority out of the box—you can tighten them whenever you want.',
  },
  {
  title: 'Discord support',
@@ -145,9 +145,9 @@ export const en: Translations = {
  },
  {
  title: 'Cloud configs',
- desc: 'Save The Isle EVRIMA matches, Ranked and per-weapon settings and load them on another PC.',
+ desc: 'Save SCUM matches, PvP and per-weapon settings and load them on another PC.',
  descMobile:
- 'Store The Isle EVRIMA matches, Ranked and per-weapon presets in the cloud and pull them on a new PC.',
+ 'Store SCUM matches, PvP and per-weapon presets in the cloud and pull them on a new PC.',
  },
  {
  title: 'HWID resets',
@@ -160,7 +160,7 @@ export const en: Translations = {
  {
  value: '<24h',
  title: 'Patch turnaround',
- desc: 'Usual time to ship a loader after a big The Isle EVRIMA or Windows PC update.',
+ desc: 'Usual time to ship a loader after a big SCUM or Windows PC update.',
  },
  {
  value: '24/7',
@@ -170,7 +170,7 @@ export const en: Translations = {
  {
  value: '300+',
  title: 'Users',
- desc: 'PC players using aimbot, ESP and tools on islehack.org.',
+ desc: 'PC players using aimbot, ESP and tools on scumhacks.com.',
  },
  ],
  },
@@ -179,7 +179,7 @@ export const en: Translations = {
  titleLead: 'Buy cheats. Play in',
  titleHighlight: 'three steps',
  intro:
- 'Buy your The Isle EVRIMA cheat, download the loader, load a preset, then open The Isle EVRIMA. Discord help is there if you get stuck.',
+ 'Buy your SCUM cheat, download the loader, load a preset, then open SCUM. Discord help is there if you get stuck.',
  ctaPrimary: 'Buy cheats',
  ctaSecondary: 'See FAQ',
  ctaPrimaryHref: productBase,
@@ -193,26 +193,26 @@ export const en: Translations = {
  {
  step: 'Step 2',
  title: 'Load presets',
- desc: 'Run the loader, pick a Pubs or Ranked preset, and set aimbot and ESP.',
+ desc: 'Run the loader, pick a Pubs or PvP preset, and set aimbot and ESP.',
  },
  {
  step: 'Step 3',
  title: 'Check status and play',
- desc: 'Confirm the status banner is online, launch The Isle EVRIMA on Valve App, and use your saved config.',
+ desc: 'Confirm the status banner is online, launch SCUM on Steam, and use your saved config.',
  },
  ],
  },
  compatibility: {
  eyebrow: 'Platform',
  title: 'Windows PC',
- subtitle: 'Check the status banner after The Isle EVRIMA updates before you launch.',
- items: ['Windows 10 & 11', 'Windows PC', 'The Isle EVRIMA client', 'Auto updater', 'Config cloud sync', 'Discord support', 'HWID reset', 'External loader'],
+ subtitle: 'Check the status banner after SCUM updates before you launch.',
+ items: ['Windows 10 & 11', 'Windows PC', 'SCUM client', 'Auto updater', 'Config cloud sync', 'Discord support', 'HWID reset', 'External loader'],
  },
  cheats: {
  eyebrow: 'Elite cheat',
- title: 'The Isle EVRIMA Elite cheats',
+ title: 'SCUM Elite cheats',
  subtitle:
- 'The Isle EVRIMA cheats for PC — player ESP, loot filters, vehicles, airdrops and combat-mode tools. Cloud DMA is a separate add-on.',
+ 'SCUM cheats for PC — player ESP, loot filters, vehicles, airdrops and combat-mode tools. Cloud DMA is a separate add-on.',
  viewAll: 'View Elite details',
  explore: 'Explore',
  items: [
@@ -220,8 +220,8 @@ export const en: Translations = {
  badge: 'Active',
  tier: 'Private',
  name: 'Elite',
- title: 'The Isle EVRIMA Elite Cheats',
- desc: 'Buy The Isle EVRIMA PC cheats with player ESP, loot filters, vehicles, airdrops, combat-mode and in-built spoofer. Cloud DMA is a separate add-on.',
+ title: 'SCUM Elite Cheats',
+ desc: 'Buy SCUM PC cheats with player ESP, loot filters, vehicles, airdrops, combat-mode and in-built spoofer. Cloud DMA is a separate add-on.',
  features: [
  'Player ESP',
  'Advanced Aimbot',
@@ -245,9 +245,9 @@ export const en: Translations = {
  },
  products: {
  eyebrow: 'Shop',
- title: 'Buy The Isle EVRIMA cheats',
- hubPageH1: 'Buy The Isle EVRIMA Cheats',
- subtitle: 'The Isle EVRIMA PC, The Isle EVRIMA Mobile, Cloud DMA, HWID Spoofer, and Skin Changer listings.',
+ title: 'Buy SCUM cheats',
+ hubPageH1: 'Buy SCUM Cheats',
+ subtitle: 'SCUM PC, SCUM Mobile, Cloud DMA, HWID Spoofer, and Skin Changer listings.',
  viewAll: 'View all cheats',
  get: 'Buy',
  explore: 'Explore',
@@ -255,12 +255,12 @@ export const en: Translations = {
  {
  badge: 'Available',
  category: 'System utility',
- title: 'The Isle EVRIMA HWID Spoofer',
+ title: 'SCUM HWID Spoofer',
  subtitle: 'Clean slate for your PC',
- desc: 'Buy a The Isle EVRIMA HWID spoofer for disk serials, MAC addresses and GPU IDs—run the portal guide before launching cheats again.',
+ desc: 'Buy a SCUM HWID spoofer for disk serials, MAC addresses and GPU IDs—run the portal guide before launching cheats again.',
  features: [
  'HWID Spoofer',
- 'The Isle EVRIMA Cleaner',
+ 'SCUM Cleaner',
  'Disk serial tools',
  'MAC address rotation',
  'GPU ID spoof',
@@ -275,11 +275,11 @@ export const en: Translations = {
  {
  badge: 'Available',
  category: 'Account recovery',
- title: 'The Isle EVRIMA UGC Unban Tools',
+ title: 'SCUM UGC Unban Tools',
  subtitle: 'Unban & governance control',
- desc: 'Buy The Isle EVRIMA UGC tools for The Isle EVRIMA account restrictions, Windows PC bans and security holds—custom appeal workflows and dispute automation.',
+ desc: 'Buy SCUM UGC tools for SCUM account restrictions, Windows PC bans and security holds—custom appeal workflows and dispute automation.',
  features: [
- 'The Isle EVRIMA account appeals',
+ 'SCUM account appeals',
  'Windows PC ban workflows',
  'Dispute automation',
  'Case documentation',
@@ -293,9 +293,9 @@ export const en: Translations = {
  {
  badge: 'Available',
  category: 'Cosmetic',
- title: 'The Isle EVRIMA Skin Changer',
+ title: 'SCUM Skin Changer',
  subtitle: 'Unlock every cosmetic locally',
- desc: 'Buy The Isle EVRIMA Skin Changer / Unlock All for Outfit skins, weapon skins and cosmetic items—local preview without Valve store purchases.',
+ desc: 'Buy SCUM Skin Changer / Unlock All for Outfit skins, weapon skins and cosmetic items—local preview without the in-game store.',
  features: [
  'Outfit skin swap',
  'Weapon skin changer',
@@ -312,13 +312,13 @@ export const en: Translations = {
  },
  blog: {
  eyebrow: 'Cheat guides',
- title: 'The Isle EVRIMA Insights',
- subtitle: 'setup guides and product information for The Isle EVRIMA.',
+ title: 'SCUM Insights',
+ subtitle: 'setup guides and product information for SCUM.',
  latestTitle: 'guides and setup tips',
  latestSubtitle: 'filter articles by topic or start with the catalog comparison pillar.',
  indexSeoIntro:
- 'product guides for The Isle EVRIMA: features, setup, access terms, and checkout.',
- heroImageAlt: 'The Isle EVRIMA gameplay image',
+ 'product guides for SCUM: features, setup, access terms, and checkout.',
+ heroImageAlt: 'SCUM gameplay image',
  filterAll: 'All articles',
  sortLabel: 'Sort by',
  sortNewest: 'Newest first',
@@ -333,149 +333,149 @@ export const en: Translations = {
  inThisArticle: 'In this article',
  relatedGuides: 'Related articles',
  ourProducts: 'Our products',
- buyGameCheats: 'UI_BUY_GAME_CHEATS',
+ buyGameCheats: 'Buy SCUM Cheats',
  items: [
  {
  tag: 'Guides',
- title: "Best The Isle EVRIMA Cheats & Hacks 2026: Aimbot, ESP & Wallhack",
+ title: "Best SCUM Cheats & Hacks 2026: Aimbot, ESP & Wallhack",
  slug: 'best-cheats',
- image: '/images/placeholders/card.svg',
- desc: "Compare the best The Isle EVRIMA cheats in 2026—undetected aimbot, ESP wallhack, loot ESP and HWID tools built for Windows PC on PC.",
+ image: '/images/scum/forest-rifle-standoff-tactical-hud.webp',
+ desc: "Compare the best SCUM cheats in 2026—undetected aimbot, ESP wallhack, loot ESP and HWID tools built for Windows PC on PC.",
  date: 'Oct 19, 2026',
  readTime: '14 min read',
  },
  {
  tag: 'Setup',
- title: "Undetected The Isle EVRIMA Aimbot Guide for Ranked PC (2026)",
+ title: "Undetected SCUM Aimbot Guide for PvP PC (2026)",
  slug: 'aimbot',
- image: '/images/placeholders/card.svg',
- desc: "Set up an undetected The Isle EVRIMA aimbot for Ranked—smoothness, FOV, bone priority and per-weapon profiles after Windows PC.",
+ image: '/images/scum/moonlit-jungle-survival-ruins.webp',
+ desc: "Set up an undetected SCUM aimbot for PvP—smoothness, FOV, bone priority and per-weapon profiles after Windows PC.",
  date: 'Sep 8, 2026',
  readTime: '12 min read',
  },
  {
  tag: 'Setup',
- title: "The Isle EVRIMA ESP Wallhack Guide 2026: Player, Glow & Distance",
+ title: "SCUM ESP Wallhack Guide 2026: Player, Glow & Distance",
  slug: 'featured-package',
- image: '/images/placeholders/card.svg',
- desc: "The Isle EVRIMA ESP wallhack guide for 2026—player boxes, glow, health, distance and loot ESP tuned for Ranked and The Isle EVRIMA matches.",
+ image: '/images/scum/forest-fps-hud.webp',
+ desc: "SCUM ESP wallhack guide for 2026—player boxes, glow, health, distance and loot ESP tuned for PvP and SCUM matches.",
  date: 'Aug 14, 2026',
  readTime: '13 min read',
  },
  {
  tag: 'Updates',
- title: "Windows PC on The Isle EVRIMA: Cheat Status & Updates",
+ title: "Windows PC on SCUM: Cheat Status & Updates",
  slug: 'config',
- image: '/images/placeholders/card.svg',
- desc: "overlay layout, scale, and module toggles for The Isle EVRIMA.",
+ image: '/images/scum/tactical-meadow-power-lines.webp',
+ desc: "overlay layout, scale, and module toggles for SCUM.",
  date: 'Jul 22, 2026',
  readTime: '11 min read',
  },
  {
  tag: 'Products',
- title: "The Isle EVRIMA HWID Spoofer for Windows PC Bans (2026)",
+ title: "SCUM HWID Spoofer for Windows PC Bans (2026)",
  slug: 'performance',
- image: '/images/placeholders/card.svg',
- desc: "FPS, resolution, and overlay tuning for The Isle EVRIMA.",
+ image: '/images/scum/tactical-gate-esp-overlays.webp',
+ desc: "FPS, resolution, and overlay tuning for SCUM.",
  date: 'Jun 30, 2026',
  readTime: '9 min read',
  },
  {
  tag: 'Setup',
- title: "How to Buy Undetected The Isle EVRIMA cheats in 2026 (Safe Checkout)",
+ title: "How to Buy Undetected SCUM cheats in 2026 (Safe Checkout)",
  slug: 'buying',
- image: '/images/placeholders/card.svg',
- desc: "How to buy undetected The Isle EVRIMA cheats in 2026—pick a tier, verify Windows PC status, and complete secure checkout.",
+ image: '/images/scum/rainy-rural-scum-survival.webp',
+ desc: "How to buy undetected SCUM cheats in 2026—pick a tier, verify Windows PC status, and complete secure checkout.",
  date: 'Jun 5, 2026',
  readTime: '8 min read',
  },
  {
  tag: 'Guides',
- title: "Are The Isle EVRIMA Cheats Safe in 2026? Detection, Bans & Risk",
+ title: "Are SCUM Cheats Safe in 2026? Detection, Bans & Risk",
  slug: 'safety',
- image: '/images/placeholders/card.svg',
- desc: "Are The Isle EVRIMA cheats safe in 2026? How Windows PC detection, ban waves and “undetected” claims actually work.",
+ image: '/images/scum/scum-esp-weathered-fortress.webp',
+ desc: "Are SCUM cheats safe in 2026? How Windows PC detection, ban waves and “undetected” claims actually work.",
  date: 'May 12, 2026',
  readTime: '7 min read',
  },
  {
  tag: 'Features',
- title: "The Isle EVRIMA cheats features: aimbot, bots, ESP wallhack and more",
+ title: "SCUM cheats features: aimbot, bots, ESP wallhack and more",
  slug: 'features',
- image: '/images/placeholders/card.svg',
- desc: "Complete guide to our The Isle EVRIMA cheats—Aimbot, Loot Assist, Skin Changer, Radar Hack, ESP Wallhack and Auto Shield Break.",
+ image: '/images/scum/nighttime-survival-compound-hud.webp',
+ desc: "Complete guide to our SCUM cheats—Aimbot, Loot Assist, Skin Changer, Radar Hack, ESP Wallhack and Auto Shield Break.",
  date: 'Apr 18, 2026',
  readTime: '5 min read',
  },
  {
  tag: 'Guides',
- title: "The Isle EVRIMA Lite vs Pro: which tier fits you",
+ title: "SCUM Lite vs Pro: which tier fits you",
  slug: 'access',
- image: '/images/placeholders/card.svg',
- desc: "Map awareness vs aimbot automation—compare Lite and Pro The Isle EVRIMA cheats for The Isle EVRIMA matches and Ranked.",
+ image: '/images/scum/neon-esp-industrial-window.webp',
+ desc: "Map awareness vs aimbot automation—compare Lite and Pro SCUM cheats for SCUM matches and PvP.",
  date: 'Mar 27, 2026',
  readTime: '10 min read',
  },
  {
  tag: 'Guides',
- title: "The Isle EVRIMA Skin Changer Cheat / Unlock All Guide",
+ title: "SCUM Skin Changer Cheat / Unlock All Guide",
  slug: 'skins',
- image: '/images/placeholders/card.svg',
+ image: '/images/scum/moonlit-stone-house-hud.webp',
  desc: "Preview Outfit skins, weapon skins and exclusive sets locally with our Unlock All Skin Changer module.",
  date: 'Mar 3, 2026',
  readTime: '6 min read',
  },
  {
  tag: 'Guides',
- title: "The Isle EVRIMA external cheat guide",
+ title: "SCUM external cheat guide",
  slug: 'external',
- image: '/images/placeholders/card.svg',
- desc: "Why external The Isle EVRIMA cheats matter, how the external loader works on PC and what makes private software safer than free tools.",
+ image: '/images/scum/misty-rain-industrial-complex.webp',
+ desc: "Why external SCUM cheats matter, how the external loader works on PC and what makes private software safer than free tools.",
  date: 'Feb 11, 2026',
  readTime: '16 min read',
  },
  {
  tag: 'Guides',
- title: 'The Isle EVRIMA Mobile Emulator Cheats: ESP, Aimbot and Magic Bullet',
+ title: 'SCUM Mobile Emulator Cheats: ESP, Aimbot and Magic Bullet',
  slug: 'automation',
- image: '/images/placeholders/card.svg',
- desc: 'Compare The Isle EVRIMA Mobile emulator cheats on Windows: ESP, aimbot, magic bullet, speed and no recoil versus the Windows PC PC listing.',
+ image: '/images/scum/gritty-scum-street-hud.webp',
+ desc: 'Compare SCUM Mobile emulator cheats on Windows: ESP, aimbot, magic bullet, speed and no recoil versus the Windows PC PC listing.',
  date: 'Nov 12, 2026',
  readTime: '8 min read',
  },
  {
  tag: 'Setup',
- title: 'The Isle EVRIMA Cloud DMA Explained: Requirements and Separate Checkout',
+ title: 'SCUM Cloud DMA Explained: Requirements and Separate Checkout',
  slug: 'dma',
- image: '/images/placeholders/card.svg',
- desc: 'Why Cloud DMA is a separate The Isle EVRIMA add-on, what Hyper-V checks belong to it, and how it differs from a physical DMA card.',
+ image: '/images/scum/tactical-safehouse-survival.webp',
+ desc: 'Why Cloud DMA is a separate SCUM add-on, what Hyper-V checks belong to it, and how it differs from a physical DMA card.',
  date: 'Nov 12, 2026',
  readTime: '8 min read',
  },
  {
  tag: 'Features',
- title: 'The Isle EVRIMA No Recoil Cheat: Recoil Control vs Aimbot',
+ title: 'SCUM No Recoil Cheat: Recoil Control vs Aimbot',
  slug: 'recoil',
- image: '/images/placeholders/card.svg',
- desc: 'What a The Isle EVRIMA no recoil cheat claims versus aimbot, and which listing currently names the module.',
+ image: '/images/scum/scum-night-raid-esp-overlays.webp',
+ desc: 'What a SCUM no recoil cheat claims versus aimbot, and which listing currently names the module.',
  date: 'Nov 12, 2026',
  readTime: '7 min read',
  },
  {
  tag: 'Setup',
- title: 'The Isle EVRIMA Cheats for Windows PC PC on Windows 10 and 11',
+ title: 'SCUM Cheats for Windows PC PC on Windows 10 and 11',
  slug: 'windows',
- image: '/images/placeholders/card.svg',
- desc: 'Match The Isle EVRIMA cheats to Windows PC on Windows 10/11: HVCI, TPM, Secure Boot and Cloud DMA versus the Mobile emulator SKU.',
+ image: '/images/scum/crouched-soldier-rusted-wall.webp',
+ desc: 'Match SCUM cheats to Windows PC on Windows 10/11: HVCI, TPM, Secure Boot and Cloud DMA versus the Mobile emulator SKU.',
  date: 'Nov 12, 2026',
  readTime: '8 min read',
  },
  {
  tag: 'Features',
- title: 'The Isle EVRIMA Radar Hack vs Player ESP: Map Overlay Differences',
- slug: 'radar',
- image: '/images/placeholders/card.svg',
- desc: 'How a The Isle EVRIMA radar hack differs from player ESP and wallhack overlays in the 3D view.',
+ title: 'SCUM Map Awareness and Player ESP: Product Comparison',
+ slug: 'map-awareness',
+ image: '/images/scum/forest-rifle-standoff-tactical-hud.webp',
+ desc: 'Compare map awareness and player ESP details on the current SCUM product listing before you buy.',
  date: 'Nov 12, 2026',
  readTime: '7 min read',
  }
@@ -483,10 +483,10 @@ export const en: Translations = {
  },
  forum: {
  breadcrumb: 'Forum',
- eyebrow: 'The Isle EVRIMA community forum',
- title: 'Cheats The Isle EVRIMA Forum — Aimbot, ESP & Setup Help',
+ eyebrow: 'SCUM community forum',
+ title: 'Cheats SCUM Forum — Aimbot, ESP & Setup Help',
  heroCopy:
- 'Community aimbot, ESP wallhack, and setup help for The Isle EVRIMA cheats on PC—practical answers on loaders, map awareness, Windows PC patch days, and Ranked presets.',
+ 'Community aimbot, ESP wallhack, and setup help for SCUM cheats on PC—practical answers on loaders, map awareness, Windows PC patch days, and PvP presets.',
  exploreGuides: 'Explore the guides',
  postsAria: 'Community posts',
  sortAria: 'Post sorting',
@@ -504,7 +504,7 @@ export const en: Translations = {
  voteAria: 'Discussion voting',
  upvoteAria: 'Upvote this discussion',
  downvoteUnavailableAria: 'Downvoting is unavailable',
- guideTeam: 'The Isle EVRIMA cheats guide team',
+    guideTeam: 'Forum member',
  guideQa: 'Guide-based Q&A',
  fromGuide: 'From the guide:',
  comments: 'comments',
@@ -513,8 +513,8 @@ export const en: Translations = {
  paginationAria: 'Discussion pages',
  prevPage: 'Previous',
  nextPage: 'Next',
- communityTitle: 'The Isle EVRIMA cheats Community',
- communityCopy: 'A home for The Isle EVRIMA players to trade ideas, learn together, and celebrate the game.',
+ communityTitle: 'SCUM cheats Community',
+ communityCopy: 'A home for SCUM players to trade ideas, learn together, and celebrate the game.',
  topics: 'topics',
  exploreAllGuides: 'Explore all guides',
  guidelinesTitle: 'Community guidelines',
@@ -536,7 +536,7 @@ export const en: Translations = {
  },
  toolkit: {
  eyebrow: 'Cheat menu',
- title: 'The Isle EVRIMA cheat menu, organized',
+ title: 'SCUM cheat menu, organized',
  subtitle: 'Every cheat module is grouped so you can tune aimbot and ESP mid-match without digging through chaos.',
  items: [
  { num: '01', label: 'Aimbot', title: 'Tracking that adapts per weapon', desc: 'Smoothness, FOV, Sticky Aim and Bone Priority in one aimbot tab.' },
@@ -544,7 +544,7 @@ export const en: Translations = {
  { num: '03', label: 'Radar', title: 'Loot and rotates on lock', desc: 'Enemy dots, loot timers and mini-radar on a compact overlay.' },
  { num: '04', label: 'Weapons', title: 'Per-weapon aimbot profiles', desc: 'Save AR, SMG, shotgun and sniper presets and swap with hotkeys.' },
  { num: '05', label: 'Loot', title: 'Chest ESP & loot assist', desc: 'Chest highlights, rare drops and Elite loot-assist pathing.' },
- { num: '06', label: 'Profiles', title: 'Configs for every mode', desc: 'The Isle EVRIMA matches, Ranked and presets with cloud backup.' },
+ { num: '06', label: 'Profiles', title: 'Configs for every mode', desc: 'SCUM matches, PvP and presets with cloud backup.' },
  ],
  },
  workflow: {
@@ -552,7 +552,7 @@ export const en: Translations = {
  badge: '4 steps',
  titleBefore: 'From buy to',
  titleHighlight: 'in-game cheats.',
- subtitle: 'Buy The Isle EVRIMA cheats, download the loader, turn on modules, save your config for next match.',
+ subtitle: 'Buy SCUM cheats, download the loader, turn on modules, save your config for next match.',
  ctaLabel: 'Buy cheats',
  ctaHref: productBase,
  ctaSecondary: 'See FAQ',
@@ -562,7 +562,7 @@ export const en: Translations = {
  num: '01',
  phase: 'Before purchase',
  title: 'Check status',
- desc: 'Read the live banner on islehack.org before you buy or launch.',
+ desc: 'Read the live banner on scumhacks.com before you buy or launch.',
  },
  {
  num: '02',
@@ -580,7 +580,7 @@ export const en: Translations = {
  num: '04',
  phase: 'In-game',
  title: 'Save your config',
- desc: 'When the settings feel right, save The Isle EVRIMA matches and Ranked presets to the cloud.',
+ desc: 'When the settings feel right, save SCUM matches and PvP presets to the cloud.',
  },
  ],
  },
@@ -588,24 +588,24 @@ export const en: Translations = {
  eyebrow: 'Notes',
  title: 'Quick tips',
  items: [
- { num: '01', title: 'After patches', desc: 'Re-read the product page and support notes after a The Isle EVRIMA or Windows security update.' },
+ { num: '01', title: 'After patches', desc: 'Re-read the product page and support notes after a SCUM or Windows security update.' },
  { num: '02', title: 'Start slow', desc: 'Enable one ESP group at a time and keep distance limits conservative until the layout feels readable.' },
  { num: '03', title: 'Support', desc: 'Stuck on setup? Use the Support page with your order email, Windows version, and any loader error text.' },
  ],
  },
  support: {
  eyebrow: 'Help center',
- title: 'The Isle EVRIMA Cheats support',
+ title: 'SCUM Cheats support',
  subtitle: 'Loader, HWID, checkout and account help.',
  pageIntro:
- 'Reach us for loader setup, HWID spoofer questions, checkout receipts, and Steam or loader error text — include your order email, Windows version, and The Isle EVRIMA build so we can respond faster.',
+ 'Reach us for loader setup, HWID spoofer questions, checkout receipts, and Steam or loader error text — include your order email, Windows version, and SCUM build so we can respond faster.',
  channels: [
  {
  icon: 'users',
  title: 'Before you buy',
  desc: 'Compare listings, requirements, and delivery before checkout.',
  detail:
- 'Compare the main EVRIMA package, HWID spoofer, UGC recovery, and Cloud DMA on the products hub before you choose checkout.',
+ 'Compare the main SCUM package, HWID spoofer, UGC recovery, and Cloud DMA on the products hub before you choose checkout.',
  linkLabel: 'Start checkout',
  href: PRIMARY_CHECKOUT_PATH,
  },
@@ -614,7 +614,7 @@ export const en: Translations = {
  title: 'Community Forum',
  desc: 'Discuss setup, loaders, and patch-day checks with other players.',
  detail:
- 'Browse guide-based Q&A on Windows requirements, ESP profiles, and patch-day checks — summarized from IsleHacks articles.',
+ 'Browse guide-based Q&A on Windows requirements, ESP profiles, and patch-day checks — summarized from SCUM Cheats articles.',
  linkLabel: 'Open forum',
  href: '/forum/',
  },
@@ -632,7 +632,7 @@ export const en: Translations = {
  title: 'Guides',
  desc: 'Step-by-step articles for ESP, aimbot, HWID, and Windows PC status.',
  detail:
- 'Read setup guides for ESP categories, Cloud DMA preparation, and Windows security checklists before you configure EVRIMA.',
+ 'Read setup guides for ESP categories, Cloud DMA preparation, and Windows security checklists before you configure SCUM.',
  linkLabel: 'Read guides',
  href: '/blog/',
  },
@@ -640,18 +640,18 @@ export const en: Translations = {
  ticketTitle: 'Support: Include in your ticket',
  ticketItems: [
  { title: 'Order email', desc: 'The address used at partner checkout — do not post it publicly.' },
- { title: 'Platform', desc: 'Windows 10 or 11, Steam install path, and your The Isle EVRIMA branch.' },
+ { title: 'Platform', desc: 'Windows 10 or 11, Steam install path, and your SCUM branch.' },
  { title: 'Error detail', desc: 'Screenshot or exact text from the loader or Steam client.' },
  ],
  },
  faq: {
  eyebrow: 'FAQ',
- title: 'The Isle EVRIMA Cheats FAQ',
+ title: 'SCUM Cheats FAQ',
  subtitle:
  'Quick answers on the main ESP package, HWID spoofer, UGC recovery, Cloud DMA, and Windows requirements before you buy.',
  pageEyebrow: 'Help center',
  pageHeroDesc:
- 'The Isle EVRIMA FAQ for PC buyers: Easy Anti-Cheat notes, loader errors, ESP setup, monthly vs lifetime access, and separate utilities in one place.',
+ 'SCUM FAQ for PC buyers: Easy Anti-Cheat notes, loader errors, ESP setup, monthly vs lifetime access, and separate utilities in one place.',
  seeMore: 'See more',
  seeLess: 'See less',
  filterTopics: {
@@ -668,42 +668,42 @@ export const en: Translations = {
  items: [
  {
  num: '01',
- q: 'Where do I check if The Isle EVRIMA tools are online?',
- a: 'Read the product pages on islehack.org and any status notes from your order email. Re-check after a game or Windows security update.',
+ q: 'Where can I check current SCUM cheat product details?',
+ a: 'Read the product pages on scumhacks.com and any status notes from your order email. Re-check after a game or Windows security update.',
  },
  {
  num: '02',
- q: 'Which Windows builds are supported?',
- a: 'The Isle EVRIMA on Steam for Windows 10/11 64-bit with HVCI, Core Isolation, TPM, and Secure Boot enabled per the product listing.',
+ q: 'Which Windows builds support SCUM cheat products?',
+ a: 'SCUM on Steam for Windows 10/11 64-bit with HVCI, Core Isolation, TPM, and Secure Boot enabled per the product listing.',
  },
  {
  num: '03',
- q: 'What happens after I buy?',
- a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching The Isle EVRIMA.',
+ q: 'What happens after I buy a SCUM cheat product?',
+ a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching SCUM.',
  },
  {
  num: '04',
- q: 'Which platforms are supported?',
- a: 'The Isle EVRIMA via Steam on Windows 10/11 64-bit only. macOS and Linux are not listed.',
+ q: 'Which platforms support SCUM cheat products?',
+ a: 'SCUM via Steam on Windows 10/11 64-bit only. macOS and Linux are not listed.',
  },
  {
  num: '05',
- q: 'Can I move my license to a new PC?',
+ q: 'Can I move my SCUM cheat product license to a new PC?',
  a: 'HWID resets depend on your product. Use the HWID spoofer listing or support notes on your order when hardware changes.',
  },
  {
  num: '06',
- q: 'Where are products and utilities listed?',
- a: 'The Isle Cheats, HWID Spoofer, Cloud DMA, and UGC Tools live at islehack.org/products/cheats/ with feature lists and checkout via our partner.',
+ q: 'Where are SCUM cheat products and utilities listed?',
+ a: 'SCUM Cheats, HWID Spoofer, Cloud DMA, and UGC Tools live at scumhacks.com/products/cheats/ with feature lists and checkout via our partner.',
  },
  ],
  },
  footer: {
- tagline: 'The Isle EVRIMA listings for Windows PC — ESP package, HWID spoofer, UGC recovery, and Cloud DMA.',
+ tagline: 'SCUM listings for Windows PC — ESP package, HWID spoofer, UGC recovery, and Cloud DMA.',
  explore: 'Explore',
  exploreLinks: [
  { href: '/', label: 'Feature overview', ariaLabel: 'Features', scrollTarget: 'features' },
- { href: '/products/cheats/featured-package/', label: 'The Isle EVRIMA PC cheats', ariaLabel: 'The Isle EVRIMA PC cheats' },
+ { href: '/products/cheats/featured-package/', label: 'SCUM PC cheats', ariaLabel: 'SCUM PC cheats' },
  { href: '/products/cheats/cloud-dma/', label: 'Cloud DMA', ariaLabel: 'Cloud DMA' },
  { href: '/products/cheats/hwid-spoofer/', label: 'HWID spoofer', ariaLabel: 'HWID spoofer' },
  { href: '/products/cheats/ugc/', label: 'UGC Tools', ariaLabel: 'UGC Tools' },
@@ -719,30 +719,30 @@ export const en: Translations = {
  },
  legalPages: {
  about: {
- title: 'Shop — About Our PC The Isle EVRIMA Shop',
+ title: 'Shop — About Our PC SCUM Shop',
  description:
- 'How IsleHacks publishes The Isle EVRIMA product listings, setup guides, and Windows requirements on islehack.org.',
+ 'How SCUM Cheats publishes SCUM product listings, setup guides, and Windows requirements on scumhacks.com.',
  sections: [
  {
- heading: 'IsleHacks on islehack.org',
+ heading: 'SCUM Cheats on scumhacks.com',
  paragraphs: [
- 'IsleHacks operates islehack.org, a Windows PC catalog and knowledge base for The Isle EVRIMA product listings. We are not affiliated with Afterthought LLC, Valve, or Steam; game names appear only to help you match listings and guides to the title you play.',
+ 'SCUM Cheats operates scumhacks.com, a Windows PC catalog and knowledge base for SCUM product listings. We are not affiliated with Gamepires, Valve, or Steam; game names appear only to help you match listings and guides to the title you play.',
  'The site collects product scope, loader setup steps, and requirement checklists in one place. We link to partner checkout for delivery and publish guides when configs, anti-cheat behavior, or menu layouts change.',
  'Our editorial goal is practical: explain what each listing includes, which Windows security settings apply, and when a utility such as HWID spoofer or UGC recovery is sold separately. We do not invent download counts, player totals, or ranking claims.',
  ],
  },
  {
- heading: 'What you will find on islehack.org',
+ heading: 'What you will find on scumhacks.com',
  paragraphs: [
- 'Product pages cover the main EVRIMA ESP package plus HWID spoofer, UGC account recovery, and Cloud DMA. Each listing includes feature categories, system requirements, acquisition steps, and links to related blog posts.',
+ 'Product pages cover the main SCUM ESP package plus HWID spoofer, UGC account recovery, and Cloud DMA. Each listing includes feature categories, system requirements, acquisition steps, and links to related blog posts.',
  'Guides document ESP categories, Cloud DMA preparation, patch-day checks on Steam builds, and common loader errors. FAQ and Support answer checkout, HWID questions, and compatibility notes.',
  'Before you launch the game, re-read the live product page and any status notes on your order. Those sources reflect supplier maintenance, not automated uptime guarantees.',
  ],
  },
  {
- heading: 'How we handle The Isle EVRIMA updates',
+ heading: 'How we handle SCUM updates',
  paragraphs: [
- 'When The Isle or Easy Anti-Cheat updates, menus and offsets can change until maintainers publish new builds. We edit product pages and guides when we receive confirmed supplier notes — not on rumor alone.',
+ 'When SCUM or Easy Anti-Cheat updates, menus and offsets can change until maintainers publish new builds. We edit product pages and guides when we receive confirmed supplier notes — not on rumor alone.',
  'If a listing notes maintenance, assume sessions are risky until you verify a current build. Read the latest Windows and anti-cheat articles before you change configs or spoofer settings.',
  ],
  },
@@ -750,34 +750,34 @@ export const en: Translations = {
  heading: 'Support, privacy, and purchases',
  paragraphs: [
  'Customer help runs through email and the Support page. For loader crashes, authentication timeouts, or HWID mismatches, include your order email, Windows version, and Steam or loader error text. Refund rules are on the Terms page; analytics and cookies are in the Privacy Policy.',
- 'Checkout and payment processing happen on external pages linked from buy buttons. IsleHacks does not store card data on this domain.',
+ 'Checkout and payment processing happen on external pages linked from buy buttons. SCUM Cheats does not store card data on this domain.',
  ],
  },
  ],
  faqs: [
  {
- q: 'Is IsleHacks the same brand as islehack.org?',
- a: 'Yes. IsleHacks is the site brand; islehack.org hosts product pages, guides, and support information.',
+ q: 'Is SCUM Cheats the same brand as scumhacks.com?',
+ a: 'Yes. SCUM Cheats is the site brand; scumhacks.com hosts product pages, guides, and support information.',
  },
  {
- q: 'Do you guarantee undetected tools after every patch?',
- a: 'No. Anti-cheat and game updates can change at any time. Verify current product details and supplier notes before you play.',
+ q: 'How do I check a SCUM cheat product after a game patch?',
+ a: 'Review the current product page and supplier notes for the latest product details and setup guidance.',
  },
  {
- q: 'Where should I buy The Isle EVRIMA ESP access?',
+ q: 'Where should I buy SCUM ESP access?',
  a: 'Open /products/cheats/, compare the main package with HWID spoofer, UGC recovery, and Cloud DMA, then use the buy link on the listing that matches your needs.',
  },
  ],
  },
  privacy: {
- title: 'Privacy Policy | The Isle EVRIMA Cheats Shop',
+ title: 'Privacy Policy | SCUM Cheats Shop',
  description:
- 'How the The Isle EVRIMA cheats shop at islehack.org handles analytics, cookies and contact data.',
+ 'How the SCUM cheats shop at scumhacks.com handles analytics, cookies and contact data.',
  sections: [
  {
  heading: 'Information we collect',
  paragraphs: [
- 'We may collect basic analytics such as page views, device type, browser and approximate region through Google Analytics when it is enabled. Checkout runs on external pages. We do not store payment card data on islehack.org.',
+ 'We may collect basic analytics such as page views, device type, browser and approximate region through Google Analytics when it is enabled. Checkout runs on external pages. We do not store payment card data on scumhacks.com.',
  ],
  },
  {
@@ -801,28 +801,28 @@ export const en: Translations = {
  ],
  },
  terms: {
- title: 'Terms for The Isle EVRIMA Cheats | License & Refunds',
+ title: 'Terms for SCUM Cheats | License & Refunds',
  description:
- 'Terms for buying The Isle EVRIMA cheats on islehack.org — license use, delivery, refunds and account risk.',
+ 'Terms for buying SCUM cheats on scumhacks.com — license use, delivery, refunds and account risk.',
  sections: [
  {
  heading: 'Agreement',
  paragraphs: [
- 'Last updated: September 2026. By using islehack.org or buying a product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+ 'Last updated: September 2026. By using scumhacks.com or buying a product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
  ],
  },
  {
  heading: 'What you purchase',
  paragraphs: [
- 'We sell access to The Isle EVRIMA visual tools (main ESP package) and separate utilities (HWID spoofer, UGC recovery, Cloud DMA) through partner checkout and a Windows loader for Steam builds.',
- 'Product pages list what is included when you buy. Features can change when The Isle EVRIMA or Windows security requirements update.',
+ 'We sell access to SCUM visual tools (main ESP package) and separate utilities (HWID spoofer, UGC recovery, Cloud DMA) through partner checkout and a Windows loader for Steam builds.',
+ 'Product pages list what is included when you buy. Features can change when SCUM or Windows security requirements update.',
  ],
  },
  {
  heading: 'Checkout and delivery',
  paragraphs: [
- 'Payment and license delivery run on external checkout pages. islehack.org does not process or store payment card numbers.',
- 'After purchase, use the operator portal linked from your order flow to download the current loader and setup guide before launching The Isle EVRIMA.',
+ 'Payment and license delivery run on external checkout pages. scumhacks.com does not process or store payment card numbers.',
+ 'After purchase, use the operator portal linked from your order flow to download the current loader and setup guide before launching SCUM.',
  ],
  },
  {
@@ -835,14 +835,14 @@ export const en: Translations = {
  heading: 'Refunds and purchases',
  paragraphs: [
  'All sales are final once checkout completes. We do not refund change-of-mind purchases, account bans, Windows PC penalties, or issues caused by ignoring setup guides or running modules while the status banner shows offline.',
- 'If the product does not work as described on a supported setup — The Isle EVRIMA on Steam for Windows 10/11, current loader from the portal, and documented requirements met when you started — contact us through the Support page. Include your order email, Windows version, game build, and screenshots or exact error text from the loader.',
+ 'If the product does not work as described on a supported setup — SCUM on Steam for Windows 10/11, current loader from the portal, and documented requirements met when you started — contact us through the Support page. Include your order email, Windows version, game build, and screenshots or exact error text from the loader.',
  'We may, at our discretion, offer a fix, replacement access, or partial/full refund when we confirm a fault on our side. We are not obligated to approve every request.',
  ],
  },
  {
  heading: 'Availability and risk',
  paragraphs: [
- 'Third-party tools for The Isle EVRIMA can conflict with game updates and anti-cheat systems. You use this software at your own risk, including possible account action.',
+ 'Third-party tools for SCUM can conflict with game updates and anti-cheat systems. You use this software at your own risk, including possible account action.',
  'Re-read product status notes before every session. Do not play while listings note maintenance or mismatched builds after a patch.',
  ],
  },
@@ -861,7 +861,7 @@ export const en: Translations = {
  ],
  },
  support: {
- title: 'The Isle EVRIMA cheats Support | Loader, HWID & Checkout',
+ title: 'SCUM cheats Support | Loader, HWID & Checkout',
  description:
  'SUPPORT_META_SNIPPET',
  },
@@ -875,21 +875,21 @@ export const en: Translations = {
  viewDetails: 'View details',
  buyProduct: 'Buy {title}',
  viewProductDetails: '{title} details',
- homeAria: 'The Isle EVRIMA cheats home',
+ homeAria: 'SCUM cheats home',
  checkoutAria: 'Start checkout',
- discordAria: 'Contact IsleHacks support',
+ discordAria: 'Contact SCUM Cheats support',
  menuOpen: 'Open menu',
  menuClose: 'Close menu',
  themeLight: 'Switch to light mode',
  themeDark: 'Switch to dark mode',
  home: 'Home',
- logoAlt: 'Shop – Cheats The Isle EVRIMA logo',
+ logoAlt: 'Shop – Cheats SCUM logo',
  primaryNavAria: 'Primary',
  popular: 'Popular',
- brandMarkBefore: 'The Isle EVRIMA',
+ brandMarkBefore: 'SCUM',
  brandMarkAccent: 'Cheats',
  heroMarqueeAria: 'Features and platform support',
- whyCompareAria: 'The Isle EVRIMA cheats compared with typical providers',
+ whyCompareAria: 'SCUM cheats compared with typical providers',
  },
  media: {
  heroPosterAlt:
@@ -897,7 +897,7 @@ export const en: Translations = {
  },
  productHub: {
  pricingEyebrow: 'Pricing',
- plansTitle: 'Main EVRIMA package access',
+ plansTitle: 'Main SCUM package access',
  plansDesc:
  'Monthly or lifetime access to the same ESP feature list — player labels, world markers, HUD tools, and saveable profiles.',
  modulesEyebrow: 'Modules',
@@ -914,9 +914,9 @@ export const en: Translations = {
  faqDesc: 'Quick answers about the four listings, status checks, and delivery.',
  },
  productShowcase: {
- title: 'The Isle EVRIMA package',
+ title: 'SCUM package',
  statusLabel: 'Listing',
- includedLabel: 'Included in the main EVRIMA package',
+ includedLabel: 'Included in the main SCUM package',
  features: [
  {
  title: 'Player information',
